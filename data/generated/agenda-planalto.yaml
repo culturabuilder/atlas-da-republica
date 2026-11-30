@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-11-29'
+generated_at: '2026-11-30'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-01'
+janela_inicio: '2026-09-02'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,25 +11,23 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 174
-    dias_com_agenda: 47
+    compromissos_90d: 195
+    dias_com_agenda: 52
     por_tipo:
-      evento: 53
-      viagem: 49
-      audiencia: 46
-      reuniao: 21
-      outro: 5
+      viagem: 57
+      evento: 56
+      audiencia: 54
+      reuniao: 20
+      outro: 8
     entidades_top:
     - nome: Oswaldo Malatesta (Chefe do Gabinete Pessoal do Presidente da República)
-      n: 9
+      n: 12
     - nome: Miriam Belchior (Ministra da Casa Civil)
-      n: 8
+      n: 10
     - nome: Marcelo Weick (Secretário Especial para Assuntos Jurídicos da Casa Civil)
-      n: 6
+      n: 7
     - nome: Sidônio Palmeira (Ministro da Secretaria de Comunicação Social da Presidência da Repúbli)
       n: 5
-    - nome: Sandra Brandão (Chefe do Gabinete Adjunto de Informações em Apoio à Decisão do Gabinet)
-      n: 1
     - nome: Embaixador Audo Faleiro (Assessor-Chefe Adjunto da Assessoria Especial do Presidente da Repúbli)
       n: 1
     - nome: Dario Durigan (Ministro da Fazenda)
@@ -40,15 +38,19 @@ people:
       n: 1
     - nome: Oswaldo Malatesta Neto (Chefe do Gabinete Pessoal do Presidente da República)
       n: 1
+    - nome: Wellington César Lima e Silva (Ministro da Justiça e Segurança Pública)
+      n: 1
     locais_top:
-    - nome: Palácio do Planalto
-      n: 34
     - nome: Palácio da Alvorada
-      n: 29
+      n: 37
+    - nome: Palácio do Planalto
+      n: 35
     - nome: Base Aérea de Brasília
-      n: 20
+      n: 24
     - nome: Esplanada dos Ministérios, Brasília
       n: 5
+    - nome: Aeroporto de Congonhas
+      n: 4
     - nome: Av. Gerassina Tavares – Jardim Veneza, São José do Rio Preto (SP)
       n: 3
     - nome: Estrada da Produção – Montes Claros (MG)
@@ -59,74 +61,60 @@ people:
       n: 3
     - nome: Centro de Convenções Internacional das Filipinas
       n: 3
-    - nome: Aeroporto de Juazeiro do Norte
-      n: 2
-    ultimo: '2026-11-19'
+    ultimo: '2026-11-30'
     recentes:
-    - data: '2026-11-19'
-      hora: '17:40'
+    - data: '2026-11-30'
+      hora: '15:00'
+      titulo: Ato Brasil pela Igualdade Racial
+      tipo: outro
+      local: Palácio do Planalto
+      participantes: []
+    - data: '2026-11-30'
+      hora: '14:40'
+      titulo: Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick
+      tipo: audiencia
+      local: Palácio do Planalto
+      participantes:
+      - nome: Marcelo Weick
+        entidade: Secretário Especial para Assuntos Jurídicos da Casa Civil
+    - data: '2026-11-27'
+      hora: '18:30'
       titulo: Chegada a Brasília
       tipo: viagem
       local: Base Aérea de Brasília
       participantes: []
-    - data: '2026-11-19'
-      hora: '15:10'
+    - data: '2026-11-27'
+      hora: '17:10'
       titulo: Partida para Brasília
       tipo: viagem
-      local: Aeroporto Regional Orlando Villas-Bôas
+      local: Aeroporto Santos Dumont
       participantes: []
-    - data: '2026-11-19'
-      hora: '14:00'
-      titulo: Visita reservada ao Cacique Raoni Metuktire
+    - data: '2026-11-27'
+      hora: '14:30'
+      titulo: Visita ao Programa de Atenção ao Idoso do Hospital Universitário Gaffrée e Guinle (HUGG) da UNIRIO
       tipo: evento
-      local: Peixoto de Azevedo (MT)
+      local: Rua Mariz e Barros, Rio de Janeiro
       participantes: []
-    - data: '2026-11-19'
-      hora: '13:00'
-      titulo: Cerimônia de assinatura de Portaria do Ministério da Justiça e Segurança Pública que declara de posse permanente
-        dos Povos Indígenas Mebêngôkre e Yudjá a Terra Indígena Kapôt Nhinore
+    - data: '2026-11-27'
+      hora: '11:15'
+      titulo: Diálogo com a Juventude e o Movimento Estudantil Fluminense
+      tipo: outro
+      local: Praça do Povo, Caminho Niemeyer, Niterói (RJ)
+      participantes: []
+    - data: '2026-11-27'
+      hora: '10:00'
+      titulo: Visita a exposição dos estudantes da Universidade Federal Fluminense (UFF)
       tipo: evento
-      local: Instituto Raoni – Peixoto de Azevedo (MT)
+      local: Teatro Popular Oscar Niemeyer, Caminho Niemeyer, Niterói (RJ)
       participantes: []
-    - data: '2026-11-19'
-      hora: '12:30'
-      titulo: Chegada a Matupá (MT)
+    - data: '2026-11-27'
+      hora: 09:20
+      titulo: Chegada ao Rio de Janeiro
       tipo: viagem
-      local: Aeroporto Regional Orlando Villas-Bôas
+      local: Aeroporto Santos Dumont
       participantes: []
-    - data: '2026-11-19'
-      hora: '12:00'
-      titulo: Partida para Matupá (MT)
-      tipo: viagem
-      local: Base Aérea de Brasília
-      participantes: []
-    - data: '2026-11-19'
-      hora: 09:30
-      titulo: Assinatura do decreto que regulamenta o fim da escala de trabalho 6x1
-      tipo: evento
-      local: Palácio do Planalto
-      participantes: []
-    - data: '2026-11-18'
-      hora: '15:00'
-      titulo: Ministra da Casa Civil, Miriam Belchior
-      tipo: audiencia
-      local: Palácio da Alvorada
-      participantes:
-      - nome: Miriam Belchior
-        entidade: Ministra da Casa Civil
-    dias_nao_lidos: 7
+    dias_nao_lidos: 0
     dias:
-      presidente/2026-09-01:
-      - hora: 09:30
-        titulo: Chefe do Gabinete Adjunto de Informações em Apoio à Decisão do Gabinete Pessoal do Presidente da República,
-          Sandra Brandão
-        local: Palácio da Alvorada
-      - hora: '14:40'
-        titulo: Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick
-        local: Palácio do Planalto
-      - hora: '15:00'
-        titulo: Reunião sobre Bets
-        local: Palácio do Planalto
       presidente/2026-09-02:
       - hora: '11:00'
         titulo: Sanção do PL nº 5.972/2023, que prevê a criação de protocolos de atendimento para urgências cardiovasculares
@@ -740,6 +728,86 @@ people:
       presidente/2026-11-20: []
       presidente/2026-11-21: []
       presidente/2026-11-22: []
+      presidente/2026-11-23:
+      - hora: 09:00
+        titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
+        local: Palácio da Alvorada
+      presidente/2026-11-24:
+      - hora: 09:30
+        titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
+        local: Palácio da Alvorada
+      - hora: '11:00'
+        titulo: Cerimônia de Entrega de Cartas Credenciais
+        local: Palácio do Planalto
+      - hora: '13:00'
+        titulo: Partida para São Paulo
+        local: Base Aérea de Brasília
+      - hora: '14:20'
+        titulo: Chegada a São Paulo
+        local: Aeroporto de Congonhas
+      - hora: '15:00'
+        titulo: Exéquias do Professor Fábio Konder Comparato
+        local: Cemitério da Consolação – Avenida Dr. Arnaldo, São Paulo
+      - hora: '17:10'
+        titulo: Partida para Brasília
+        local: Aeroporto de Congonhas
+      - hora: '18:30'
+        titulo: Chegada a Brasília
+        local: Base Aérea de Brasília
+      presidente/2026-11-25:
+      - hora: 09:30
+        titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
+        local: Palácio da Alvorada
+      - hora: '10:30'
+        titulo: Ministro da Justiça e Segurança Pública, Wellington César Lima e Silva
+        local: Palácio da Alvorada
+      - hora: '14:40'
+        titulo: Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick
+        local: Palácio da Alvorada
+      - hora: '15:00'
+        titulo: Ministra da Casa Civil, Miriam Belchior
+        local: Palácio da Alvorada
+      presidente/2026-11-26:
+      - hora: 09:00
+        titulo: Ministra da Casa Civil, Miriam Belchior
+        local: Palácio da Alvorada
+      - hora: '11:00'
+        titulo: Governador eleito de Minas Gerais, Senador Cleitinho
+        local: Palácio da Alvorada
+      - hora: '15:00'
+        titulo: Ministro da Educação, Leonardo Barchini
+        local: Palácio da Alvorada
+      presidente/2026-11-27:
+      - hora: 08:00
+        titulo: Partida para o Rio de Janeiro
+        local: Base Aérea de Brasília
+      - hora: 09:20
+        titulo: Chegada ao Rio de Janeiro
+        local: Aeroporto Santos Dumont
+      - hora: '10:00'
+        titulo: Visita a exposição dos estudantes da Universidade Federal Fluminense (UFF)
+        local: Teatro Popular Oscar Niemeyer, Caminho Niemeyer, Niterói (RJ)
+      - hora: '11:15'
+        titulo: Diálogo com a Juventude e o Movimento Estudantil Fluminense
+        local: Praça do Povo, Caminho Niemeyer, Niterói (RJ)
+      - hora: '14:30'
+        titulo: Visita ao Programa de Atenção ao Idoso do Hospital Universitário Gaffrée e Guinle (HUGG) da UNIRIO
+        local: Rua Mariz e Barros, Rio de Janeiro
+      - hora: '17:10'
+        titulo: Partida para Brasília
+        local: Aeroporto Santos Dumont
+      - hora: '18:30'
+        titulo: Chegada a Brasília
+        local: Base Aérea de Brasília
+      presidente/2026-11-28: []
+      presidente/2026-11-29: []
+      presidente/2026-11-30:
+      - hora: '14:40'
+        titulo: Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick
+        local: Palácio do Planalto
+      - hora: '15:00'
+        titulo: Ato Brasil pela Igualdade Racial
+        local: Palácio do Planalto
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -747,30 +815,32 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 31
-    dias_com_agenda: 22
+    compromissos_90d: 35
+    dias_com_agenda: 26
     por_tipo:
-      evento: 14
-      audiencia: 7
+      evento: 16
+      audiencia: 8
       reuniao: 5
       viagem: 4
-      outro: 1
+      outro: 2
     entidades_top:
-    - nome: Luiz Inácio Lula da Silva (Presidente da República)
-      n: 1
     - nome: Sidônio Palmeira (Ministro-Chefe da Secretaria de Comunicação Social - SECOM)
       n: 1
     - nome: André Passos (Presidente da Associação Brasileira da Indústria Química - Abiquim)
+      n: 1
+    - nome: Ricardo Alban (Presidente da Confederação Nacional da Indústria - CNI)
+      n: 1
+    - nome: Paco Britto (Secretário de Relações Internacionais do Governo do Distrito Federal)
       n: 1
     locais_top:
     - nome: Palácio do Planalto
       n: 11
     - nome: Palácio do Planalto, Anexo II
-      n: 7
+      n: 8
     - nome: Brasília/DF
-      n: 5
+      n: 7
     - nome: São Paulo/SP
-      n: 3
+      n: 2
     - nome: São José do Rio Preto/SP
       n: 1
     - nome: Esplanada dos Ministérios, Brasília/DF
@@ -781,70 +851,64 @@ people:
       n: 1
     - nome: São José dos Campos/SP
       n: 1
-    ultimo: '2026-11-19'
+    - nome: São José do Barreiro/SP
+      n: 1
+    ultimo: '2026-11-30'
     recentes:
+    - data: '2026-11-30'
+      hora: '15:00'
+      titulo: Ato Brasil pela Igualdade Racial
+      tipo: outro
+      local: Palácio do Planalto
+      participantes: []
+    - data: '2026-11-26'
+      hora: 08:30
+      titulo: Cerimônia do voo inaugural do Embraer E2 da LATAM
+      tipo: evento
+      local: Brasília/DF
+      participantes: []
+    - data: '2026-11-25'
+      hora: 09:00
+      titulo: 'Abertura do evento "Cooperar para Exportar: Qualificar, Crescer e Exportar"'
+      tipo: evento
+      local: Brasília/DF
+      participantes: []
+    - data: '2026-11-24'
+      hora: '10:30'
+      titulo: Paco Britto, Secretário de Relações Internacionais do Governo do Distrito Federal
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: Paco Britto
+        entidade: Secretário de Relações Internacionais do Governo do Distrito Federal
+    - data: '2026-11-24'
+      hora: 08:15
+      titulo: Ricardo Alban, Presidente da Confederação Nacional da Indústria - CNI
+      tipo: audiencia
+      local: Brasília/DF
+      participantes:
+      - nome: Ricardo Alban
+        entidade: Presidente da Confederação Nacional da Indústria - CNI
+    - data: '2026-11-23'
+      hora: '12:30'
+      titulo: Decolagem de Guaratinguetá/SP para Brasília/DF
+      tipo: viagem
+      local: Guaratinguetá/SP
+      participantes: []
+    - data: '2026-11-23'
+      hora: 09:00
+      titulo: Lançamento do Projeto Revive Brasil - Fazenda Pau D'Alho
+      tipo: evento
+      local: São José do Barreiro/SP
+      participantes: []
     - data: '2026-11-19'
       hora: 09:30
       titulo: Assinatura do Decreto que regulamenta o Fim da Escala 6X1
       tipo: evento
       local: Palácio do Planalto
       participantes: []
-    - data: '2026-11-18'
-      hora: '20:00'
-      titulo: Cerimônia de entrega da 2ª Edição do Prêmio JK - Correio Braziliense
-      tipo: evento
-      local: Brasília/DF
-      participantes: []
-    - data: '2026-11-18'
-      hora: '13:00'
-      titulo: Deputado Federal eleito Carlos Bezerra – PSD/SP
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes: []
-    - data: '2026-11-09'
-      hora: 06:15
-      titulo: Decolagem de São José dos Campos/SP para Brasília/DF
-      tipo: viagem
-      local: São José dos Campos/SP
-      participantes: []
-    - data: '2026-11-06'
-      hora: '15:00'
-      titulo: Sanção do Projeto de Lei de Conversão nº 14/2026, que institui o Exame Nacional de Avaliação da Formação Médica
-        – Enamed
-      tipo: evento
-      local: Palácio do Planalto
-      participantes: []
-    - data: '2026-11-06'
-      hora: '10:00'
-      titulo: Reunião Extraordinária do Conselho Nacional de Política Energética - CNPE
-      tipo: reuniao
-      local: Brasília/DF
-      participantes: []
-    - data: '2026-11-05'
-      hora: '16:30'
-      titulo: 1ª Reunião do Conselho Nacional para Industrialização de Minerais Críticos e Estratégicos - CIMCE
-      tipo: reuniao
-      local: Palácio do Planalto
-      participantes: []
-    - data: '2026-11-03'
-      hora: '16:00'
-      titulo: Deputado Federal Felipe Carreras - PSB/PE
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes: []
-    dias_nao_lidos: 14
+    dias_nao_lidos: 0
     dias:
-      vice/2026-09-01:
-      - hora: '15:00'
-        titulo: Luiz Inácio Lula da Silva, Presidente da República
-        local: Palácio do Planalto
-      - hora: '18:00'
-        titulo: Embarque de Brasília/DF para São Paulo/SP
-        local: Brasília/DF
-      - hora: '20:30'
-        titulo: Solenidade de abertura das comemorações dos 150 anos da visita do Imperador Dom Pedro II ao Líbano
-        local: São Paulo/SP
-      vice/2026-09-01-b1: []
       vice/2026-09-02:
       - hora: '14:00'
         titulo: Encontro com o Instituto Brasileiro de Infraestrutura - IBI
@@ -1095,6 +1159,43 @@ people:
       vice/2026-11-21-b1: []
       vice/2026-11-22: []
       vice/2026-11-22-b1: []
+      vice/2026-11-23:
+      - hora: 09:00
+        titulo: Lançamento do Projeto Revive Brasil - Fazenda Pau D'Alho
+        local: São José do Barreiro/SP
+      - hora: '12:30'
+        titulo: Decolagem de Guaratinguetá/SP para Brasília/DF
+        local: Guaratinguetá/SP
+      vice/2026-11-23-b1: []
+      vice/2026-11-24:
+      - hora: 08:15
+        titulo: Ricardo Alban, Presidente da Confederação Nacional da Indústria - CNI
+        local: Brasília/DF
+      - hora: '10:30'
+        titulo: Paco Britto, Secretário de Relações Internacionais do Governo do Distrito Federal
+        local: Palácio do Planalto, Anexo II
+      vice/2026-11-24-b1: []
+      vice/2026-11-25:
+      - hora: 09:00
+        titulo: 'Abertura do evento "Cooperar para Exportar: Qualificar, Crescer e Exportar"'
+        local: Brasília/DF
+      vice/2026-11-25-b1: []
+      vice/2026-11-26:
+      - hora: 08:30
+        titulo: Cerimônia do voo inaugural do Embraer E2 da LATAM
+        local: Brasília/DF
+      vice/2026-11-26-b1: []
+      vice/2026-11-27: []
+      vice/2026-11-27-b1: []
+      vice/2026-11-28: []
+      vice/2026-11-28-b1: []
+      vice/2026-11-29: []
+      vice/2026-11-29-b1: []
+      vice/2026-11-30:
+      - hora: '15:00'
+        titulo: Ato Brasil pela Igualdade Racial
+        local: Palácio do Planalto
+      vice/2026-11-30-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 174 compromissos em 47 dias (7 dias não lidos)'
-- 'br-p-geraldo-alckmin: 31 compromissos em 22 dias (14 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 195 compromissos em 52 dias (0 dias não lidos)'
+- 'br-p-geraldo-alckmin: 35 compromissos em 26 dias (0 dias não lidos)'

@@ -1,18 +1,13 @@
 # GERADO por etl/contratos.py. Não edite à mão.
-generated_at: '2026-11-29'
+generated_at: '2026-11-30'
 fonte: Portal Nacional de Contratações Públicas (PNCP), API pública de consulta, Lei 14.133/2021
 nota: 'Contratos de esfera federal publicados no PNCP. O arquivo acumula: cada rodada acrescenta a janela nova ao que já havia por órgão. A API não filtra
   por esfera e não preenche o campo de emenda parlamentar, então não é possível amarrar emenda a contrato por esta fonte. Não é o total de contratos da
   União: é o que foi publicado no PNCP nas janelas já lidas.'
 janela_atual:
-  de: '2026-11-19'
-  ate: '2026-11-29'
+  de: '2026-11-20'
+  ate: '2026-11-30'
 janelas:
-- de: '2026-10-21'
-  ate: '2026-10-31'
-  federais: 6544
-  paginas: 98
-  lido_em: '2026-10-31'
 - de: '2026-10-22'
   ate: '2026-11-01'
   federais: 7150
@@ -158,14 +153,19 @@ janelas:
   federais: 1942
   paginas: 39
   lido_em: '2026-11-29'
+- de: '2026-11-20'
+  ate: '2026-11-30'
+  federais: 791
+  paginas: 34
+  lido_em: '2026-11-30'
 resumo:
   orgaos: 217
-  contratos: 112666
-  valor: 23067014267.77
-  federais_nesta_janela: 1942
-  lidos_nesta_janela: 19500
-  com_identificador_de_obra: 8
-  com_emenda_parlamentar: 15
+  contratos: 113172
+  valor: 23172986287.29
+  federais_nesta_janela: 791
+  lidos_nesta_janela: 17000
+  com_identificador_de_obra: 0
+  com_emenda_parlamentar: 6
 fornecedor_sob_sancao:
   nota: 'Contrato assinado por empresa que, NAQUELE DIA, tinha sanção vigente no CEIS ou no CNEP. Entram só as sanções que proíbem contratar — impedimento,
     suspensão e declaração de inidoneidade — e que alcançavam o órgão contratante pela abrangência registrada. Multa e publicação extraordinária da condenação
@@ -453,9 +453,6 @@ orgaos:
     - nome: ENCOPAV ENGENHARIA LTDA
       n: 1
       valor: 145100000.0
-    - nome: MODERA ENGENHARIA LTDA
-      n: 1
-      valor: 57126834.07
     - nome: SISCON ENGENHARIA E CONSULTORIA LTDA
       n: 1
       valor: 55200757.62
@@ -468,6 +465,9 @@ orgaos:
     - nome: DYNATEST ENGENHARIA LTDA
       n: 1
       valor: 28731446.3
+    - nome: SKILL ENGENHARIA S/A
+      n: 1
+      valor: 28659286.39
     recentes:
     - objeto: EXECUÇÃO DOS SERVIÇOS TÉCNICOS ESPECIALIZADOS DE SUPERVISÃO E APOIO À FISCALIZAÇÃO NA EXECUÇÃO DAS AÇÕES DE MANUTENÇÃO E RESTAURAÇÃO RODOVIÁRIA,
         SOB A
@@ -799,8 +799,8 @@ orgaos:
       id: 04892707000968-2-000016/2026
   br-ministerio-da-saude:
     nome: Ministério da Saúde
-    contratos: 10917
-    valor: 2930558023.68
+    contratos: 10920
+    valor: 2930701596.43
     fornecedores_top:
     - nome: BANCO INTERAMERICANO DE DESENVOLVIMENTO
       n: 1
@@ -811,21 +811,21 @@ orgaos:
     - nome: TECWAY SERVICOS E LOCACAO DE EQUIPAMENTOS LTDA
       n: 1
       valor: 3780000.0
-    - nome: GJB LOCACOES E SERVICOS LTDA
-      n: 1
-      valor: 3111584.08
-    - nome: DISTRIBUICAO DE MEDICAMENTOS PAMED LTDA
-      n: 1
-      valor: 1836917.0
     - nome: PORTELA OCHIAI COMERCIO DE VEICULOS LTDA
       n: 1
       valor: 837000.0
-    - nome: HOSPINOVA DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA.
-      n: 1
-      valor: 798854.0
     - nome: LOPES & FORT CONSTRUTORA E INCORPORADORA LTDA
       n: 1
       valor: 689725.17
+    - nome: MLX COMERCIO DE GASES LTDA
+      n: 1
+      valor: 280500.0
+    - nome: RONDONORTE COMERCIO CONSTRUTORA E SERVICOS LTDA
+      n: 1
+      valor: 240826.22
+    - nome: TOPNEW COMERCIAL LTDA
+      n: 1
+      valor: 111600.0
     recentes:
     - objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA REALIZAÇÃO DE ESTUDO GEOFÍSICO EM 13 ALDEIAS (PDSI E SECA) DO DSEI/VILHENA
       fornecedor: RONDONORTE COMERCIO CONSTRUTORA E SERVICOS LTDA
@@ -1487,8 +1487,8 @@ orgaos:
       id: 00394452000103-2-009609/2026
   br-tribunal-regional-federal-da-3a-regiao:
     nome: Tribunal Regional Federal da 3ª Região
-    contratos: 40
-    valor: 1164641889.93
+    contratos: 41
+    valor: 1164642256.6
     fornecedores_top:
     - nome: UNIMED SEGUROS SAUDE S/A
       n: 1
@@ -1515,6 +1515,15 @@ orgaos:
       n: 2
       valor: 16300.0
     recentes:
+    - objeto: 'Contratação do Advogado Rodrigo Moreira Sodero Victório como formador no seminário "Mandado de Segurança:
+
+        aplicações práticas, controvérsias atuais e '
+      fornecedor: RODRIGO MOREIRA SODERO VICTORIO
+      cnpj_fornecedor: '31602859876'
+      valor: 366.67
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-24'
+      id: 59949362000176-2-000188/2026
     - objeto: Aquisição de 2 (duas) cadeiras de escritório giratórias ergonômicas com encosto de cabeça, nas condições estabelecidas no Termo de Referência
         e  na At
       fornecedor: FLEXFORM INDUSTRIA E COMERCIO DE MOVEIS LTDA
@@ -1824,19 +1833,10 @@ orgaos:
       assinado: '2026-10-13'
       vigencia_fim: '2026-11-30'
       id: 59949362000176-2-000152/2026
-    - objeto: 'Contratação de 03 (três) inscrições no "XXX CONCEP - Congresso Nacional de Cerimonial e Protocolo", a ser ministrado pelo
-
-        Comitê Nacional de Cerimonia'
-      fornecedor: COMITE NACIONAL DE CERIMONIAL E PROTOCOLO - CNCP/BRASIL
-      cnpj_fornecedor: '00312312000130'
-      valor: 5040.0
-      assinado: '2026-10-09'
-      vigencia_fim: '2026-12-07'
-      id: 59949362000176-2-000148/2026
   br-fiocruz:
     nome: Fundação Oswaldo Cruz
-    contratos: 4896
-    valor: 1036861053.54
+    contratos: 4937
+    valor: 1036976822.24
     fornecedores_top:
     - nome: INSTITUTO DE PROFESSORES PUBLICOS E PARTICULARES
       n: 1
@@ -2157,368 +2157,17 @@ orgaos:
       assinado: '2026-11-17'
       vigencia_fim: '2026-12-31'
       id: 33781055000135-2-006964/2026
-  br-tribunal-superior-do-trabalho:
-    nome: Tribunal Superior do Trabalho
-    contratos: 4272
-    valor: 842606757.68
-    fornecedores_top:
-    - nome: 2D&B ENGENHARIA LTDA
-      n: 1
-      valor: 1960000.0
-    - nome: LENOVO TECNOLOGIA (BRASIL) LIMITADA.
-      n: 1
-      valor: 1696831.0
-    - nome: GERSYSTEM SOLUCOES INTEGRADAS LTDA
-      n: 1
-      valor: 1255671.5
-    - nome: O2 SOLUCOES EM TECNOLOGIA DIGITAL LTDA
-      n: 1
-      valor: 934382.0
-    - nome: CENTRO DE DIAGNOSTICO BORIS BERENSTEIN LTDA
-      n: 1
-      valor: 500000.0
-    - nome: ALUBAN SERVICE LTDA
-      n: 2
-      valor: 213200.0
-    - nome: IBM BRASIL - INDÚSTRIA, MÁQUINAS E SERVIÇOS LTDA.
-      n: 1
-      valor: 143792.88
-    - nome: VS DATA COMERCIO & DISTRIBUICAO LTDA
-      n: 1
-      valor: 143733.9
-    recentes:
-    - objeto: Serviço de pronto atendimento de alarmes de intrusão e detecção de incidentes - Foro Trabalhista de Camaquã.
-      fornecedor: HENRIQUE & CIA LTDA - EPP
-      cnpj_fornecedor: 01234167000180
-      valor: 5280.0
-      assinado: '2026-11-28'
-      vigencia_fim: '2027-10-28'
-      id: 00509968000148-2-003581/2026
-    - objeto: Coffee Break
-      fornecedor: CR MULTI VAREJISTA E EVENTOS LTDA
-      cnpj_fornecedor: '57977103000123'
-      valor: 1250.0
-      assinado: '2026-11-23'
-      vigencia_fim: '2026-12-22'
-      id: 00509968000148-2-004430/2026
-    - objeto: Atividade cultural de encerramento do 8º Fórum Aberto de Educação Antirracista do TRT4.
-      fornecedor: RENATA DOS SANTOS PIRES
-      cnpj_fornecedor: '39272636000128'
-      valor: 4000.0
-      assinado: '2026-11-23'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004435/2026
-    - objeto: 'Contratação de instrutoria para o evento: "Para Além da Consciência: Justiça Racial, Poder e Transformação"'
-      fornecedor: HELENA PONTES DOS SANTOS
-      cnpj_fornecedor: '30745785808'
-      valor: 540.0
-      assinado: '2026-11-23'
-      vigencia_fim: '2026-11-27'
-      id: 00509968000148-2-004440/2026
-    - objeto: "Servicos de adesivacao e impressao de banners.\nARP 24/2026,GRUPO 1,  ITENS  2 E 3\n PROAD A PARTE 9470/2026.\nPE 90008/2026"
-      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
-      cnpj_fornecedor: '31362572000144'
-      valor: 3619.17
-      assinado: '2026-11-23'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004447/2026
-    - objeto: 'Pagamento da inscrição da Servidora Priscila Maria de Lima Tavares no evento:  Comunicação Interna - do Operacional ao Estratégico.'
-      fornecedor: ESPM
-      cnpj_fornecedor: '61825675000164'
-      valor: 1400.0
-      assinado: '2026-11-20'
-      vigencia_fim: '2026-11-23'
-      id: 00509968000148-2-004434/2026
-    - objeto: Materiais de expediente
-      fornecedor: RAFA PAPER DISTRIBUIDORA LTDA
-      cnpj_fornecedor: '30735649000111'
-      valor: 18967.46
-      assinado: '2026-11-19'
-      vigencia_fim: '2027-01-02'
-      id: 00509968000148-2-004379/2026
-    - objeto: 'Eventual aquisicao de togas de gala e simples sob medida, destinadas aos desembargadores do TRT da 15ª Regiao.
-
-        ARP: 035/2025.'
-      fornecedor: CONFEX BEL TECIDOS E ARMARINHOS LTDA
-      cnpj_fornecedor: '61080883000181'
-      valor: 2990.31
-      assinado: '2026-11-19'
-      vigencia_fim: '2027-05-21'
-      id: 00509968000148-2-004402/2026
-    - objeto: Aquisição de ativos de rede, compreendidos por switches ou comutadores para redes LAN e SAN, além de módulos, acessórios, solução genérica,
-        serviços d
-      fornecedor: O2 SOLUCOES EM TECNOLOGIA DIGITAL LTDA
-      cnpj_fornecedor: 08706548000325
-      valor: 934382.0
-      assinado: '2026-11-19'
-      vigencia_fim: '2027-04-18'
-      id: 00509968000148-2-004403/2026
-    - objeto: 'Aquisição de impressoras laser coloridas (Impressora HP Pro 4203DW Laser Color
-
-        33PPM A4, com garantia e suporte técnico on-site de 48 meses).'
-      fornecedor: LEIDE CRISTINA RODRIGUES DA ENCARNACAO
-      cnpj_fornecedor: '49300396000181'
-      valor: 7298.0
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-18'
-      id: 00509968000148-2-004414/2026
-    - objeto: 'inscrição no
-
-        curso “Gestão Estratégica e Manutenção de Frotas de Veículos”, a ser
-
-        realizado presencialmente nos dias 09/12/2026 a 11/12/2026, na cidad'
-      fornecedor: CONSULTRE CONSULTORIA E TREINAMENTO LTDA
-      cnpj_fornecedor: '36003671000153'
-      valor: 3990.0
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-11'
-      id: 00509968000148-2-004415/2026
-    - objeto: 'Servico complementar de lonas de sinalizacao para o Congresso Internacional, demanda da Escola Judicial.
-
-        ARP 24/2026, ITEm  2 PROAD A PARTE 9510/2026.'
-      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
-      cnpj_fornecedor: '31362572000144'
-      valor: 1393.26
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004416/2026
-    - objeto: 'Servico de lonas de sinalizacao para o Congresso Internacional, demanda da Escola Judicial.
-
-        ARP 24/2026, ITEM 2,  PROAD A PARTE 9412/2026.
-
-        PE 90008/20'
-      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
-      cnpj_fornecedor: '31362572000144'
-      valor: 10254.02
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004418/2026
-    - objeto: 'Aluguel de estrutura para o backdrop do evento  Congresso Internacional.
-
-        ARP 24/2026 - ITEM 4
-
-        PE 90008/2026
-
-        PROAD A PARTE 9412/2026'
-      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
-      cnpj_fornecedor: '31362572000144'
-      valor: 10168.0
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004419/2026
-    - objeto: 'Contratacao de servicos de locacao de equipamentos de infraestrutura de eventos, incluindo operacionalizacao, e
-
-        contratacao de servicos de profissiona'
-      fornecedor: CANDEEIRO CULTURAL ARTE & ENTRETENIMENTO LTDA
-      cnpj_fornecedor: '28792848000110'
-      valor: 2746.0
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004420/2026
-    - objeto: "Servicos de adesivacao e impressao de banners.\nARP 24/2026,GRUPO 1,  ITENS  1 E 3\n PROAD A PARTE 9466/2026.\nPE 90008/2026"
-      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
-      cnpj_fornecedor: '31362572000144'
-      valor: 1517.2
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004421/2026
-    - objeto: 'Contratacao de PERSIANA VERTICAL TECIDO BLACKOUT TRILHO BRANCO, para casa sede e Anexo II do
-
-        Tribunal Regional do Trabalho da 7ª Regiao.
-
-        Unidade: metr'
-      fornecedor: DAKAN & GEWEHR DECORACOES LTDA
-      cnpj_fornecedor: '50398245000197'
-      valor: 34062.08
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004422/2026
-    - objeto: 'Adesivacao da Secao de Admissibilidade de Recurso de Revista, da Coordenadoria de
-
-        Precatorios, Requisitorios e
-
-        Calculos Judiciais e da Divisao de Dese'
-      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
-      cnpj_fornecedor: '31362572000144'
-      valor: 1172.15
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004423/2026
-    - objeto: Inscrição no evento "Encontro Nacional de Gestão Contábil, Tributária, Orçamentária e Financeira da Administração Pública", para o Servidor
-        Murilo Alm
-      fornecedor: PRIORI TREINAMENTO E APERFEICOAMENTO LTDA
-      cnpj_fornecedor: '21000322000100'
-      valor: 5820.0
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-11-27'
-      id: 00509968000148-2-004426/2026
-    - objeto: ATENDER A DESPESA COM A AQUISICAO DE GENEROS ALIMENTICIOS. PROAD 7.240/2025
-      fornecedor: 61.256.782 TAMER DE OLIVEIRA RAMOS
-      cnpj_fornecedor: '61256782000119'
-      valor: 1904.4
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004427/2026
-    - objeto: Aquisição de organizadores de filas - pedestal e cordas.
-      fornecedor: AUTKOM - SERVICOS, COMERCIO E DISTRIBUICAO LTDA
-      cnpj_fornecedor: '97541510000108'
-      valor: 4926.0
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-11'
-      id: 00509968000148-2-004429/2026
-    - objeto: (SGTI-88/2026) Extensão de garantia de subsistemas de backup baseado em Tape Library, incluindo drives e slots.
-      fornecedor: IBM BRASIL - INDÚSTRIA, MÁQUINAS E SERVIÇOS LTDA.
-      cnpj_fornecedor: '33372251000156'
-      valor: 143792.88
-      assinado: '2026-11-19'
-      vigencia_fim: '2028-12-10'
-      id: 00509968000148-2-004431/2026
-    - objeto: ATENDER A DESPESA COM A AQUISICAO DE SUPRIMENTOS DE INFORMATICA. PROAD 8.322/2026.
-      fornecedor: C A INNOVA ENGENHARIA E CONSTRUCOES LTDA
-      cnpj_fornecedor: '57152568000145'
-      valor: 7909.0
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004432/2026
-    - objeto: Assessoria técnica especializada para estruturação da contratação dos projetos e da contratação do gerenciamento, coordenação e compatibilização
-        dos p
-      fornecedor: ALVES ESPINDOLA ENGENHARIA E CONSULTORIA LTDA
-      cnpj_fornecedor: '15391437000170'
-      valor: 98400.0
-      assinado: '2026-11-19'
-      vigencia_fim: '2027-11-18'
-      id: 00509968000148-2-004433/2026
-    - objeto: Registro de preços para aquisição de materiais de expediente.
-      fornecedor: VS - VIEIRA & SANTOS COMERCIO DE ARTIGOS DE PAPELARIA E INFORMATICA LTDA
-      cnpj_fornecedor: '23230795000120'
-      valor: 6189.44
-      assinado: '2026-11-19'
-      vigencia_fim: '2026-12-18'
-      id: 00509968000148-2-004437/2026
-    - objeto: PRESTAÇÃO DE SERVIÇOS CONTÍNUOS DE MANUTENÇÃO PREVENTIVA E CORRETIVA, COM FORNECIMENTO E SUBSTITUIÇÃO DE PEÇAS, COMPONENTES E ACESSÓRIOS,
-        AJUSTES E MA
-      fornecedor: VMI SISTEMAS DE SEGURANCA LTDA
-      cnpj_fornecedor: 05293074000187
-      valor: 140048.16
-      assinado: '2026-11-18'
-      vigencia_fim: '2027-11-18'
-      id: 00509968000148-2-004360/2026
-    - objeto: 'DESPESA COM A REALIZACAO DA PALESTRA EXPERIENCIAL ATRIBUTOS DO LIDER QUE POTENCIALIZAM
-
-        RELACOES E EXPONENCIALIZAM RESULTADOS, NA MODALIDADE PRESENCIAL'
-      fornecedor: MARIA ELISABETH VILLELA GOUVEIA CONSULTORIA PESSOAL E ORGANIZACIONAL
-      cnpj_fornecedor: '24785568000123'
-      valor: 7797.0
-      assinado: '2026-11-18'
-      vigencia_fim: '2026-12-30'
-      id: 00509968000148-2-004362/2026
-    - objeto: CREDENCIAMENTO DE PESSOAS JURÍDICAS PRESTADORAS DE SERVIÇOS MÉDICOS, HOSPITALARES, AUXILIARES DE DIAGNÓSTICO E TERAPIA, DE HEMOTERAPIA, FONOAUDIOLOGIA
-      fornecedor: CENTRO DE DIAGNOSTICO BORIS BERENSTEIN LTDA
-      cnpj_fornecedor: '12857736000160'
-      valor: 500000.0
-      assinado: '2026-11-18'
-      vigencia_fim: '2031-11-18'
-      id: 00509968000148-2-004366/2026
-    - objeto: Administração e gerenciamento de manutenção preventiva, corretiva e de higienização de veículos.
-      fornecedor: GERSYSTEM SOLUCOES INTEGRADAS LTDA
-      cnpj_fornecedor: '59554370000113'
-      valor: 1255671.5
-      assinado: '2026-11-18'
-      vigencia_fim: '2027-11-17'
-      id: 00509968000148-2-004367/2026
-    - objeto: Fornecimento de assinatura do banco de imagens Magnific Premium+.
-      fornecedor: ELEVATE TECH EMPREENDIMENTOS DIGITAIS LTDA
-      cnpj_fornecedor: '53830464000191'
-      valor: 1600.0
-      assinado: '2026-11-18'
-      vigencia_fim: '2027-11-17'
-      id: 00509968000148-2-004376/2026
-    - objeto: CONTRATAÇÃO DE PROFISSIONAL PARA MINISTRAR PALESTRA.
-      fornecedor: RAISA RODRIGUES DOS SANTOS
-      cnpj_fornecedor: '10490575463'
-      valor: 950.4
-      assinado: '2026-11-18'
-      vigencia_fim: '2026-11-18'
-      id: 00509968000148-2-004378/2026
-    - objeto: CONTRATAÇÃO DE INSTRUTOR PARA MINISTRAR TREINAMENTO TEÓRICO-PRÁTICO DESTINADO AOS MEMBROS DA BRIGADA DE INCÊNDIO DO FORUM IRINEO JOFFILY.
-      fornecedor: ARTHUR RODRIGUES DE LIMA
-      cnpj_fornecedor: '10873299493'
-      valor: 1900.8
-      assinado: '2026-11-18'
-      vigencia_fim: '2026-11-19'
-      id: 00509968000148-2-004380/2026
-    - objeto: CONTRATAÇÃO DE SERVIÇO DE COFFEE BREAK.
-      fornecedor: TULIO RENAM SILVA DE SOUZA
-      cnpj_fornecedor: '33315323000123'
-      valor: 2345.0
-      assinado: '2026-11-18'
-      vigencia_fim: '2026-12-04'
-      id: 00509968000148-2-004384/2026
-    - objeto: 'Adesão à Ata de Registro de Preços (ARP) nº 75/2025 proveniente do Pregão Eletrônico nº 90126/2025 - realizado pelo
-
-        Tribunal Regional Federal da 2ª Re'
-      fornecedor: INFORSHOP SUPRIMENTOS LTDA
-      cnpj_fornecedor: '56215999001384'
-      valor: 64374.75
-      assinado: '2026-11-18'
-      vigencia_fim: '2026-12-18'
-      id: 00509968000148-2-004391/2026
-    - objeto: 'Duas inscrições (sendo uma cortesia)
-
-        para participação no “Curso Avançado: Parecer Jurídico e Inteligência Artificial nas
-
-        Contratações Públicas” para '
-      fornecedor: INOVE CAPACITACAO E EVENTOS LTDA
-      cnpj_fornecedor: '42004082000192'
-      valor: 2990.0
-      assinado: '2026-11-18'
-      vigencia_fim: '2026-12-09'
-      id: 00509968000148-2-004393/2026
-    - objeto: FORNECIMENTO, INSTALACAO E EXECUCAO DE ELEMENTOS DE COMUNICACAO VISUAL (PLACAS, TOTENS, ADESIVOS E CORRELATOS)
-      fornecedor: A & P COMERCIO E INDUSTRIA DE PLACAS E LETREIROS LTDA
-      cnpj_fornecedor: '18544603000110'
-      valor: 10844.1
-      assinado: '2026-11-18'
-      vigencia_fim: '2026-12-31'
-      id: 00509968000148-2-004398/2026
-    - objeto: Inscrição de 03 (três) servidoras do TRT20/SE no 40º Congresso Brasileiro de Direito Administrativo, mediante contratação do Instituto Brasileiro
-        de D
-      fornecedor: INSTITUTO BRASILEIRO DE DIREITO ADMINISTRATIVO - IBDA
-      cnpj_fornecedor: '29419181000177'
-      valor: 7500.0
-      assinado: '2026-11-18'
-      vigencia_fim: '2026-12-18'
-      id: 00509968000148-2-004425/2026
-    - objeto: AQUISICAO DE BONES PARA OS AGENTES DA POLICIA JUDICIAL.
-      fornecedor: KR COMERCIO E REPRESENTACOES LTDA
-      cnpj_fornecedor: '55416530000107'
-      valor: 1640.0
-      assinado: '2026-11-18'
-      vigencia_fim: '2026-12-18'
-      id: 00509968000148-2-004442/2026
-    - objeto: Prestação de serviços de agente de integração de estágio de pós-graduação, para 60 estudantes, com vigência por doze meses.
-      fornecedor: CENTRO DE INTEGRACAO NACIONAL DE ESTAGIOS PARA ESTUDANTES - CEINEE
-      cnpj_fornecedor: '07136551000126'
-      valor: 21578.4
-      assinado: '2026-11-18'
-      vigencia_fim: '2027-11-18'
-      id: 00509968000148-2-004446/2026
-    - objeto: PRESTAÇÃO DE SERVIÇOS DE ENGENHARIA PARA CONSTRUÇÃO DE OBRA REFERENTE À NOVA SEDE DA VARA DO TRABALHO DE SÃO LUÍS DE MONTES BELOS A SER EXECUTADA
-        NA R
-      fornecedor: 2D&B ENGENHARIA LTDA
-      cnpj_fornecedor: '34174740000166'
-      valor: 1960000.0
-      assinado: '2026-11-17'
-      vigencia_fim: '2028-11-17'
-      id: 00509968000148-2-004324/2026
   br-marinha-do-brasil:
     nome: Marinha do Brasil
-    contratos: 1428
-    valor: 810498868.91
+    contratos: 1435
+    valor: 900443050.09
     fornecedores_top:
-    - nome: PARAISO COMERCIO E SERVICOS LTDA
+    - nome: UTR - UNIDADE DE TERAPIA RENAL LTDA - EM RECUPERACAO JUDICIAL
       n: 1
-      valor: 2514862.8
+      valor: 43750174.8
+    - nome: RENAL ASSISTENCIA MEDICA LTDA
+      n: 1
+      valor: 43750174.8
     - nome: DE NORA DO BRASIL LTDA
       n: 1
       valor: 1548000.0
@@ -2531,12 +2180,9 @@ orgaos:
     - nome: FUNDACAO GETULIO VARGAS
       n: 1
       valor: 1287100.0
-    - nome: SUPORTE NUTRICIONAL E QUIMIOTERAPIA LTDA
+    - nome: AAVA LOCACOES E TRANSPORTES LTDA
       n: 1
-      valor: 722297.38
-    - nome: POLIMARINE INDUSTRIA E COMERCIO LTDA
-      n: 1
-      valor: 598000.0
+      valor: 722479.2
     - nome: RDM SERVICOS E MANUTENCAO LTDA
       n: 4
       valor: 526151.5
@@ -2549,6 +2195,22 @@ orgaos:
       assinado: '2026-11-23'
       vigencia_fim: '2027-11-23'
       id: 00394502000144-2-002211/2026
+    - objeto: A contratação de empresa especializada em manutenção predial corretiva e preventiva, para execução de serviços de manutenção e adequação predial
+        da Sa
+      fornecedor: NANO BITS SERVICOS ESPECIALIZADOS LTDA
+      cnpj_fornecedor: '27819676000168'
+      valor: 76177.5
+      assinado: '2026-11-23'
+      vigencia_fim: '2027-11-23'
+      id: 00394502000144-2-002213/2026
+    - objeto: Contratação de Empresa para prestação de serviço de gerenciamento de manutenção de viaturas e embarcações junto à rede credenciada, para gestão
+        de fro
+      fornecedor: FLEET CARDS GESTAO DE FROTAS LTDA
+      cnpj_fornecedor: 01312680000141
+      valor: 348074.88
+      assinado: '2026-11-23'
+      vigencia_fim: '2027-11-24'
+      id: 00394502000144-2-002215/2026
     - objeto: CONTRATAÇÃO DE SERVIÇO DE SEGURO VEICULAR PARA 01 (UMA) VIATURA ADMINISTRATIVA, PERTENCENTE AO CENTRO DE PROJETOS DE SISTEMAS NAVAIS (CPSN)
       fornecedor: GENTE SEGURADORA SA
       cnpj_fornecedor: '90180605000102'
@@ -2831,23 +2493,353 @@ orgaos:
       assinado: '2026-11-17'
       vigencia_fim: '2027-11-18'
       id: 00394502000144-2-002168/2026
-    - objeto: AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS D A AGRICULTURA FAMILIAR, NA MODALIDADE COMPRA INSTITUCIONAL, PARA ATENDIMENTO DA DEMANDA DOS ÓRGÃOS DA
-        ADMINISTRAÇÃ
-      fornecedor: ARIANE DA SILVA PENA OLIVEIRA
-      cnpj_fornecedor: '12163654745'
-      valor: 5409.0
-      assinado: '2026-11-17'
-      vigencia_fim: '2027-04-16'
-      id: 00394502000144-2-002169/2026
-    - objeto: 'O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO DE 01 (UM) COMPRESSOR DE AR RESPIRÁVEL (CAR) PARA EMPREGO
+  br-tribunal-superior-do-trabalho:
+    nome: Tribunal Superior do Trabalho
+    contratos: 4317
+    valor: 852648684.47
+    fornecedores_top:
+    - nome: ENSIVA X VIGILANCIA E SEGURANCA LTDA
+      n: 1
+      valor: 5920015.69
+    - nome: UMPRAUM ARQUITETOS ASSOCIADOS S/S
+      n: 1
+      valor: 2184292.46
+    - nome: 2D&B ENGENHARIA LTDA
+      n: 1
+      valor: 1960000.0
+    - nome: GERSYSTEM SOLUCOES INTEGRADAS LTDA
+      n: 1
+      valor: 1255671.5
+    - nome: O2 SOLUCOES EM TECNOLOGIA DIGITAL LTDA
+      n: 1
+      valor: 934382.0
+    - nome: CENTRO DE DIAGNOSTICO BORIS BERENSTEIN LTDA
+      n: 1
+      valor: 500000.0
+    - nome: ROKA ASSISTANCE COMÉRCIO E SERVIÇOS LTDA
+      n: 1
+      valor: 477170.92
+    - nome: INTELLISISTEMAS - SISTEMAS DE AUTOMACAO E MANUTENCAO LTDA
+      n: 1
+      valor: 221454.0
+    recentes:
+    - objeto: Serviço de pronto atendimento de alarmes de intrusão e detecção de incidentes - Foro Trabalhista de Camaquã.
+      fornecedor: HENRIQUE & CIA LTDA - EPP
+      cnpj_fornecedor: 01234167000180
+      valor: 5280.0
+      assinado: '2026-11-28'
+      vigencia_fim: '2027-10-28'
+      id: 00509968000148-2-003581/2026
+    - objeto: Inscrição de 3 (três) servidores no curso "Inteligência Artificial para Otimizar Processos e Aumentar a Produtividade no Serviço Público"
+        fornecido pe
+      fornecedor: CONSULTRE CONSULTORIA E TREINAMENTO LTDA
+      cnpj_fornecedor: '36003671000153'
+      valor: 10773.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004455/2026
+    - objeto: COMPRAS.GOV.BR Nº 306/2026 - (SEMPRO-04/26) Aparelhos condicionadores de ar tipo split.
+      fornecedor: IMP HOME CENTER COMÉRCIO VAREJISTA LTDA
+      cnpj_fornecedor: '28550153000121'
+      valor: 219650.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2027-11-24'
+      id: 00509968000148-2-004467/2026
+    - objeto: 'Prestação de serviços contínuos de manutenção preventiva e corretiva, com atendimentos emergenciais e fornecimento de peças, nos sistemas
+        preventivos '
+      fornecedor: INTELLISISTEMAS - SISTEMAS DE AUTOMACAO E MANUTENCAO LTDA
+      cnpj_fornecedor: 04129689000100
+      valor: 221454.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2028-11-23'
+      id: 00509968000148-2-004468/2026
+    - objeto: Aquisição de bancos de jardim para a Vara do Trabalho de Guaíba.
+      fornecedor: JARDINS ARTESANAIS LTDA.
+      cnpj_fornecedor: '97063622000109'
+      valor: 2190.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004469/2026
+    - objeto: Palestra "Comunicação Assertiva na TI".
+      fornecedor: COMUNICATIVA TREINAMENTOS E PALESTRAS LTDA.
+      cnpj_fornecedor: '28396277000102'
+      valor: 8000.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004470/2026
+    - objeto: (SGTI-43/2026)  Software PowerShell Studio - atualizações e suporte por 12 meses.
+      fornecedor: LHB SANTOS LTDA
+      cnpj_fornecedor: '49009169000100'
+      valor: 21300.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004471/2026
+    - objeto: Contratação de refeições para a visita ao Quilombo dos Machados.
+      fornecedor: Luís Rogério Machado Camilo
+      cnpj_fornecedor: 00082286043
+      valor: 1700.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004472/2026
+    - objeto: Coffee Break
+      fornecedor: CR MULTI VAREJISTA E EVENTOS LTDA
+      cnpj_fornecedor: '57977103000123'
+      valor: 1250.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-12-22'
+      id: 00509968000148-2-004430/2026
+    - objeto: Atividade cultural de encerramento do 8º Fórum Aberto de Educação Antirracista do TRT4.
+      fornecedor: RENATA DOS SANTOS PIRES
+      cnpj_fornecedor: '39272636000128'
+      valor: 4000.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004435/2026
+    - objeto: 'Contratação de instrutoria para o evento: "Para Além da Consciência: Justiça Racial, Poder e Transformação"'
+      fornecedor: HELENA PONTES DOS SANTOS
+      cnpj_fornecedor: '30745785808'
+      valor: 540.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-11-27'
+      id: 00509968000148-2-004440/2026
+    - objeto: "Servicos de adesivacao e impressao de banners.\nARP 24/2026,GRUPO 1,  ITENS  2 E 3\n PROAD A PARTE 9470/2026.\nPE 90008/2026"
+      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
+      cnpj_fornecedor: '31362572000144'
+      valor: 3619.17
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004447/2026
+    - objeto: Inscrição de 03 (três) servidores no curso COMO ELABORAR E JULGAR A PLANILHA DE PREÇOS DE ACORDO COM A IN Nº 05/2017, fornecido pela empresa
+        ZÊNITE IN
+      fornecedor: ZENITE INFORMACAO E CONSULTORIA S/A
+      cnpj_fornecedor: '86781069000115'
+      valor: 11790.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004450/2026
+    - objeto: (EJ-06) Renovação de Assinatura para acesso ao produto Biblioteca Digital Venturoli - 2027.
+      fornecedor: EDITORA VENTUROLI DE LIVROS E REVISTAS LTDA
+      cnpj_fornecedor: '37192089000145'
+      valor: 15298.65
+      assinado: '2026-11-23'
+      vigencia_fim: '2028-01-07'
+      id: 00509968000148-2-004451/2026
+    - objeto: Contratação da instrutora Patrícia Teodolina Gonçalves e Silva para ministrar o curso "Atendimento à Neurodiversidade" na modalidade telepresencial.
+      fornecedor: PATRICIA TEODOLINA DE JESUS GONCALVES E SILVA
+      cnpj_fornecedor: '71625640544'
+      valor: 1440.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004452/2026
+    - objeto: Aquisição de equipamentos Switch acessórios (cordão óptico e cabos AOC).
+      fornecedor: ADS CONEXAO LTDA
+      cnpj_fornecedor: '41972339000137'
+      valor: 124912.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2027-08-22'
+      id: 00509968000148-2-004456/2026
+    - objeto: Aquisição da assinatura anual de acesso aos serviços do Sistema Banco de Preços, sendo 3 (três) licenças principais + 3 (três) licenças cortesia
+      fornecedor: NP TECNOLOGIA E GESTAO DE DADOS LTDA
+      cnpj_fornecedor: 07797967000195
+      valor: 36900.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2027-12-06'
+      id: 00509968000148-2-004458/2026
+    - objeto: 'Evento de capacitação: "Contratações Diretas (Dispensa e Inexigibilidade) do Planejamento à Gestão Contratual".'
+      fornecedor: CONSULTRE CONSULTORIA E TREINAMENTO LTDA
+      cnpj_fornecedor: '36003671000153'
+      valor: 3990.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-11-27'
+      id: 00509968000148-2-004464/2026
+    - objeto: 'Contratação de pessoa jurídica especializada para prestação de serviços de Vigilância de Segurança Pessoal e Vigilância de Monitoramento
+        de Segurança '
+      fornecedor: ENSIVA X VIGILANCIA E SEGURANCA LTDA
+      cnpj_fornecedor: '45347529000114'
+      valor: 5920015.69
+      assinado: '2026-11-23'
+      vigencia_fim: '2028-07-31'
+      id: 00509968000148-2-004465/2026
+    - objeto: COMPRAS.GOV.BR Nº 306/2026 - (SEMPRO-04/26) Aparelhos condicionadores de ar tipo split.
+      fornecedor: ROKA ASSISTANCE COMÉRCIO E SERVIÇOS LTDA
+      cnpj_fornecedor: '22665775000119'
+      valor: 477170.92
+      assinado: '2026-11-23'
+      vigencia_fim: '2027-11-23'
+      id: 00509968000148-2-004466/2026
+    - objeto: 'Pagamento da inscrição da Servidora Priscila Maria de Lima Tavares no evento:  Comunicação Interna - do Operacional ao Estratégico.'
+      fornecedor: ESPM
+      cnpj_fornecedor: '61825675000164'
+      valor: 1400.0
+      assinado: '2026-11-20'
+      vigencia_fim: '2026-11-23'
+      id: 00509968000148-2-004434/2026
+    - objeto: Materiais de expediente
+      fornecedor: RAFA PAPER DISTRIBUIDORA LTDA
+      cnpj_fornecedor: '30735649000111'
+      valor: 18967.46
+      assinado: '2026-11-19'
+      vigencia_fim: '2027-01-02'
+      id: 00509968000148-2-004379/2026
+    - objeto: 'Eventual aquisicao de togas de gala e simples sob medida, destinadas aos desembargadores do TRT da 15ª Regiao.
 
-        NO NAVIO-PATRULHA DE 500T - NPA “MIRAMAR,'
-      fornecedor: AIRLUNG COMPRESSORES DE ALTA PRESSAO LTDA
-      cnpj_fornecedor: '30194698000194'
-      valor: 270000.0
-      assinado: '2026-11-17'
-      vigencia_fim: '2027-09-13'
-      id: 00394502000144-2-002170/2026
+        ARP: 035/2025.'
+      fornecedor: CONFEX BEL TECIDOS E ARMARINHOS LTDA
+      cnpj_fornecedor: '61080883000181'
+      valor: 2990.31
+      assinado: '2026-11-19'
+      vigencia_fim: '2027-05-21'
+      id: 00509968000148-2-004402/2026
+    - objeto: Aquisição de ativos de rede, compreendidos por switches ou comutadores para redes LAN e SAN, além de módulos, acessórios, solução genérica,
+        serviços d
+      fornecedor: O2 SOLUCOES EM TECNOLOGIA DIGITAL LTDA
+      cnpj_fornecedor: 08706548000325
+      valor: 934382.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2027-04-18'
+      id: 00509968000148-2-004403/2026
+    - objeto: 'Aquisição de impressoras laser coloridas (Impressora HP Pro 4203DW Laser Color
+
+        33PPM A4, com garantia e suporte técnico on-site de 48 meses).'
+      fornecedor: LEIDE CRISTINA RODRIGUES DA ENCARNACAO
+      cnpj_fornecedor: '49300396000181'
+      valor: 7298.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-18'
+      id: 00509968000148-2-004414/2026
+    - objeto: 'inscrição no
+
+        curso “Gestão Estratégica e Manutenção de Frotas de Veículos”, a ser
+
+        realizado presencialmente nos dias 09/12/2026 a 11/12/2026, na cidad'
+      fornecedor: CONSULTRE CONSULTORIA E TREINAMENTO LTDA
+      cnpj_fornecedor: '36003671000153'
+      valor: 3990.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-11'
+      id: 00509968000148-2-004415/2026
+    - objeto: 'Servico complementar de lonas de sinalizacao para o Congresso Internacional, demanda da Escola Judicial.
+
+        ARP 24/2026, ITEm  2 PROAD A PARTE 9510/2026.'
+      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
+      cnpj_fornecedor: '31362572000144'
+      valor: 1393.26
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004416/2026
+    - objeto: 'Servico de lonas de sinalizacao para o Congresso Internacional, demanda da Escola Judicial.
+
+        ARP 24/2026, ITEM 2,  PROAD A PARTE 9412/2026.
+
+        PE 90008/20'
+      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
+      cnpj_fornecedor: '31362572000144'
+      valor: 10254.02
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004418/2026
+    - objeto: 'Aluguel de estrutura para o backdrop do evento  Congresso Internacional.
+
+        ARP 24/2026 - ITEM 4
+
+        PE 90008/2026
+
+        PROAD A PARTE 9412/2026'
+      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
+      cnpj_fornecedor: '31362572000144'
+      valor: 10168.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004419/2026
+    - objeto: 'Contratacao de servicos de locacao de equipamentos de infraestrutura de eventos, incluindo operacionalizacao, e
+
+        contratacao de servicos de profissiona'
+      fornecedor: CANDEEIRO CULTURAL ARTE & ENTRETENIMENTO LTDA
+      cnpj_fornecedor: '28792848000110'
+      valor: 2746.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004420/2026
+    - objeto: "Servicos de adesivacao e impressao de banners.\nARP 24/2026,GRUPO 1,  ITENS  1 E 3\n PROAD A PARTE 9466/2026.\nPE 90008/2026"
+      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
+      cnpj_fornecedor: '31362572000144'
+      valor: 1517.2
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004421/2026
+    - objeto: 'Contratacao de PERSIANA VERTICAL TECIDO BLACKOUT TRILHO BRANCO, para casa sede e Anexo II do
+
+        Tribunal Regional do Trabalho da 7ª Regiao.
+
+        Unidade: metr'
+      fornecedor: DAKAN & GEWEHR DECORACOES LTDA
+      cnpj_fornecedor: '50398245000197'
+      valor: 34062.08
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004422/2026
+    - objeto: 'Adesivacao da Secao de Admissibilidade de Recurso de Revista, da Coordenadoria de
+
+        Precatorios, Requisitorios e
+
+        Calculos Judiciais e da Divisao de Dese'
+      fornecedor: PB REPRESENTACOES E SERVICOS DE PUBLICIDADE LTDA
+      cnpj_fornecedor: '31362572000144'
+      valor: 1172.15
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004423/2026
+    - objeto: Inscrição no evento "Encontro Nacional de Gestão Contábil, Tributária, Orçamentária e Financeira da Administração Pública", para o Servidor
+        Murilo Alm
+      fornecedor: PRIORI TREINAMENTO E APERFEICOAMENTO LTDA
+      cnpj_fornecedor: '21000322000100'
+      valor: 5820.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-11-27'
+      id: 00509968000148-2-004426/2026
+    - objeto: ATENDER A DESPESA COM A AQUISICAO DE GENEROS ALIMENTICIOS. PROAD 7.240/2025
+      fornecedor: 61.256.782 TAMER DE OLIVEIRA RAMOS
+      cnpj_fornecedor: '61256782000119'
+      valor: 1904.4
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004427/2026
+    - objeto: Aquisição de organizadores de filas - pedestal e cordas.
+      fornecedor: AUTKOM - SERVICOS, COMERCIO E DISTRIBUICAO LTDA
+      cnpj_fornecedor: '97541510000108'
+      valor: 4926.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-11'
+      id: 00509968000148-2-004429/2026
+    - objeto: (SGTI-88/2026) Extensão de garantia de subsistemas de backup baseado em Tape Library, incluindo drives e slots.
+      fornecedor: IBM BRASIL - INDÚSTRIA, MÁQUINAS E SERVIÇOS LTDA.
+      cnpj_fornecedor: '33372251000156'
+      valor: 143792.88
+      assinado: '2026-11-19'
+      vigencia_fim: '2028-12-10'
+      id: 00509968000148-2-004431/2026
+    - objeto: ATENDER A DESPESA COM A AQUISICAO DE SUPRIMENTOS DE INFORMATICA. PROAD 8.322/2026.
+      fornecedor: C A INNOVA ENGENHARIA E CONSTRUCOES LTDA
+      cnpj_fornecedor: '57152568000145'
+      valor: 7909.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-31'
+      id: 00509968000148-2-004432/2026
+    - objeto: Assessoria técnica especializada para estruturação da contratação dos projetos e da contratação do gerenciamento, coordenação e compatibilização
+        dos p
+      fornecedor: ALVES ESPINDOLA ENGENHARIA E CONSULTORIA LTDA
+      cnpj_fornecedor: '15391437000170'
+      valor: 98400.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2027-11-18'
+      id: 00509968000148-2-004433/2026
+    - objeto: Registro de preços para aquisição de materiais de expediente.
+      fornecedor: VS - VIEIRA & SANTOS COMERCIO DE ARTIGOS DE PAPELARIA E INFORMATICA LTDA
+      cnpj_fornecedor: '23230795000120'
+      valor: 6189.44
+      assinado: '2026-11-19'
+      vigencia_fim: '2026-12-18'
+      id: 00509968000148-2-004437/2026
   br-forca-aerea-brasileira:
     nome: Força Aérea Brasileira
     contratos: 581
@@ -2874,9 +2866,9 @@ orgaos:
     - nome: COMPANHIA DE AGUA E ESGOTO DO CEARA CAGECE
       n: 3
       valor: 1497340.77
-    - nome: FUNCHAL FISIO SERVICOS DE FISIOTERAPIA LTDA
+    - nome: MSL INFINITY COMERCIO DE PRODUTOS LTDA
       n: 1
-      valor: 1000000.0
+      valor: 991574.9
     recentes:
     - objeto: CEMAL / AQUISIÇÃO DE INSUMOS PARA REALIZAÇÃO DE  EXAMES EXAMES DE APOIO AO PROCESSO PERICIAL NA SEÇÃO DE ANÁLISES CLÍNICAS DO CENTRO DE MEDICINA
         AEROE
@@ -3209,15 +3201,15 @@ orgaos:
     - nome: J.C.O.PAZ ENGENHARIA CONSTRUCOES E COMERCIO LTDA
       n: 1
       valor: 1688878.72
-    - nome: F. LYRA EMPREENDIMENTOS E CONSTRUCOES LTDA
-      n: 1
-      valor: 1299529.91
     - nome: PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA
       n: 1
       valor: 1054578.0
     - nome: BYD DO BRASIL LTDA.
       n: 1
       valor: 857697.0
+    - nome: ISOFEN ENERGY ENGENHARIA DE SUSTENTABILIDADE LTDA
+      n: 1
+      valor: 697000.0
     recentes:
     - objeto: O OBJETO DO PRESENTE INSTRUMENTO É A AQUISIÇÃO 03 (TRÊS) VEÍCULOS POLICIAL, TIPO SEDAN MÉDIO, COM PROTEÇÃO BALÍSTICA NÍVEL IIIA PARCIAL, DESCARACTERIZ
       fornecedor: BYD DO BRASIL LTDA.
@@ -3533,24 +3525,21 @@ orgaos:
       id: 00394494010441-2-000989/2026
   br-ministerio-publico-da-uniao:
     nome: Ministério Público da União
-    contratos: 1946
-    valor: 575788359.5
+    contratos: 1968
+    valor: 577142765.31
     fornecedores_top:
-    - nome: METODO TELECOMUNICACOES E COMERCIO LTDA
-      n: 1
-      valor: 1508246.4
     - nome: MUSSA CONSTRUTORA LTDA
       n: 1
       valor: 1183999.97
-    - nome: SERVICOS TERCEIRIZADOS MAXHELP LTDA
+    - nome: A FORCA COMERCIAL E SERVICOS LTDA
       n: 1
-      valor: 952524.0
-    - nome: EBENEZER SERVICOS LTDA
-      n: 1
-      valor: 939686.76
+      valor: 642838.39
     - nome: PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA
       n: 2
       valor: 617897.24
+    - nome: F A FERRARI DE SOUZA
+      n: 1
+      valor: 400000.0
     - nome: HOST SERVER DO BRASIL INFORMATICA EIRELI
       n: 1
       valor: 284595.6
@@ -3560,7 +3549,25 @@ orgaos:
     - nome: COMPWIRE INFORMATICA LTDA
       n: 1
       valor: 230248.8
+    - nome: NUCTECH DO BRASIL LTDA
+      n: 1
+      valor: 110000.0
     recentes:
+    - objeto: CONTRATACAO DE EMPRESA ESPECIALIZADA PARA REALIZACAO DA MANUTENCAO PREVENTIVA E CORRETIVA EM EQUIPAMENTOS DE AR CONDICIONADO TIPO SPLIT NA
+        PRT/19 EM M
+      fornecedor: CRIATECH PROJETOS DE ENGENHARIA LTDA
+      cnpj_fornecedor: '19667214000144'
+      valor: 7049.7
+      assinado: '2026-11-24'
+      vigencia_fim: '2027-02-24'
+      id: 26989715000102-2-002594/2026
+    - objeto: CONTRATACAO DE EMPRESA ESPECIALIZADA PARA A MANUTENCAO PREVENTIVA EM EQUIPAMENTOS DE AR CONDICIONADO TIPO SPLIT PARA A PTM/ARAPIRACA
+      fornecedor: B M P AGRA
+      cnpj_fornecedor: '33185946000129'
+      valor: 2376.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2027-02-24'
+      id: 26989715000102-2-002595/2026
     - objeto: Contratação de subscrições de licenças para emissão, uso, manutenção e renovação de certificados digitais de infraestrutura tecnológica, incluindo
         o g
       fornecedor: HOST SERVER DO BRASIL INFORMATICA EIRELI
@@ -3569,6 +3576,36 @@ orgaos:
       assinado: '2026-11-23'
       vigencia_fim: '2030-11-23'
       id: 26989715000102-2-002586/2026
+    - objeto: Contratação do serviço de medição e análise da qualidade da energia elétrica do Prédio-Sede da PRT-8ª (Belém/Pa).
+      fornecedor: JUDAH SERVICOS DE ENGENHARIA LTDA
+      cnpj_fornecedor: 01335973000144
+      valor: 5350.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-12-30'
+      id: 26989715000102-2-002593/2026
+    - objeto: TELEVISOR, TAMANHO TELA 75 POL, VOLTAGEM BIVOLT V, COR PRETO/PRATA, CARACTERÍSTICAS ADICIONAIS SMART TV, 4 K, WIFI. ENTRADAS HDMI/USB, CONVERSOR,
+        TIPO
+      fornecedor: MICROSENS S/A
+      cnpj_fornecedor: '78126950001126'
+      valor: 12068.18
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-12-31'
+      id: 26989715000102-2-002596/2026
+    - objeto: 'TELEVISOR, TAMANHO TELA 55 POL, VOLTAGEM BIVOLT V, CARACTERÍSTICAS ADICIONAIS ENTRADAS HDMI, USB, BLUETOOTH, WIFI, TIPO TELA LED, ACESSÓRIOS
+        CONTROLE '
+      fornecedor: METTA LTDA
+      cnpj_fornecedor: '34584079000167'
+      valor: 23400.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-12-31'
+      id: 26989715000102-2-002597/2026
+    - objeto: Aquisição de 200 (duzentas) Lâmpadas de led bulbo, luz branca de 12w. 100v-240v biv 6500k.
+      fornecedor: MAXIMUS FORNECIMENTOS LTDA
+      cnpj_fornecedor: '16933245000101'
+      valor: 1200.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2026-12-30'
+      id: 26989715000102-2-002600/2026
     - objeto: O objeto do presente instrumento é a contratação de empresa de engenharia para revitalização da área externa do edifício e cercamento do lote
         do Minis
       fornecedor: MUSSA CONSTRUTORA LTDA
@@ -3654,6 +3691,14 @@ orgaos:
       assinado: '2026-11-18'
       vigencia_fim: '2033-12-31'
       id: 26989715000102-2-002568/2026
+    - objeto: 'contratação direta da empresa DOMÍNIO EHS ASSESSORIA, CNPJ: 38.310.927/0001-09, para a prestação de serviços técnicos especializados de natureza
+        predo'
+      fornecedor: DOMINIO EHS ASSESSORIA LTDA
+      cnpj_fornecedor: '38310927000109'
+      valor: 14200.0
+      assinado: '2026-11-18'
+      vigencia_fim: '2026-12-04'
+      id: 26989715000102-2-002598/2026
     - objeto: Aquisição de Bebedouro Industrial, Máquina de gelo e freezer para o Ministério Público em Minas Gerais.
       fornecedor: MMO IMPORTACAO E DISTRIBUICAO LTDA
       cnpj_fornecedor: '65125756000102'
@@ -3776,6 +3821,14 @@ orgaos:
       assinado: '2026-11-16'
       vigencia_fim: '2026-12-16'
       id: 26989715000102-2-002562/2026
+    - objeto: contratação de empresa para prestação de serviços continuados de manutenção preventiva e corretiva dos sistemas ininterruptos de energia -
+        UPS (no bre
+      fornecedor: A FORCA COMERCIAL E SERVICOS LTDA
+      cnpj_fornecedor: '03325530000106'
+      valor: 642838.39
+      assinado: '2026-11-16'
+      vigencia_fim: '2027-11-15'
+      id: 26989715000102-2-002601/2026
     - objeto: 'prestação de serviços técnicos continuados de manutenção
 
         preventiva, preditiva e corretiva do equipamento Grupo Motor-Gerador – GMG instalado no
@@ -3809,77 +3862,20 @@ orgaos:
       assinado: '2026-11-13'
       vigencia_fim: '2026-12-31'
       id: 26989715000102-2-002506/2026
-    - objeto: Limpeza e polimento de vidros, com remoção de manchas, poeira e resíduos dos guarda-corpos dos mezaninos da PR/PI
-      fornecedor: WACS CONTROLE AMBIENTAL LTDA
-      cnpj_fornecedor: '69127352000109'
-      valor: 6500.0
-      assinado: '2026-11-13'
-      vigencia_fim: '2027-02-13'
-      id: 26989715000102-2-002509/2026
-    - objeto: 'AQUISICAO DE PLACAS DE SINALIZACAO PARA INDICACAO DOS ESTACIONAMENTOS, DAS PORTAS DOS
-
-        BANHEIROS PCD E DO HORARIO DE ATENDIMENTO DA PRMA'
-      fornecedor: TORY BRINDES LTDA
-      cnpj_fornecedor: '41487364000125'
-      valor: 485.0
-      assinado: '2026-11-13'
-      vigencia_fim: '2026-12-13'
-      id: 26989715000102-2-002511/2026
-    - objeto: Contratação de empresa especializada para fornecimento de equipamentos de segurança (Gravador NVR e disco rígido), para a Procuradoria da
-        República na
-      fornecedor: M. G. AGUILA COMERCIO DE PRODUTOS ELETRONICOS LTDA
-      cnpj_fornecedor: '24198993000116'
-      valor: 26509.74
-      assinado: '2026-11-13'
-      vigencia_fim: '2026-12-31'
-      id: 26989715000102-2-002519/2026
-    - objeto: 'Contratação de empresa especializada para prestação de serviços de manutenção preventiva e corretiva, conservação e assistência técnica de
-        elevadores '
-      fornecedor: ELEVADORES ELBO LTDA
-      cnpj_fornecedor: '33127721000116'
-      valor: 32400.0
-      assinado: '2026-11-13'
-      vigencia_fim: '2027-11-15'
-      id: 26989715000102-2-002541/2026
-    - objeto: 'CONTRATACAO DE EMPRESA ESPECIALIZADA PARA FORNECIMENTO, COM ENTREGA UNICA E IMEDIATA, DE MATERIAIS DE LIMPEZA E GUARDANAPO DE PAPEL A PROCURADORIA
-        DA '
-      fornecedor: D V DE OLIVEIRA FRAGOSO
-      cnpj_fornecedor: '61566456000108'
-      valor: 15581.1
-      assinado: '2026-11-13'
-      vigencia_fim: '2026-12-17'
-      id: 26989715000102-2-002542/2026
-    - objeto: AQUISICAO DE MATERIAIS DE LIMPEZA E HIGIENE PARA ATENDER AS NECESSIDADES DA PRM/CAXIAS/MA
-      fornecedor: F ERIDAN CAVALCANTE COMERCIO
-      cnpj_fornecedor: '69393932000148'
-      valor: 2979.55
-      assinado: '2026-11-13'
-      vigencia_fim: '2026-12-13'
-      id: 26989715000102-2-002543/2026
-    - objeto: 'Serviços de gerenciamento e administração da frota de veículos e grupos geradores do Ministério Público Federal (MPF), sem mão de obra residente,
-        por '
-      fornecedor: PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA
-      cnpj_fornecedor: 05340639000130
-      valor: 472994.65
-      assinado: '2026-11-13'
-      vigencia_fim: '2028-11-29'
-      id: 26989715000102-2-002546/2026
-    - objeto: Contratação direta do(a) docente Valéria Emília de Aquino para ministrar 2 h/a no curso "Estudos de Jurisprudência sobre Direito Internacional
-        Ambient
-      fornecedor: VALERIA EMILIA DE AQUINO
-      cnpj_fornecedor: 09045532646
-      valor: 1200.0
-      assinado: '2026-11-13'
-      vigencia_fim: '2026-12-03'
-      id: 26989715000102-2-002547/2026
   br-tribunal-regional-federal-da-5a-regiao:
     nome: Tribunal Regional Federal da 5ª Região
-    contratos: 531
-    valor: 562629260.16
+    contratos: 536
+    valor: 563902639.2
     fornecedores_top:
     - nome: LANLINK SOLUCOES E COMERCIALIZACAO EM INFORMATICA S/A
       n: 1
       valor: 2438982.05
+    - nome: INPHOCO SERVICOS DE TECNOLOGIA DA INFORMACAO LTDA
+      n: 1
+      valor: 841382.64
+    - nome: MC BRASIL IMPORTADORA E COMERCIO LTDA
+      n: 1
+      valor: 336882.0
     - nome: UNIMED ODONTO S.A
       n: 1
       valor: 134937.9
@@ -3895,13 +3891,39 @@ orgaos:
     - nome: FREITAS TELES CONSTRUCAO LTDA
       n: 2
       valor: 78587.92
-    - nome: L N CASTAGNARO  LTDA
-      n: 1
-      valor: 59850.0
-    - nome: F N DE ALMEIDA LTDA
-      n: 1
-      valor: 58400.0
     recentes:
+    - objeto: Serviço de manutenção corretiva de 01 (uma) porta de abrir de vidro temperado, localizada no acesso principal da 5ª Vara do Edifício Rio Negro,
+        nas de
+      fornecedor: NAVTEK COMERCIO E SERVICOS DE ENGENHARIA LTDA
+      cnpj_fornecedor: '55961220000173'
+      valor: 2498.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2026-12-31'
+      id: 00508903000188-2-001677/2026
+    - objeto: 'Serviço de execução do forro de gesso e tratamento de fissuras na laje de cobertura do Edifício Rio Solimões, nas dependências da Seção Judiciária
+        do '
+      fornecedor: L C V DA CONCEICAO
+      cnpj_fornecedor: '11553456000103'
+      valor: 41390.0
+      assinado: '2026-11-24'
+      vigencia_fim: '2026-12-31'
+      id: 00508903000188-2-001678/2026
+    - objeto: prestação dos serviços de operação contínua de central de serviços de TI (service desk), compreendendo o atendimento e suporte técnico de
+        1º e 2º níve
+      fornecedor: INPHOCO SERVICOS DE TECNOLOGIA DA INFORMACAO LTDA
+      cnpj_fornecedor: 07351590000146
+      valor: 841382.64
+      assinado: '2026-11-23'
+      vigencia_fim: '2029-11-23'
+      id: 00508903000188-2-001675/2026
+    - objeto: Contrato é aquisição de coletes balísticos e equipamentos diversos, itens 01 e 02 da ARP n. 47/2024, observados o Edital (8588243), o Termo
+        de Referên
+      fornecedor: MC BRASIL IMPORTADORA E COMERCIO LTDA
+      cnpj_fornecedor: '48724321000165'
+      valor: 336882.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2027-03-04'
+      id: 00508903000188-2-001676/2026
     - objeto: Confecção e fornecimento de brindes institucionais para a Seção Judiciária do Amazonas.
       fornecedor: COMPANHIA DAS BANDEIRAS E ACESSORIOS LTDA
       cnpj_fornecedor: '46884905000172'
@@ -4167,66 +4189,35 @@ orgaos:
       assinado: '2026-11-12'
       vigencia_fim: '2027-02-20'
       id: 00508903000188-2-001617/2026
-    - objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇO CONTÍNUO DE MANUTENÇÃO PREVENTIVA E CORRETIVA NO CONJUNTO DE EQUIPAMENTOS QUE
-        TRANSFORM
-      fornecedor: JOSE VIRGILIO DOS SANTOS FALCAO E CIA LTDA
-      cnpj_fornecedor: '22498185000149'
-      valor: 44758.8
-      assinado: '2026-11-12'
-      vigencia_fim: '2031-11-30'
-      id: 00508903000188-2-001618/2026
-    - objeto: O objeto do presente instrumento é a contratação, por dispensa de licitação, de Organismo de Verificação e Validação - OVV, acreditado pelo
-        INMETRO pa
-      fornecedor: ECOGEST PROJETOS E INOVACOES SUSTENTAVEIS LTDA
-      cnpj_fornecedor: '32029690000106'
-      valor: 6350.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2027-04-10'
-      id: 00508903000188-2-001620/2026
-    - objeto: FORNECIMENTO DE MOBILIÁRIO
-      fornecedor: UBEFLEX COMERCIO LTDA
-      cnpj_fornecedor: '47509554000182'
-      valor: 10048.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2027-01-31'
-      id: 00508903000188-2-001624/2026
-    - objeto: 'Fornecimento e montagem de mobiliário, conforme especificado no Termo de Referência e Anexos do Edital do Pregão acima referenciado, parte
-        integrante '
-      fornecedor: BORTOLINI INDUSTRIA DE MOVEIS LTDA
-      cnpj_fornecedor: '90051160000152'
-      valor: 54754.31
-      assinado: '2026-11-12'
-      vigencia_fim: '2027-02-20'
-      id: 00508903000188-2-001625/2026
   br-receita-federal-do-brasil:
     nome: Secretaria Especial da Receita Federal do Brasil
-    contratos: 7617
-    valor: 460457128.0
+    contratos: 7674
+    valor: 461750409.0
     fornecedores_top:
     - nome: JNA TELECOMUNICACOES LTDA
       n: 2
       valor: 3477000.0
-    - nome: BRICS MINING LTDA
-      n: 3
-      valor: 1616000.0
-    - nome: RL COMERCIO DE UTILIDADES E VARIEDADES LTDA
-      n: 1
-      valor: 564398.0
     - nome: CAZCA FABRICACAO DE EMBALAGENS DE MATERIAL PLASTICO LTDA
       n: 4
       valor: 425000.0
     - nome: CARLOS FERNANDO SCHMIDT BANDEIRA
       n: 2
       valor: 259235.0
-    - nome: ANTONIO CARLOS DE SOUZA JARETTA
-      n: 1
-      valor: 201000.0
     - nome: APARECIDO CAMAROTTO GIMENES
       n: 1
       valor: 174333.0
-    - nome: MARCELO ISMAEL DE LIMA CHAGAS
+    - nome: ELIN IMPORTS COM DE VARIEDADES LTDA
       n: 1
-      valor: 140000.0
+      valor: 135200.0
+    - nome: RMM GESTAO AMBIENTAL DE RESIDUOS LTDA
+      n: 3
+      valor: 119600.0
+    - nome: F C COMERCIO DE INFORMATICA LTDA
+      n: 7
+      valor: 110900.0
+    - nome: FABIO BRIZOLA DA SILVA 94488479049
+      n: 1
+      valor: 94000.0
     recentes:
     - objeto: Alienação de mercadorias apreendidas pela Receita Federal
       fornecedor: RL UTILIDADES LTDA
@@ -4860,9 +4851,6 @@ orgaos:
     contratos: 2877
     valor: 339141728.87
     fornecedores_top:
-    - nome: FUNDACAO DE AMPARO A PESQUISA E EXTENSAO UNIVERSITARIA
-      n: 1
-      valor: 94544605.0
     - nome: TORINO INFORMATICA LTDA..
       n: 1
       valor: 249000.0
@@ -4884,6 +4872,9 @@ orgaos:
     - nome: D'LA COSTA COMERCIO DE PESCADOS LTDA
       n: 1
       valor: 47000.0
+    - nome: COMERCIO DE ALIMENTOS JOIA LTDA
+      n: 1
+      valor: 45656.24
     recentes:
     - objeto: 'CONTRATAÇÃO DE SERVIÇOS COMUNS DE ENGENHARIA PARA A
 
@@ -5840,12 +5831,9 @@ orgaos:
       id: 00038174000143-2-000703/2026
   br-tribunal-superior-eleitoral:
     nome: Tribunal Superior Eleitoral
-    contratos: 1862
-    valor: 297751639.27
+    contratos: 1863
+    valor: 297766639.27
     fornecedores_top:
-    - nome: APPROACH TECNOLOGIA LTDA
-      n: 1
-      valor: 3210053.0
     - nome: BLOCKBIT TECNOLOGIA LTDA
       n: 1
       valor: 656895.31
@@ -5867,6 +5855,9 @@ orgaos:
     - nome: GLOBO COMERCIO DE INFORMATICA LTDA
       n: 1
       valor: 134900.0
+    - nome: J M COVRE COMUNICACAO E MARKETING LTDA
+      n: 3
+      valor: 77687.0
     recentes:
     - objeto: CONTRATAÇÃO DE SERVIÇOS CONTÍNUOS DE TELEFONIA MÓVEL PESSOAL DE DADOS E VOZ (SMP) E GERENCIAMENTO DE DISPOSITIVOS MÓVEIS (MDM)
       fornecedor: CLARO S.A.
@@ -5904,6 +5895,15 @@ orgaos:
       assinado: '2026-11-19'
       vigencia_fim: '2027-05-19'
       id: 00509018000113-2-004535/2026
+    - objeto: 'Ação educativa e preventiva intitulada Encontros de Promoção da Saúde Mental com Lideranças, sob o
+
+        tema Saúde Mental, Segurança Psicológica e Relações'
+      fornecedor: VERTEX DESENVOLVIMENTO ORGANIZACIONAL LTDA
+      cnpj_fornecedor: '65088870000100'
+      valor: 15000.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2027-03-31'
+      id: 00509018000113-2-004536/2026
     - objeto: SERVIÇOS DE ADEQUAÇÕES NA ÁREA DE ACESSO PRINCIPAL DA SEDE DO TRE/SE, COM RECONFIGURAÇÃO DA GUARITA E DO GRADIL DA FACHADA, INCLUINDO ALTERAÇÕES
         NO AC
       fornecedor: SOLUTH ENGENHARIA LTDA
@@ -6157,13 +6157,6 @@ orgaos:
       assinado: '2026-11-13'
       vigencia_fim: '2026-12-12'
       id: 00509018000113-2-004466/2026
-    - objeto: AQUISIÇÃO DE MATERIAL CONSUMO (FITA ADESIVA TIMBRADA)
-      fornecedor: ONADIR SERRATO JUNIOR
-      cnpj_fornecedor: '23935375000149'
-      valor: 4130.0
-      assinado: '2026-11-13'
-      vigencia_fim: '2027-11-13'
-      id: 00509018000113-2-004479/2026
   br-ministerio-das-comunicacoes:
     nome: Ministério das Comunicações
     contratos: 11
@@ -6283,8 +6276,8 @@ orgaos:
       id: 37753638000103-2-000068/2026
   br-tribunal-de-contas-da-uniao:
     nome: Tribunal de Contas da União
-    contratos: 136
-    valor: 209203540.7
+    contratos: 142
+    valor: 209392468.2
     fornecedores_top:
     - nome: G&E SERVICOS TERCEIRIZADOS LTDA
       n: 1
@@ -6301,12 +6294,12 @@ orgaos:
     - nome: JAILDO MARINHO DA COSTA
       n: 1
       valor: 159687.5
-    - nome: ROXY ENTRETENIMENTO LTDA.
-      n: 1
-      valor: 133815.0
     - nome: AGEM TECNOLOGIA DISTRIBUIDORA LTDA
       n: 1
       valor: 102500.0
+    - nome: ASSOCIACAO DOS MEMBROS DOS TRIBUNAIS DE CONTAS D BRASIL
+      n: 1
+      valor: 92400.0
     - nome: PARTNERS PARTICIPACOES LTDA
       n: 1
       valor: 63386.64
@@ -6366,6 +6359,13 @@ orgaos:
       assinado: '2026-11-18'
       vigencia_fim: '2026-12-31'
       id: 00414607000118-2-000434/2026
+    - objeto: inscrições em evento externo ao TCU - X Encontro Nacional dos Tribunais de Contas (ENTC)
+      fornecedor: ASSOCIACAO DOS MEMBROS DOS TRIBUNAIS DE CONTAS D BRASIL
+      cnpj_fornecedor: '37161122000170'
+      valor: 92400.0
+      assinado: '2026-11-16'
+      vigencia_fim: '2026-11-27'
+      id: 00414607000118-2-000435/2026
     - objeto: Contratação de serviço de solução integrada e completa para a proteção de dados do Tribunal de Contas da União (TCU), composta por software
         de backup,
       fornecedor: PROTECT4 SERVICOS EM TECNOLOGIA DA INFORMACAO LTDA
@@ -6475,6 +6475,14 @@ orgaos:
       assinado: '2026-10-28'
       vigencia_fim: '2027-10-27'
       id: 00414607000118-2-000395/2026
+    - objeto: "Contrato de empresa para confeccao de tres placas tateis com reproducoes de obras do artista Pierre-Auguste Renoir e respectivos suportes\
+        \ de parede, \n"
+      fornecedor: CASA DO BRAILLE SINALIZACAO VISUAL E TATIL LTDA
+      cnpj_fornecedor: 09379831000190
+      valor: 12300.0
+      assinado: '2026-10-28'
+      vigencia_fim: '2026-12-31'
+      id: 00414607000118-2-000438/2026
     - objeto: 'Contrato de Examinador de TCC A experiencia do TCU com Contratacoes Publicas para Inovacao: Aplicabilidade da Encomenda Tecnologica (ETEC)
         e do Contra'
       fornecedor: RAFAEL CARVALHO DE FASSIO
@@ -6611,22 +6619,6 @@ orgaos:
       assinado: '2026-10-22'
       vigencia_fim: '2027-01-22'
       id: 00414607000118-2-000410/2026
-    - objeto: Aquisição de 1 placa adaptadora para bateria SmallRig V-Mount com abraçadeira integrada para fixação em pedestal de iluminação, item 12 da
-        Dispensa El
-      fornecedor: SANTECH SOLUCOES TECNOLOGICAS LTDA
-      cnpj_fornecedor: '67634259000165'
-      valor: 614.0
-      assinado: '2026-10-22'
-      vigencia_fim: '2027-01-22'
-      id: 00414607000118-2-000411/2026
-    - objeto: "Inscricao em evento externo - Impactos da Reforma Tributaria nas Contratacoes Publicas. LOCAL: XX. PERIODO: 03 A 06/11/2026. MODALIDADE:\
-        \ \ntele presenc"
-      fornecedor: ZENITE INFORMACAO E CONSULTORIA S/A
-      cnpj_fornecedor: '86781069000115'
-      valor: 18900.0
-      assinado: '2026-10-21'
-      vigencia_fim: '2026-11-30'
-      id: 00414607000118-2-000376/2026
   br-camara-dos-deputados:
     nome: Câmara dos Deputados
     contratos: 34
@@ -6946,9 +6938,6 @@ orgaos:
     - nome: PLANSUL PLANEJAMENTO E CONSULTORIA LTDA
       n: 1
       valor: 16782480.42
-    - nome: ZELO LOCACAO DE MAO DE OBRA LTDA
-      n: 1
-      valor: 7791868.8
     - nome: MPIT TRANSPORTES LTDA
       n: 1
       valor: 7528800.0
@@ -6961,6 +6950,9 @@ orgaos:
     - nome: ETHER CITY DESENVOLVIMENTO E LICENCIAMENTO  DE PROGRAMAS DE COMPUTADOR LTDA
       n: 1
       valor: 3300000.0
+    - nome: GRUPO RL SOLUCOES E APOIO LTDA
+      n: 1
+      valor: 3189490.5
     recentes:
     - objeto: O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS CONTÍNUOS DE VIGILÂNCIA PATRIMONIAL, ARMADA, DIURNA E NOTURNA, A SEREM EXECUTADOS
         COM REG
@@ -7601,8 +7593,8 @@ orgaos:
       id: 00394445000101-2-000288/2026
   br-fundacao-universidade-federal-de-vicosa:
     nome: Fundação Universidade Federal de Viçosa
-    contratos: 1228
-    valor: 130495930.33
+    contratos: 1230
+    valor: 130502885.33
     fornecedores_top:
     - nome: CEMIG DISTRIBUICAO S.A
       n: 2
@@ -7613,9 +7605,6 @@ orgaos:
     - nome: FUNDACAO ARTHUR BERNARDES
       n: 1
       valor: 400000.0
-    - nome: SANTIAGO & CINTRA IMPORTACAO E EXPORTACAO LTDA
-      n: 1
-      valor: 50040.0
     - nome: COMERCIAL COIMBRENSE LTDA
       n: 1
       valor: 50000.25
@@ -7628,6 +7617,9 @@ orgaos:
     - nome: LUCIANO QUEIROZ ALMEIDA E CIA LTDA
       n: 1
       valor: 31093.44
+    - nome: LICITA VICOSA COMERCIO EM GERAL LTDA
+      n: 5
+      valor: 17343.99
     recentes:
     - objeto: SERVIÇOS DE HOSPEDAGEM DE SISTEMA DE CORREIO ELETRONICO - LICENÇAS GOOGLE WORKSPACE FOR EDUCATION PLUS
       fornecedor: REEDUCATION CONSULTORIA E TECNOLOGIA LTDA.
@@ -7930,27 +7922,27 @@ orgaos:
     - nome: NORDICA VEICULOS S/A
       n: 1
       valor: 7750000.0
-    - nome: FUNDACAO DE APOIO A EDUCACAO, PESQUISA E DESENVOLVIMENTO CIENTIFICO E TECNOLOGIC
-      n: 5
-      valor: 3128198.0
     - nome: 5S ENGENHARIA LTDA
       n: 1
       valor: 1568000.0
-    - nome: T. Z. CONECTIVIDADE LTDA
-      n: 1
-      valor: 1050126.0
     - nome: MASCARELLO - CARROCERIAS E ONIBUS LTDA
       n: 1
       valor: 802000.0
+    - nome: FUNDACAO DE APOIO A EDUCACAO, PESQUISA E DESENVOLVIMENTO CIENTIFICO E TECNOLOGIC
+      n: 1
+      valor: 364500.0
     - nome: L. C. DA SILVA SERVICOS LTDA
       n: 2
       valor: 328074.75
     - nome: DWG CONSTRUCOES LTDA
       n: 1
       valor: 123781.73
-    - nome: 3D SLIM TECNOLOGIA COMERCIO DE EQUIPAMENTOS LTDA
-      n: 2
-      valor: 35596.0
+    - nome: OTIMIZE ENGENHARIA E COMERCIO LTDA
+      n: 1
+      valor: 14800.32
+    - nome: LTA-RH INFORMATICA, COMERCIO, REPRESENTACOES LTDA
+      n: 1
+      valor: 14700.0
     recentes:
     - objeto: AQUISIÇÃO DE EQUIPAMENTOS DE ÁUDIO PARA ATENDER AS DEMANDA DA COMISSÃO DE CULTURA DO CAMPUS APUCARANA.
       fornecedor: LICITMAIS E INTERMEDIACAO DE NEGOCIOS LTDA
@@ -8247,18 +8239,12 @@ orgaos:
       id: 75101873000190-2-001505/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-sao-paulo:
     nome: Instituto Federal de Educação, Ciência e Tecnologia de São Paulo
-    contratos: 2526
-    valor: 106046968.32
+    contratos: 2532
+    valor: 106094765.31
     fornecedores_top:
     - nome: CATEDRAL DE SERVICOS LTDA
       n: 1
       valor: 449880.0
-    - nome: WRP SERVICOS ESPECIALIZADOS LTDA
-      n: 1
-      valor: 360000.0
-    - nome: COZIL EQUIPAMENTOS INDUSTRIAIS LTDA
-      n: 1
-      valor: 352930.44
     - nome: ELEVACO LTDA
       n: 1
       valor: 159000.0
@@ -8274,6 +8260,12 @@ orgaos:
     - nome: ARTH SERVICOS ELETRICO LTDA
       n: 1
       valor: 56686.56
+    - nome: FUNDACAO ARTHUR BERNARDES
+      n: 1
+      valor: 50000.0
+    - nome: ABC AGRICOLA PRODUTOS AGROPECUARIOS LTDA
+      n: 1
+      valor: 48245.0
     recentes:
     - objeto: 'CONTRATAÇÃO DE SOLUÇÃO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DE O
 
@@ -10480,18 +10472,18 @@ orgaos:
       id: 07421906000129-2-000087/2026
   br-universidade-federal-do-rio-grande-do-sul:
     nome: Universidade Federal do Rio Grande do Sul
-    contratos: 325
-    valor: 69883394.43
+    contratos: 331
+    valor: 69913204.61
     fornecedores_top:
     - nome: K2 IT LTDA
       n: 3
       valor: 163223.67
-    - nome: DIGIPLUS TECNOLOGIA LTDA
-      n: 10
-      valor: 134216.91
     - nome: NOVA ERA TECNOLOGIA LTDA
       n: 2
       valor: 73548.18
+    - nome: DIGIPLUS TECNOLOGIA LTDA
+      n: 6
+      valor: 72570.7
     - nome: COMPWIRE INFORMATICA LTDA
       n: 4
       valor: 58283.25
@@ -10504,9 +10496,9 @@ orgaos:
     - nome: JH2P-ENGENHARIA, CONSTRUCAO E DECORACAO LTDA
       n: 5
       valor: 38004.33
-    - nome: 2A FABRICACAO DE ESQUADRIAS DE ACO LTDA
-      n: 2
-      valor: 30949.37
+    - nome: RENTALSUL LOCACOES LTDA
+      n: 1
+      valor: 30777.97
     recentes:
     - objeto: ITEM 19 - CONFECÇÃO / INSTALAÇÃO - CALHA. 2026NE03687
       fornecedor: JH2P-ENGENHARIA, CONSTRUCAO E DECORACAO LTDA
@@ -10792,15 +10784,15 @@ orgaos:
       id: 92969856000198-2-001186/2026
   br-universidade-federal-de-goias:
     nome: Universidade Federal de Goiás
-    contratos: 211
-    valor: 63413315.89
+    contratos: 212
+    valor: 63416595.89
     fornecedores_top:
     - nome: REAL JG FACILITIES S/A
       n: 1
       valor: 14620100.64
     - nome: FUNDACAO DE APOIO A PESQUISA
-      n: 9
-      valor: 12460923.85
+      n: 7
+      valor: 10112836.3
     - nome: FUNDACAO DE APOIO A GESTAO DE SERVICOS E PROJETOS EM SAUDE - FAGEP
       n: 2
       valor: 4360385.75
@@ -11678,18 +11670,12 @@ orgaos:
       id: 02313673000127-2-000158/2026
   br-senado-federal:
     nome: Senado Federal
-    contratos: 71
-    valor: 56601712.87
+    contratos: 72
+    valor: 57136080.87
     fornecedores_top:
-    - nome: AGRADA CONSTRUCOES E SERVICOS LTDA
-      n: 1
-      valor: 15342728.49
     - nome: BGVALLE CONSTRUCOES E REFORMAS LTDA
       n: 1
       valor: 9899163.82
-    - nome: NEFRUS SERVICO DE SAUDE E NEFROLOGIA LTDA
-      n: 1
-      valor: 1790599.35
     - nome: LANCE TECNOLOGIA MATERIAIS E SERVICOS LTDA
       n: 1
       valor: 1175682.0
@@ -11702,9 +11688,15 @@ orgaos:
     - nome: EYTAN MAGAL - SOLUCOES E GERENCIAMENTO DE SEGURANCA LTDA.
       n: 1
       valor: 568000.0
+    - nome: LINIK MONTAGENS & EVENTOS LTDA
+      n: 1
+      valor: 534368.0
     - nome: OXIHIPERBARICA TRATAMENTOS HIPERBARICA, FERIDAS E ESTOMATERAPIA LTDA
       n: 1
       valor: 400680.75
+    - nome: BIGRAPHICS COMERCIO DE PRODUTOS GRAFICOS LTDA
+      n: 2
+      valor: 378053.87
     recentes:
     - objeto: 'O presente instrumento tem por objeto a aquisição de consumíveis de manutenção industrial e itens sobressalentes de produção inerentes à
         continuidade '
@@ -11905,6 +11897,14 @@ orgaos:
       assinado: '2026-11-04'
       vigencia_fim: '2027-11-04'
       id: 00530279000115-2-000277/2026
+    - objeto: Prestação de serviços de soluções em estandes e eventos, com objetivo de viabilizar a participação do Senado Federal exclusivamente em eventos
+        literár
+      fornecedor: LINIK MONTAGENS & EVENTOS LTDA
+      cnpj_fornecedor: '10665433000110'
+      valor: 534368.0
+      assinado: '2026-11-04'
+      vigencia_fim: '2027-11-04'
+      id: 00530279000115-2-000296/2026
     - objeto: O presente instrumento tem por objeto o fornecimento de peças para manutenção de máquinas gráficas do Serviço de Acabamento da Secretaria
         de Editoraçã
       fornecedor: KCG PARTS LTDA
@@ -12014,14 +12014,6 @@ orgaos:
       assinado: '2026-10-22'
       vigencia_fim: '2027-10-22'
       id: 00530279000115-2-000251/2026
-    - objeto: Prestação de serviços de assistência à saúde no Distrito Federal aos beneficiários inscritos o Sistema Integrado de Saúde do Senado Federal
-        – SIS, aos
-      fornecedor: CENTRO DE IMAGENS RADIOGRAFICAS LTDA
-      cnpj_fornecedor: 05475877000152
-      valor: 308110.4
-      assinado: '2026-10-22'
-      vigencia_fim: '2031-10-22'
-      id: 00530279000115-2-000252/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-sertao-pernambucano:
     nome: Instituto Federal de Educação, Ciência e Tecnologia do Sertão Pernambucano
     contratos: 39
@@ -13223,30 +13215,30 @@ orgaos:
     contratos: 686
     valor: 46852974.56
     fornecedores_top:
-    - nome: WAVE TECNOLOGIAS EM SISTEMAS AUDIOVISUAIS LTDA
-      n: 1
-      valor: 626237.0
     - nome: FUNDACAO DE DESENVOLVIMENTO DA PESQUISA
       n: 1
       valor: 600000.0
-    - nome: AC&F SERVICOS TECNICOS LTDA
-      n: 1
-      valor: 551612.0
     - nome: FUNDACAO DE CIENCIA APLICACOES E TECNOLOGIA ESPACIAIS
       n: 1
       valor: 500000.0
-    - nome: BLOCKBIT TECNOLOGIA LTDA
-      n: 2
-      valor: 197731.72
     - nome: PRO-SERVICE SERVICOS PROFISSIONAIS E ESPECIALIZADOS LTDA
       n: 1
       valor: 165808.02
-    - nome: FUNDACAO DE APOIO AO DESENVOLVIMENTO DA COMPUTACAO CIENTIFICA - FACC
+    - nome: J R MACHADO IMP. E EXP LTDA
+      n: 5
+      valor: 87670.0
+    - nome: 64.374.859 JULIARA MORAES SOUSA DOS SANTOS
       n: 1
-      valor: 160080.0
-    - nome: SULCLEAN SERVICOS LTDA
+      valor: 65600.0
+    - nome: CM COMANDOS LINEARES LTDA
       n: 1
-      valor: 117700.0
+      valor: 64200.0
+    - nome: NOVA PRESTADORA DE SERVICOS LTDA
+      n: 1
+      valor: 62927.16
+    - nome: RAITH AMERICA, INC
+      n: 1
+      valor: 25000.0
     recentes:
     - objeto: CONTRATAÇÃO DA FUNDAÇÃO DE DESENVOLVIMENTO DA PESQUISA – FUNDEP COM A FINALIDADE DE DAR APOIO À GESTÃO ADMINISTRATIVA E FINANCEIRA AO PROJETO
         “SISTEMA
@@ -14256,8 +14248,8 @@ orgaos:
       id: 29979036000140-2-000366/2026
   br-universidade-federal-do-rio-grande-do-norte:
     nome: Universidade Federal do Rio Grande do Norte
-    contratos: 1963
-    valor: 40217707.75
+    contratos: 2011
+    valor: 40302722.13
     fornecedores_top:
     - nome: FUNDACAO NORTE RIO GRANDENSE DE PESQUISA E CULTURA
       n: 4
@@ -14269,11 +14261,8 @@ orgaos:
       n: 2
       valor: 141269.6
     - nome: MANUEL OSORIO DOS SANTOS
-      n: 3
-      valor: 53605.4
-    - nome: SECCON INDUSTRIA COMERCIO LTDA.
-      n: 1
-      valor: 50020.0
+      n: 2
+      valor: 51819.0
     - nome: ARPLAN ENGENHARIA TERMICA LTDA
       n: 1
       valor: 39810.0
@@ -14283,6 +14272,9 @@ orgaos:
     - nome: VERTYS SOLAR LTDA
       n: 1
       valor: 29260.0
+    - nome: RUSSELL COMERCIO E CONSTRUCAO LTDA
+      n: 2
+      valor: 23206.0
     recentes:
     - objeto: SM 31412 2026 ADM CCS
       fornecedor: FRIOVIX INDUSTRIA E COMERCIO DE REFRIGERACAO LTDA
@@ -14573,8 +14565,8 @@ orgaos:
       id: 24365710000183-2-001520/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana:
     nome: Instituto Federal de Educação, Ciência e Tecnologia do Paraná
-    contratos: 1100
-    valor: 39993370.61
+    contratos: 1103
+    valor: 40004571.81
     fornecedores_top:
     - nome: LJS COMERCIO E SERVICOS LTDA
       n: 7
@@ -14591,15 +14583,15 @@ orgaos:
     - nome: GF CONSTRUTORA LTDA
       n: 1
       valor: 549000.0
-    - nome: AMERICA BRASIL SUL SERVICOS LTDA
-      n: 1
-      valor: 276238.2
     - nome: ASSOCIACAO DOS PRODUTORES ORGANICOS DE ASSIS CHATEAUBRIAND
       n: 1
       valor: 103034.05
     - nome: 64.615.951 TAYNA NEIVA VIEIRA
       n: 2
       valor: 49210.58
+    - nome: COOPERATIVA DE AGROECOLOGIA E DA AGRICULTURA FAMILIAR - COPERFAM
+      n: 1
+      valor: 36642.53
     recentes:
     - objeto: PARA ATENDER DESPESA COM AQUISICAO DE MATERIAL DE CONSUMO PARA ATENDIMENTO DAS DEMANDAS DO CAMPUS CURITIBA DO IFPR, DISPENSA 439/2026 - UASG
         158009, P
@@ -15283,18 +15275,18 @@ orgaos:
     - nome: PRO-SYSTEMS INFORMATICA LTDA
       n: 1
       valor: 459779.0
-    - nome: VAREJAO L B LTDA
-      n: 2
-      valor: 356184.44
     - nome: FOCO TERCEIRIZACAO DE MAO DE OBRA LTDA
       n: 1
       valor: 264276.6
-    - nome: J DE MOURA VALE
-      n: 3
-      valor: 153864.0
     - nome: ECO FACILITIES LTDA
       n: 1
       valor: 100656.96
+    - nome: J DE MOURA VALE
+      n: 2
+      valor: 67668.6
+    - nome: GOLD COMERCIO E INDUSTRIA LTDA
+      n: 1
+      valor: 64326.0
     recentes:
     - objeto: CONTRATAÇÃO DE SERVIÇOS COMUNS DE ACIDENTES PESSOAIS PARA ESTUDANTES VINCULADOS AO INSTITUTO FEDERAL DO RIO GRANDE DO NORTE, CAMPUS JOÃO CÂMARA,
         MEDIA
@@ -15944,8 +15936,8 @@ orgaos:
       id: 10735145000194-2-000293/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-santa-catarina:
     nome: Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina
-    contratos: 211
-    valor: 35157995.0
+    contratos: 212
+    valor: 35193692.0
     fornecedores_top:
     - nome: AZ CONSTRUCOES LTDA
       n: 1
@@ -16268,8 +16260,8 @@ orgaos:
       id: 11402887000160-2-000356/2026
   br-ministerio-da-agricultura-e-pecuaria:
     nome: Ministério da Agricultura e Pecuária
-    contratos: 1004
-    valor: 34608887.18
+    contratos: 1005
+    valor: 34613083.18
     fornecedores_top:
     - nome: ESPACO & FORMA MOVEIS E DIVISORIAS LTDA
       n: 1
@@ -16858,9 +16850,6 @@ orgaos:
     - nome: LIDIANE SENA DE MORAIS
       n: 3
       valor: 224482.0
-    - nome: W & G ALIMENTOS LTDA.
-      n: 1
-      valor: 203226.3
     - nome: CATEDRAL DE SERVICOS LTDA
       n: 1
       valor: 172337.46
@@ -16876,6 +16865,9 @@ orgaos:
     - nome: GILDESIA RODRIGUES DA COSTA
       n: 1
       valor: 39886.6
+    - nome: JANICLEIDE LEAL DE SOUZA BEZERRA
+      n: 1
+      valor: 36043.5
     recentes:
     - objeto: CONTRATAÇÃO DE SERVIÇOS DE REPROGRAFIA, COM LOCAÇÃO DE EQUIPAMENTO MULTIFUNCIONAL, INCLUINDO FORNECIMENTO DE COPIADORA DIGITAL EM LINHA DE
         PRODUÇÃO PE
@@ -18009,12 +18001,12 @@ orgaos:
     - nome: SERVICO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO)
       n: 1
       valor: 37635.0
-    - nome: FORM FLEXOGRAFIA INDUSTRIA GRAFICA LTDA
-      n: 1
-      valor: 33720.0
     - nome: MATERIAL DE CONSTRUCAO SANTO ANTONIO DO CANAA LTDA
       n: 1
       valor: 33639.64
+    - nome: PORTAL TRANSPORTE E COMERCIO DE RESIDUOS E LOCACAO DE EQUIPAMENTOS LTDA
+      n: 1
+      valor: 23970.0
     recentes:
     - objeto: CONTRATAÇÃO DE SERVIÇOS DE CONFECÇÃO DE MATERIAIS GRÁFICOS E PROMOCIONAIS. PREGÃO ELETRÔNICO Nº 107/2026 (ITEM 5 BROCHE).
       fornecedor: 34.064.186 WAGNER MARQUES DE OLIVEIRA
@@ -18326,8 +18318,8 @@ orgaos:
       n: 1
       valor: 1950000.0
     - nome: JOSE CARLOS BRUM EVANGELHO LTDA
-      n: 9
-      valor: 523019.0
+      n: 8
+      valor: 521237.8
     - nome: FUNDACAO DE DESENVOLVIMENTO DA PESQUISA
       n: 1
       valor: 516000.0
@@ -19349,15 +19341,15 @@ orgaos:
     - nome: FUNDACAO DE APOIO A CIENCIA, CULTURA, ESTUDOS E PESQUISAS (FACEP)
       n: 1
       valor: 1062500.0
-    - nome: DPS EVENTOS LTDA
-      n: 2
-      valor: 125250.0
     - nome: METODO TELECOMUNICACOES E COMERCIO LTDA
       n: 1
       valor: 104100.0
     - nome: A. J. G. HACHEN LTDA
       n: 2
       valor: 23000.0
+    - nome: NICKS PHARMA INDUSTRIA E COMERCIO DE PRODUTOS HOSPITALARES LTDA
+      n: 1
+      valor: 19011.0
     recentes:
     - objeto: PRESTAÇÃO DE SUPORTE ADMINISTRATIVO E FINANCEIRO DA FUNDAÇÃO DE APOIO NOS TERMOS DO ART. 1º DA LEI Nº 8.958/1994 C.C. PARÁGRAFO ÚNICO DO ART.
         1º DO DE
@@ -19677,9 +19669,9 @@ orgaos:
     - nome: LOGISTICA LTDA
       n: 1
       valor: 48390.0
-    - nome: J. DE O. NOGUEIRA LTDA
-      n: 1
-      valor: 34800.0
+    - nome: FRANCISCO DE ASSIS CRISTO ROSAS 40614158249
+      n: 2
+      valor: 28635.0
     recentes:
     - objeto: EMPENHO EMITIDO PARA AQUISICAO DE PRODUTOS ALIMENTÍCIOS NECESSARIOS PARA ATENDER AO RESTAURANTE UNIVERSITARIO DA UFPA E A CASA DOS ESTUDANTES
         UNIVERSI
@@ -20003,9 +19995,6 @@ orgaos:
     contratos: 375
     valor: 27116945.63
     fornecedores_top:
-    - nome: FUNDACAO DE APOIO AO ENSINO, PESQUISA, EXTENSAO E INTERIORIZACAO DO IFAM
-      n: 1
-      valor: 9000000.0
     - nome: CAPUCHE TECNOCLIMA LTDA
       n: 1
       valor: 1377911.88
@@ -20027,6 +20016,9 @@ orgaos:
     - nome: ASSOCIACAO BRASILEIRA DE PROFESSORES DE NIVEL SUPERIOR II
       n: 1
       valor: 73295.0
+    - nome: PALOMA TURISMO LTDA
+      n: 1
+      valor: 50990.0
     recentes:
     - objeto: CONTRATAÇÃO DE SERVIÇOS COMUNS DE MANUTENÇÃO DE APARELHOS DE AR-CONDICIONADO E DE EQUIPAMENTOS DE REFRIGERAÇÃO
       fornecedor: FAZOLIN INFRAESTRUTURA E SERVICOS LTDA
@@ -20365,12 +20357,12 @@ orgaos:
     - nome: SERVICO FEDERAL DE PROCESSAMENTO DE DADOS (SERPRO)
       n: 1
       valor: 249998.34
-    - nome: NITROSUL NITROGENIO LTDA
-      n: 1
-      valor: 46163.97
     - nome: ESAFI - ESCOLA DE ADMINISTRACAO E TREINAMENTO LTDA
       n: 2
       valor: 8580.0
+    - nome: WHITE MARTINS GASES INDUSTRIAIS LTDA
+      n: 1
+      valor: 6715.0
     recentes:
     - objeto: 1.1. O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE SERVIÇOS COMUNS DE FORNECIMENTO E INSTALAÇÃO DE PELÍCULA DE PROTEÇÃO SOLAR, NA FACE
         INTERNA D
@@ -20692,8 +20684,8 @@ orgaos:
       id: 15461510000133-2-001240/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-minas-gerais:
     nome: Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais
-    contratos: 688
-    valor: 25149783.23
+    contratos: 707
+    valor: 25340241.34
     fornecedores_top:
     - nome: WATT CONSTRUTORA LTDA
       n: 4
@@ -21026,9 +21018,6 @@ orgaos:
     - nome: RJB - SERVICOS E PARTICIPACOES LTDA
       n: 1
       valor: 3384100.0
-    - nome: FIRMIANO SEGURANCA PATRIMONIAL LTDA
-      n: 1
-      valor: 3337957.8
     - nome: CEMAX ADMINISTRACAO E SERVICOS - EM RECUPERACAO JUDICIAL
       n: 11
       valor: 3013917.6
@@ -21047,6 +21036,9 @@ orgaos:
     - nome: KOPU TEXTIL LTDA
       n: 2
       valor: 631160.0
+    - nome: AAVA LOCACOES E TRANSPORTES LTDA
+      n: 1
+      valor: 308400.0
     recentes:
     - objeto: CONTRATAÇÃO DE OBRA DE REFORMA DO LABORATÓRIO DE QUÍMICA DO CAMPUS TIJUCA II, NAS CONDIÇÕES ESTABELECIDAS NO TERMO DE REFERÊNCIA.
       fornecedor: FORTIX ENGENHARIA E SOLUCOES LTDA
@@ -21580,8 +21572,8 @@ orgaos:
       id: 00043711000143-2-000199/2025
   br-universidade-federal-fluminense:
     nome: Universidade Federal Fluminense
-    contratos: 2023
-    valor: 23646971.51
+    contratos: 2025
+    valor: 23669882.67
     fornecedores_top:
     - nome: FUNDACAO EUCLIDES DA CUNHA DE APOIO INSTITUCIONAL A UFF
       n: 6
@@ -22246,8 +22238,8 @@ orgaos:
       id: 10673078000120-2-000260/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-ceara:
     nome: Instituto Federal de Educação, Ciência e Tecnologia do Ceará
-    contratos: 646
-    valor: 21073333.01
+    contratos: 647
+    valor: 21080983.01
     fornecedores_top:
     - nome: PROTEMAXI SEGURANCA PATRIMONIAL ARMADA LTDA
       n: 2
@@ -23342,8 +23334,8 @@ orgaos:
       id: 49582441000138-2-000064/2026
   br-companhia-de-pesquisa-de-recursos-minerais:
     nome: Companhia de Pesquisa de Recursos Minerais
-    contratos: 858
-    valor: 19502678.2
+    contratos: 866
+    valor: 19550435.95
     fornecedores_top:
     - nome: SHINE RIO SERVICOS LTDA
       n: 1
@@ -23366,9 +23358,9 @@ orgaos:
     - nome: GRAN SERVICE FACILITIES MANUTENCAO E SERVICOS LTDA
       n: 1
       valor: 74854.08
-    - nome: DUALBASE TECNOLOGIA ELETRONICA LTDA
+    - nome: RKG COMERCIO E DISTRIBUICAO LTDA
       n: 1
-      valor: 62250.0
+      valor: 58754.85
     recentes:
     - objeto: 'CONTRATAÇÃO DE SERVIÇOS DE EMPRESA ESPECIALIZADA PARA MANUTENÇÃO PREDIAL PREVENTIVA,
 
@@ -23970,9 +23962,6 @@ orgaos:
     - nome: QUALITY SERVICOS EMPRESARIAIS LTDA
       n: 2
       valor: 578974.2
-    - nome: MOBIE ATACADISTA E DISTRIBUIDORA LTDA.
-      n: 1
-      valor: 323760.0
     - nome: FANVO COMERCIAL LTDA
       n: 2
       valor: 225309.78
@@ -23982,6 +23971,9 @@ orgaos:
     - nome: ASSOCIACAO DOS TRABALHADORES AGRO-EXTRATIVISTAS DE EIRUNEPE
       n: 2
       valor: 117450.85
+    - nome: COMERCIAL ALMEIDA LTDA
+      n: 1
+      valor: 69801.2
     recentes:
     - objeto: CONTRATAÇÃO DA FAEPI PARA A PRESTAÇÃO DE SERVIÇOS DE APOIO ADMINISTRATIVO, FINANCEIRO, OPERACIONAL E LOGÍSTICO, NECESSÁRIOS À EXECUÇÃO DO
         PROJETO DE E
@@ -24657,24 +24649,24 @@ orgaos:
     - nome: TOTAL LINE COMERCIO E SERVICOS LTDA
       n: 1
       valor: 411000.0
-    - nome: DIVERSOS CREDORES ESTRANGEIROS
-      n: 2
-      valor: 327595.11
     - nome: FUNDACAO DA UNIVERSIDADE FEDERAL DO PARANA PARA O DESENVOLVIMENTO DA CIENCIA,TEC
-      n: 6
-      valor: 269798.75
+      n: 5
+      valor: 247749.2
     - nome: TORINO INFORMATICA LTDA..
       n: 1
       valor: 113833.16
     - nome: KL LOCACAO E COMERCIO DE EQUIPAMENTOS DE INFORMATICA LTDA
-      n: 2
-      valor: 85206.42
+      n: 1
+      valor: 78652.08
     - nome: LICITAPRO CONSULTORIA LTDA
       n: 1
       valor: 61407.4
-    - nome: CALL DISTRIBUIDORA LTDA
+    - nome: PANIFICADORA DOCE PAO LTDA
+      n: 3
+      valor: 18515.0
+    - nome: DIVERSOS CREDORES ESTRANGEIROS
       n: 1
-      valor: 54000.0
+      valor: 15850.95
     recentes:
     - objeto: AQUISIÇÃO DE ESTAÇÕES DE TRABALHO (DESKTOPS), COM GARANTIA ON-SITE
       fornecedor: TORINO INFORMATICA LTDA..
@@ -24975,9 +24967,6 @@ orgaos:
     - nome: FRIGORIFICO VIEIRA LTDA
       n: 1
       valor: 91738.5
-    - nome: VENTISOL DA AMAZONIA INDUSTRIA DE APARELHOS ELETRICOS LTDA
-      n: 2
-      valor: 67541.0
     - nome: COMERCIAL COIMBRENSE LTDA
       n: 1
       valor: 57872.5
@@ -24990,6 +24979,9 @@ orgaos:
     - nome: J P DISTRIBUIDORA DE CARNES LTDA
       n: 1
       valor: 21120.0
+    - nome: A. M. GAMBA ALIMENTOS
+      n: 1
+      valor: 18910.0
     recentes:
     - objeto: VALOR QUE SE EMPENHA NA AQUISIÇÃO DE MATERIAIS GRÁFICOS PARA O IFF CAMPUS CABO FRIO. DISPENSA N° 396/2026. PROCESSO N° 23321.001774.2026-78.
       fornecedor: LW SANTOS SERVICOS LTDA
@@ -25300,9 +25292,6 @@ orgaos:
     - nome: FUNDACAO ESCOLA POLITECNICA DA BAHIA
       n: 1
       valor: 4400000.0
-    - nome: YGOR PEREIRA DE SANTANNA
-      n: 3
-      valor: 767347.5
     - nome: FUNDACAO DE APOIO A PESQUISA E A EXTENSAO
       n: 2
       valor: 582683.98
@@ -25318,6 +25307,9 @@ orgaos:
     - nome: FUTURA CLIMATIZACAO E ENERGIA RENOVAVEL DISTRIBUIDORA COMERCIO E SERVICOS LTDA
       n: 1
       valor: 196800.0
+    - nome: M. B. SOLUCOES DIGITAIS LTDA
+      n: 1
+      valor: 139547.4
     recentes:
     - objeto: 'AQUISICAO DE EQUIPAMENTOS E INSUMOS DE AUDIO E VIDEO PARA ATENDER AS DEMANDAS DO CENTRO DE ARTES HUMANIDADES E LETRAS- CAHL/UFRB. PROCESSO:
         23007.0002'
@@ -25643,8 +25635,8 @@ orgaos:
       id: 07777800000162-2-000116/2026
   br-universidade-federal-do-rio-de-janeiro:
     nome: Universidade Federal do Rio de Janeiro
-    contratos: 1897
-    valor: 14828819.09
+    contratos: 1898
+    valor: 14837051.09
     fornecedores_top:
     - nome: CONSEG EQUIPAMENTOS E SISTEMAS CONTRA INCENDIO LTDA
       n: 1
@@ -25969,8 +25961,8 @@ orgaos:
       id: 33663683000116-2-001576/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-baiano:
     nome: Instituto Federal de Educação, Ciência e Tecnologia Baiano
-    contratos: 364
-    valor: 14406896.5
+    contratos: 365
+    valor: 14453313.6
     fornecedores_top:
     - nome: ESTILO SOLUCOES EMPRESARIAIS LTDA
       n: 2
@@ -26308,20 +26300,20 @@ orgaos:
       n: 1
       valor: 52600.0
     - nome: AMBARLAB PRODUTOS LABORATORIAIS LTDA
-      n: 8
-      valor: 50766.0
-    - nome: MAKIN COMERCIO ELETRONICO LTDA
+      n: 5
+      valor: 22670.0
+    - nome: PATRICIA MIRANDA COMERCIO E ASSESSORIA LTDA
       n: 1
-      valor: 40300.0
-    - nome: ESSENCIAL COMERCIO DE EQUIPAMENTOS MEDICOS E HOSPITALARES LTDA
+      valor: 15840.0
+    - nome: LIMATEC INDUSTRIA E SERVICOS LTDA
       n: 2
-      valor: 27470.0
-    - nome: CESAR RUBENS VARGAS DOS SANTOS
-      n: 2
-      valor: 16500.0
-    - nome: P & F IMPORTACAO E EXPORTACAO LTDA
+      valor: 12950.0
+    - nome: CENIRO COMERCIO E SERVICOS LTDA
       n: 1
-      valor: 16192.0
+      valor: 12680.0
+    - nome: M V R DE SOUZA COMERCIO ATACADISTA LTDA
+      n: 1
+      valor: 9800.0
     recentes:
     - objeto: CONTRATAÇÃO DE SOLUÇÃO DE TECNOLOGIA DA INFORMAÇÃO E COMUNICAÇÃO DE INSTALAÇÃO, CONFIGURAÇÃO, CUSTOMIZAÇÃO, SUPORTE E MANUTENÇÃO DO AMBIENTE
         DE SOFTWA
@@ -26996,9 +26988,6 @@ orgaos:
     - nome: APPROACH TECNOLOGIA LTDA
       n: 1
       valor: 1836510.38
-    - nome: ALTMANN SA IMPORTACAO E COMERCIO
-      n: 1
-      valor: 643400.0
     - nome: NATMAR MOLDES E PLASTICOS LTDA
       n: 1
       valor: 138768.0
@@ -27014,6 +27003,9 @@ orgaos:
     - nome: AMAZONIA AZUL TECNOLOGIAS DE DEFESA S.A - AMAZUL
       n: 1
       valor: 62100.0
+    - nome: FORTHMED PRODUTOS MEDICOS S.A.
+      n: 1
+      valor: 59335.2
     recentes:
     - objeto: AQUISICAO DE LAVADORA ALTA PRESSAO PROFISSIONAL, 600L/H, 1550 PSI, PARA ATENDER O DINFR. ESTA NOTA DE EMPENHO SUBSTITUI A 2026NE000704.
       fornecedor: REFINAR EMPRESARIAL ASSESSORIA EM CONTROLES ADMINISTRATIVOS LTDA
@@ -28057,8 +28049,8 @@ orgaos:
       id: 10648539000105-2-001056/2026
   br-superior-tribunal-militar:
     nome: Superior Tribunal Militar
-    contratos: 86
-    valor: 12109823.05
+    contratos: 89
+    valor: 12109826.05
     fornecedores_top:
     - nome: DIGISYSTEM SERVICOS ESPECIALIZADOS LTDA
       n: 1
@@ -28085,6 +28077,14 @@ orgaos:
       n: 1
       valor: 51000.0
     recentes:
+    - objeto: A instituição prestará em suas dependências e instalações, nos dias e horários normais de funcionamento, os serviços de assistência odontológica
+        nas e
+      fornecedor: ESPACO ODONTOLOGICO SORRISO LTDA
+      cnpj_fornecedor: 05045512000198
+      valor: 1.0
+      assinado: '2026-11-19'
+      vigencia_fim: '2031-11-18'
+      id: 00497560000101-2-000424/2026
     - objeto: 'AQUISIÇÃO DE DISCO RIGIDO INTERNO (HDD) DE 8 TB PARA  GRAVADORES DIGITAIS DE VIDEO (DVR/NVR). MARCA: WD PURPLE WD85PURZ.'
       fornecedor: MARCOSTEC AUTOMACOES LTDA
       cnpj_fornecedor: '48511241000121'
@@ -28107,6 +28107,14 @@ orgaos:
       assinado: '2026-11-16'
       vigencia_fim: '2027-05-16'
       id: 00497560000101-2-000415/2026
+    - objeto: A instituição prestará em suas dependências e instalações, nos dias e horários normais de funcionamento, os serviços de assistência odontológica
+        nas e
+      fornecedor: CANVAS ODONTOLOGIA HUMANIZADA LTDA
+      cnpj_fornecedor: '54105417000148'
+      valor: 1.0
+      assinado: '2026-11-16'
+      vigencia_fim: '2031-11-15'
+      id: 00497560000101-2-000423/2026
     - objeto: 'Aquisição de gêneros alimentícios destinados à composição de coffee-breaks, para o I Encontro de Diretores de Secretaria da Justiça Militar
         da União, '
       fornecedor: CARAMELLE CAFETERIA LTDA
@@ -28131,6 +28139,14 @@ orgaos:
       assinado: '2026-11-13'
       vigencia_fim: '2027-05-19'
       id: 00497552001471-2-000039/2026
+    - objeto: A instituição prestará em suas dependências e instalações, nos dias e horários normais de funcionamento, os serviços de assistência odontológica
+        nas e
+      fornecedor: CHRONOS ODONTOLOGIA LTDA
+      cnpj_fornecedor: '14726482000176'
+      valor: 1.0
+      assinado: '2026-11-13'
+      vigencia_fim: '2031-11-12'
+      id: 00497560000101-2-000422/2026
     - objeto: Contratação de Serviço Móvel Pessoal (SMP), com cobertura nacional e internacional, incluindo a disponibilização de tráfego de voz e dados
         (4G/5G), be
       fornecedor: CLARO S.A.
@@ -28372,60 +28388,35 @@ orgaos:
       assinado: '2026-10-22'
       vigencia_fim: '2031-10-21'
       id: 00497560000101-2-000389/2026
-    - objeto: A instituição prestará em suas dependências e instalações, nos dias e horários normais de funcionamento, os serviços de assistência odontológica
-        nas e
-      fornecedor: CENTROVIDA ODONTOLOGIA LTDA
-      cnpj_fornecedor: 04386511000144
-      valor: 1.0
-      assinado: '2026-10-22'
-      vigencia_fim: '2031-10-21'
-      id: 00497560000101-2-000391/2026
-    - objeto: 'Inscrição de 19 (dezenove) servidores no Curso "Tópicos Avançados em Contratações Públicas", na
-
-        modalidade on-line, síncrona, com encontros semanais à'
-      fornecedor: 3R CAPACITA COMERCIO DE MATERIAIS DIDATICOS E SERVICOS EDUCACIONAIS LTDA
-      cnpj_fornecedor: '32380894000189'
-      valor: 36575.0
-      assinado: '2026-10-21'
-      vigencia_fim: '2027-04-19'
-      id: 00497560000101-2-000378/2026
-    - objeto: A instituição prestará em suas dependências e instalações, nos dias e horários normais de funcionamento, o serviço de assistência médica na
-        especialid
-      fornecedor: CLINICA DE FISIOTERAPIA REABILITACAO TOTAL LTDA
-      cnpj_fornecedor: 06315096000163
-      valor: 1.0
-      assinado: '2026-10-21'
-      vigencia_fim: '2031-10-20'
-      id: 00497560000101-2-000384/2026
   br-universidade-federal-do-espirito-santo:
     nome: Universidade Federal do Espírito Santo
     contratos: 363
     valor: 11465149.44
     fornecedores_top:
     - nome: FUNDACAO ESPIRITO SANTENSE DE TECNOLOGIA - FEST
-      n: 2
-      valor: 4400000.0
+      n: 1
+      valor: 3400000.0
     - nome: ERVIEGAS QUIMICA FINA E PLASTICOS LTDA
       n: 1
       valor: 150000.0
     - nome: VENTISOL DA AMAZONIA INDUSTRIA DE APARELHOS ELETRICOS LTDA
       n: 2
       valor: 54265.0
-    - nome: WHITE MARTINS GASES INDUSTRIAIS LTDA
-      n: 7
-      valor: 42771.35
     - nome: FRIOVIX INDUSTRIA E COMERCIO DE REFRIGERACAO LTDA
       n: 2
       valor: 40703.87
-    - nome: DENTAL BONSUCESSO PRODUTOS ODONTOLOGICOS LTDA
-      n: 1
-      valor: 28236.53
-    - nome: MEGA DENTAL IMPORTACAO, EXPORTACAO E COMERCIO DE PRODUTOS ODONTOLOGICOS LTDA
-      n: 1
-      valor: 27191.73
+    - nome: WHITE MARTINS GASES INDUSTRIAIS LTDA
+      n: 4
+      valor: 38072.75
     - nome: G.R CARNEIRO LTDA
       n: 1
       valor: 22392.0
+    - nome: ELETROWAY LTDA
+      n: 1
+      valor: 16398.0
+    - nome: G M COMERIO DE LIVROS LTDA
+      n: 2
+      valor: 13772.0
     recentes:
     - objeto: AQUISIÇÃO DE FITA ISOLANTE ELÉTRICA - SRP PREGÃO ELETRÔNICO Nº 90030/2025. PARA ATENDER DEMANDAS DO PPGEC/CT - COORDENAÇÃO DO PROGRAMA DE
         PÓSGRADUAÇÃO
@@ -30118,8 +30109,8 @@ orgaos:
       id: 04071106000137-2-000122/2026
   br-universidade-federal-de-minas-gerais:
     nome: Universidade Federal de Minas Gerais
-    contratos: 830
-    valor: 10953581.65
+    contratos: 831
+    valor: 10954481.65
     fornecedores_top:
     - nome: FUNDACAO INSTITUTO DE PESQUISAS ECONOMICAS, ADMINISTRATIVAS E CONTABEIS DE MINAS
       n: 2
@@ -30130,9 +30121,6 @@ orgaos:
     - nome: CRIATIVA SOLUCOES PARA CONSTRUCAO LTDA
       n: 1
       valor: 89080.46
-    - nome: JG2 CONSULTORIA E PROJETOS LTDA
-      n: 1
-      valor: 75250.0
     - nome: IMAGEM GEOSISTEMAS E COMERCIO LTDA
       n: 1
       valor: 14166.15
@@ -30145,6 +30133,9 @@ orgaos:
     - nome: EPG PROJETOS E CONSULTORIA EM INFORMATICA LTDA
       n: 1
       valor: 10260.0
+    - nome: NATURAL MIX BENEFICIAMENTO DE MINERAIS LTDA
+      n: 1
+      valor: 8338.4
     recentes:
     - objeto: O OBJETO DO PRESENTE INSTRUMENTO É A CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA A EXECUÇÃO DE INSPEÇÃO TÉCNICA E AVALIAÇÃO DAS CONDIÇÕES DE
         INTEGRIDADE
@@ -30454,6 +30445,295 @@ orgaos:
       assinado: '2026-10-27'
       vigencia_fim: '2026-12-31'
       id: 17217985000104-2-001563/2026
+  br-tribunal-regional-eleitoral-de-sao-paulo:
+    nome: Tribunal Regional Eleitoral de São Paulo
+    contratos: 34
+    valor: 10384333.83
+    fornecedores_top:
+    - nome: MATTOLI ENGENHARIA E SERVICOS LTDA
+      n: 2
+      valor: 3818258.21
+    - nome: AMBIENTAL SISTEMAS DE LIMPEZA E CONSERVACAO LTDA
+      n: 1
+      valor: 2672152.2
+    - nome: BLR-GESTAO EM SERVICOS TERCEIRIZADOS LTDA
+      n: 1
+      valor: 1808352.0
+    - nome: SEC POWER COMERCIAL, IMPORTADORA E EXPORTADORA LTDA
+      n: 1
+      valor: 617680.0
+    - nome: REPREMIG REPRESENTACAO E COMERCIO DE MINAS GERAIS LTDA
+      n: 1
+      valor: 598242.0
+    - nome: TORINO INFORMATICA LTDA..
+      n: 1
+      valor: 378915.6
+    - nome: GOSHME SOLUCOES PARA A INTERNET LTDA
+      n: 1
+      valor: 90169.2
+    - nome: J R MOVEIS PLANEJADOS COMERCIO E SERVICOS LTDA
+      n: 1
+      valor: 84082.0
+    recentes:
+    - objeto: Aquisição de kits sinalizadores de transito, compostos por estrobos e sirenes, para equipar veículos da frota oficial deste Tribunal Regional
+        Eleitora
+      fornecedor: JMA SOLUCOES AUTOMOTIVOS LTDA
+      cnpj_fornecedor: '53284534000153'
+      valor: 32450.0
+      assinado: '2026-11-17'
+      vigencia_fim: '2026-12-31'
+      id: 06302492000156-2-000060/2026
+    - objeto: Este contrato tem por objeto a contratação de serviços contínuos de limpeza e conservação predial a serem prestados nos edifícios dos Cartórios
+        Eleito
+      fornecedor: AMBIENTAL SISTEMAS DE LIMPEZA E CONSERVACAO LTDA
+      cnpj_fornecedor: 00550733000108
+      valor: 2672152.2
+      assinado: '2026-11-09'
+      vigencia_fim: '2027-11-21'
+      id: 06302492000156-2-000059/2026
+    - objeto: Este contrato tem por objeto a contratação de serviços contínuos de limpeza e conservação predial a serem prestados nos edifícios dos Cartórios
+        Eleito
+      fornecedor: BLR-GESTAO EM SERVICOS TERCEIRIZADOS LTDA
+      cnpj_fornecedor: '37714541000191'
+      valor: 1808352.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2027-11-21'
+      id: 06302492000156-2-000058/2026
+    - objeto: Este contrato tem por objeto a contratação emergencial, por dispensa de licitação, nos termos do art. 75, VIII, da Lei n. 14.133/2021, de
+        empresa espe
+      fornecedor: MATTOLI ENGENHARIA E SERVICOS LTDA
+      cnpj_fornecedor: '46313073000134'
+      valor: 3524546.04
+      assinado: '2026-10-29'
+      vigencia_fim: '2027-11-30'
+      id: 06302492000156-2-000057/2026
+    - objeto: Este contrato tem por objeto a aquisição de impressora multifuncional com suprimento de toner original do mesmo fabricante da impressora para
+        a impres
+      fornecedor: REPREMIG REPRESENTACAO E COMERCIO DE MINAS GERAIS LTDA
+      cnpj_fornecedor: '65149197000251'
+      valor: 598242.0
+      assinado: '2026-10-27'
+      vigencia_fim: '2031-10-26'
+      id: 06302492000156-2-000052/2026
+    - objeto: Este contrato tem por objeto a prestação de serviços de controle sanitário de ambiente, que abrange desinsetização, desratização e descupinização
+        em m
+      fornecedor: DAVIS SOARES DA SILVA  DETETIZADORA
+      cnpj_fornecedor: '35962880000161'
+      valor: 23335.77
+      assinado: '2026-10-27'
+      vigencia_fim: '2027-10-26'
+      id: 06302492000156-2-000054/2026
+    - objeto: Renovacao da assinatura da plataforma digital de informacao juridica Jusbrasil - Jus IA Profissional
+      fornecedor: GOSHME SOLUCOES PARA A INTERNET LTDA
+      cnpj_fornecedor: 07112529000146
+      valor: 90169.2
+      assinado: '2026-10-23'
+      vigencia_fim: '2027-10-27'
+      id: 06302492000156-2-000051/2026
+    - objeto: TERMO DE APOSTILAMENTO PARA O REAJUSTE DOS VALORES CONSIGNADOS NA ATA DE REGISTRO DE PREÇOS 086/2025
+      fornecedor: CAFE VIDA NOVA INDUSTRIA E COMERCIO LTDA
+      cnpj_fornecedor: '23713577000146'
+      valor: 12548.8
+      assinado: '2026-10-21'
+      vigencia_fim: '2027-10-24'
+      id: 06302492000156-2-000001/2025
+    - objeto: 'Curso: Gestão e Avaliação de riscos aplicadas a auditoria interna governamental'
+      fornecedor: FUNDACAO CARLOS ALBERTO VANZOLINI
+      cnpj_fornecedor: '62145750000109'
+      valor: 17100.0
+      assinado: '2026-10-21'
+      vigencia_fim: '2026-11-13'
+      id: 06302492000156-2-000056/2026
+    - objeto: Prestação de serviços e/ou apoio logístico com fornecimento de material em eventos, originários e/ou apoiados pelo Tribunal Regional Eleitoral
+        do Esta
+      fornecedor: BRASITUR EVENTOS E TURISMO LTDA
+      cnpj_fornecedor: '23361387000107'
+      valor: 2604.22
+      assinado: '2026-10-20'
+      vigencia_fim: '2027-10-20'
+      id: 06302492000156-2-000044/2026
+    - objeto: 'Inscrição de 01 (um) servidor no curso “Combo EAD: Muito Além da LGPD”'
+      fornecedor: DATA PRIVACY ENSINO LTDA
+      cnpj_fornecedor: '30809465000159'
+      valor: 474.05
+      assinado: '2026-10-20'
+      vigencia_fim: '2026-11-19'
+      id: 06302492000156-2-000050/2026
+    - objeto: Inscrição de 02 (dois) servidores no evento “4º Seminário Brasileiro de RH no Setor Público", na modalidade presencial, organizado pela empresa
+        INFOCO
+      fornecedor: INFOCO-RH LTDA
+      cnpj_fornecedor: '44825501000263'
+      valor: 9780.0
+      assinado: '2026-10-19'
+      vigencia_fim: '2026-11-27'
+      id: 06302492000156-2-000045/2026
+    - objeto: 'inscrição de 1 (uma) servidora no curso ''''Privacidade e Proteção de Dados: Teoria e Prática'', na modalidade online ao vivo, com carga
+        horária total de'
+      fornecedor: DATA PRIVACY ENSINO LTDA
+      cnpj_fornecedor: '30809465000159'
+      valor: 5813.6
+      assinado: '2026-10-15'
+      vigencia_fim: '2026-11-06'
+      id: 06302492000156-2-000038/2026
+    - objeto: Inscrição de 14 (quatorze) servidores no curso "Inteligência Artificial Generativa Aplicada - uma abordagem prática em auditoria interna",
+        na modalida
+      fornecedor: AISALLYN ARTIFICIAL INTELLIGENCE LTDA
+      cnpj_fornecedor: '59870365000110'
+      valor: 15405.88
+      assinado: '2026-10-15'
+      vigencia_fim: '2026-12-18'
+      id: 06302492000156-2-000039/2026
+    - objeto: 'Curso: Google Sheets Domínio Total Analise, Automação e Colaboração'
+      fornecedor: IT SOLUTIONSS KNOWLEDGE TREINAMENTO E SERVICO DE TECNOLOGIA LTDA
+      cnpj_fornecedor: '24949720000166'
+      valor: 18500.0
+      assinado: '2026-10-15'
+      vigencia_fim: '2026-10-28'
+      id: 06302492000156-2-000047/2026
+    - objeto: Serviços de Manutenção Predial
+      fornecedor: MATTOLI ENGENHARIA E SERVICOS LTDA
+      cnpj_fornecedor: '46313073000134'
+      valor: 293712.17
+      assinado: '2026-10-15'
+      vigencia_fim: '2027-10-29'
+      id: 06302492000156-2-000061/2026
+    - objeto: aquisição, em caráter de urgência e emergência, de 8.000 baterias de chumbo-ácido selada, 12V, 7Ah, para serem utilizadas nas urnas 2013 e
+        2015 no seg
+      fornecedor: SEC POWER COMERCIAL, IMPORTADORA E EXPORTADORA LTDA
+      cnpj_fornecedor: 01938502000716
+      valor: 617680.0
+      assinado: '2026-10-13'
+      vigencia_fim: '2026-10-19'
+      id: 06302492000156-2-000046/2026
+    - objeto: Este contrato tem por objeto a aquisição de computadores do tipo Workstation com monitor 4K, nas condições estabelecidas no Anexo I (Termo
+        de Referênc
+      fornecedor: TORINO INFORMATICA LTDA..
+      cnpj_fornecedor: 03619767000515
+      valor: 378915.6
+      assinado: '2026-10-09'
+      vigencia_fim: '2027-10-08'
+      id: 06302492000156-2-000053/2026
+    - objeto: Renovação de 1 (uma) licença de uso do serviço “Banco de Preços” versão Plus – RENOVA 2026, ferramenta de pesquisa e comparação de preços
+        praticados p
+      fornecedor: NP TECNOLOGIA E GESTAO DE DADOS LTDA
+      cnpj_fornecedor: 07797967000195
+      valor: 12300.0
+      assinado: '2026-10-08'
+      vigencia_fim: '2026-11-09'
+      id: 06302492000156-2-000031/2026
+    - objeto: 'Curso “Capacitação online: Habilitação nas Contratações Públicas”'
+      fornecedor: ZENITE INFORMACAO E CONSULTORIA S/A
+      cnpj_fornecedor: '86781069000115'
+      valor: 9504.0
+      assinado: '2026-10-08'
+      vigencia_fim: '2026-10-16'
+      id: 06302492000156-2-000048/2026
+    - objeto: Inscrição de 2 (dois) servidores no curso “Facilitação para a Inovação”, na modalidade híbrida, com carga horária total de 20 (vinte) horas,
+        sendo 4 (
+      fornecedor: ECHOS SERVICOS LTDA
+      cnpj_fornecedor: '13529665000139'
+      valor: 5400.0
+      assinado: '2026-10-07'
+      vigencia_fim: '2026-11-30'
+      id: 06302492000156-2-000035/2026
+    - objeto: Inscrição de 2 (duas) servidoras no evento "XXX Congresso Nacional de Cerimonial e Protocolo - CONCEP 2026", na modalidade presencial, com
+        carga horár
+      fornecedor: COMITE NACIONAL DE CERIMONIAL E PROTOCOLO - CNCP/BRASIL
+      cnpj_fornecedor: '00312312000130'
+      valor: 3360.0
+      assinado: '2026-10-06'
+      vigencia_fim: '2026-11-16'
+      id: 06302492000156-2-000032/2026
+    - objeto: Aquisição de monitor profissional
+      fornecedor: EUNICE DE OLIVEIRA RODRIGUES DOS SANTOS
+      cnpj_fornecedor: '18791300000100'
+      valor: 4900.0
+      assinado: '2026-10-06'
+      vigencia_fim: '2026-11-13'
+      id: 06302492000156-2-000041/2026
+    - objeto: Este contrato tem por objeto a aquisição de mobiliários sob medida e personalizados para uso nos eventos e exposições no Espaço Democrático
+        Poeta Paul
+      fornecedor: J R MOVEIS PLANEJADOS COMERCIO E SERVICOS LTDA
+      cnpj_fornecedor: '30935672000150'
+      valor: 84082.0
+      assinado: '2026-10-05'
+      vigencia_fim: '2027-10-04'
+      id: 06302492000156-2-000030/2026
+    - objeto: Contratação do curso "Gemini e Notebook Gemini", a ser ministrado pela empresa TEIKENS CURSOS DE TECNOLOGIA E INFORMÁTICA LTDA para 40 (quarenta)
+        serv
+      fornecedor: TEIKENS CURSOS DE TECNOLOGIA E INFORMATICA LTDA
+      cnpj_fornecedor: '14314159000195'
+      valor: 13565.0
+      assinado: '2026-10-02'
+      vigencia_fim: '2026-11-04'
+      id: 06302492000156-2-000033/2026
+    - objeto: contratação do curso "Fundamentos e Práticas de Gestão do Conhecimento (16ª edição)", a ser ministrado pela ASSOCIAÇÃO BRASILEIRA DE GESTAO
+        DO CONHECI
+      fornecedor: ASSOCIACAO BRASILEIRA DE GESTAO DO CONHECIMENTO - SBGC
+      cnpj_fornecedor: '04471222000143'
+      valor: 1600.0
+      assinado: '2026-10-02'
+      vigencia_fim: '2026-10-30'
+      id: 06302492000156-2-000034/2026
+    - objeto: Curso "Treinamento Avançado sobre a ABNT NBR 5419:2026".
+      fornecedor: UNIVERSIDADE DE SAO PAULO
+      cnpj_fornecedor: '63025530004282'
+      valor: 1800.0
+      assinado: '2026-09-23'
+      vigencia_fim: '2026-10-16'
+      id: 06302492000156-2-000029/2026
+    - objeto: Inscrição de 2 (dois) servidores no curso “Design de Futuros”, na modalidade híbrida, com carga horária total de 20 (vinte) horas, sendo 4
+        (quatro) ho
+      fornecedor: ECHOS SERVICOS LTDA
+      cnpj_fornecedor: '13529665000139'
+      valor: 2220.0
+      assinado: '2026-09-23'
+      vigencia_fim: '2026-10-30'
+      id: 06302492000156-2-000036/2026
+    - objeto: 'Inscrição de 01 (um) servidor no curso “Treinamento Autodesk Revit”, na modalidade presencial, organizado pela empresa ENGDTP & MULTIMÍDIA
+        COMÉRCIO E '
+      fornecedor: ENGDTP & MULTIMIDIA COMERCIO E PRESTACAO DE SERVICOS DE INFORMATICA LTDA
+      cnpj_fornecedor: 03556998000101
+      valor: 1980.0
+      assinado: '2026-09-22'
+      vigencia_fim: '2026-10-30'
+      id: 06302492000156-2-000037/2026
+    - objeto: aquisição de equipamentos e acessórios para complementar a estrutura de registro fotográfico da Secretaria do TRE-SP
+      fornecedor: AMORIM COMERCIO VAREJISTA DE PRODUTOS LTDA
+      cnpj_fornecedor: '61379580000164'
+      valor: 851.7
+      assinado: '2026-09-11'
+      vigencia_fim: '2026-10-16'
+      id: 06302492000156-2-000055/2026
+    - objeto: Este contrato tem por objeto a contratação de serviços de 59 (cinquenta e nove) licenças de uso da solução de Inteligência de Negócio (Business
+        Intell
+      fornecedor: BRASOFTWARE INFORMATICA LTDA
+      cnpj_fornecedor: '57142978000105'
+      valor: 68699.6
+      assinado: '2026-08-31'
+      vigencia_fim: '2027-08-31'
+      id: 06302492000156-2-000042/2026
+    - objeto: Locação de monitores - Sala de Imprensa - Eleições 2026 (2º turno)
+      fornecedor: POP SOM EVENTOS LTDA
+      cnpj_fornecedor: 03816994000107
+      valor: 5920.0
+      assinado: '2026-08-20'
+      vigencia_fim: '2026-10-31'
+      id: 06302492000156-2-000040/2026
+    - objeto: Aquisição de camisetas para as eleições de 2026.
+      fornecedor: PMG  PLUS MALHARIA CONFECCAO COMERCIO E ESTAMPARIA LTDA
+      cnpj_fornecedor: '45947139000185'
+      valor: 39200.0
+      assinado: '2026-07-01'
+      vigencia_fim: '2026-08-20'
+      id: 06302492000156-2-000043/2026
+    - objeto: Confecção e instalação de banners para utilização durante as Eleições 2026, na Sala de Imprensa do TRE-SP e na Secretaria de Comunicação Social.
+      fornecedor: F. G. OLIVEIRA PUBLICIDADE
+      cnpj_fornecedor: '45793198000146'
+      valor: 7170.0
+      assinado: '2026-04-07'
+      vigencia_fim: '2026-10-28'
+      id: 06302492000156-2-000049/2026
   br-incra:
     nome: Instituto Nacional de Colonização e Reforma Agrária
     contratos: 93
@@ -30471,9 +30751,6 @@ orgaos:
     - nome: MARCA MOTORS VEICULOS LTDA
       n: 1
       valor: 732270.0
-    - nome: PROTTEGE SOLAR PELICULAS E PROTECOES ESPECIAIS LTDA
-      n: 1
-      valor: 704800.0
     - nome: DAVOS ENGENHARIA & FACILITIES LTDA
       n: 1
       valor: 647100.0
@@ -30483,6 +30760,9 @@ orgaos:
     - nome: SOUZA EQUIPAMENTOS ELETRICOS E IMPORTADORA LTDA
       n: 2
       valor: 412450.0
+    - nome: S & K MULTI COMERCIO LTDA
+      n: 1
+      valor: 246000.0
     recentes:
     - objeto: O OBJETO DO PRESENTE INSTRUMENTO É AQUISIÇÃO DE 02 (DOIS) VEÍCULOS AÉREOS NÃO TRIPULADOS (DRONES), COM SEUS RESPECTIVOS ACESSÓRIOS, CONFORME
         ESPECIFIC
@@ -31122,280 +31402,6 @@ orgaos:
       assinado: '2026-09-14'
       vigencia_fim: '2026-12-31'
       id: 08829974003886-2-000043/2026
-  br-tribunal-regional-eleitoral-de-sao-paulo:
-    nome: Tribunal Regional Eleitoral de São Paulo
-    contratos: 32
-    valor: 10058171.66
-    fornecedores_top:
-    - nome: MATTOLI ENGENHARIA E SERVICOS LTDA
-      n: 1
-      valor: 3524546.04
-    - nome: AMBIENTAL SISTEMAS DE LIMPEZA E CONSERVACAO LTDA
-      n: 1
-      valor: 2672152.2
-    - nome: BLR-GESTAO EM SERVICOS TERCEIRIZADOS LTDA
-      n: 1
-      valor: 1808352.0
-    - nome: SEC POWER COMERCIAL, IMPORTADORA E EXPORTADORA LTDA
-      n: 1
-      valor: 617680.0
-    - nome: REPREMIG REPRESENTACAO E COMERCIO DE MINAS GERAIS LTDA
-      n: 1
-      valor: 598242.0
-    - nome: TORINO INFORMATICA LTDA..
-      n: 1
-      valor: 378915.6
-    - nome: GOSHME SOLUCOES PARA A INTERNET LTDA
-      n: 1
-      valor: 90169.2
-    - nome: J R MOVEIS PLANEJADOS COMERCIO E SERVICOS LTDA
-      n: 1
-      valor: 84082.0
-    recentes:
-    - objeto: Este contrato tem por objeto a contratação de serviços contínuos de limpeza e conservação predial a serem prestados nos edifícios dos Cartórios
-        Eleito
-      fornecedor: AMBIENTAL SISTEMAS DE LIMPEZA E CONSERVACAO LTDA
-      cnpj_fornecedor: 00550733000108
-      valor: 2672152.2
-      assinado: '2026-11-09'
-      vigencia_fim: '2027-11-21'
-      id: 06302492000156-2-000059/2026
-    - objeto: Este contrato tem por objeto a contratação de serviços contínuos de limpeza e conservação predial a serem prestados nos edifícios dos Cartórios
-        Eleito
-      fornecedor: BLR-GESTAO EM SERVICOS TERCEIRIZADOS LTDA
-      cnpj_fornecedor: '37714541000191'
-      valor: 1808352.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2027-11-21'
-      id: 06302492000156-2-000058/2026
-    - objeto: Este contrato tem por objeto a contratação emergencial, por dispensa de licitação, nos termos do art. 75, VIII, da Lei n. 14.133/2021, de
-        empresa espe
-      fornecedor: MATTOLI ENGENHARIA E SERVICOS LTDA
-      cnpj_fornecedor: '46313073000134'
-      valor: 3524546.04
-      assinado: '2026-10-29'
-      vigencia_fim: '2027-11-30'
-      id: 06302492000156-2-000057/2026
-    - objeto: Este contrato tem por objeto a aquisição de impressora multifuncional com suprimento de toner original do mesmo fabricante da impressora para
-        a impres
-      fornecedor: REPREMIG REPRESENTACAO E COMERCIO DE MINAS GERAIS LTDA
-      cnpj_fornecedor: '65149197000251'
-      valor: 598242.0
-      assinado: '2026-10-27'
-      vigencia_fim: '2031-10-26'
-      id: 06302492000156-2-000052/2026
-    - objeto: Este contrato tem por objeto a prestação de serviços de controle sanitário de ambiente, que abrange desinsetização, desratização e descupinização
-        em m
-      fornecedor: DAVIS SOARES DA SILVA  DETETIZADORA
-      cnpj_fornecedor: '35962880000161'
-      valor: 23335.77
-      assinado: '2026-10-27'
-      vigencia_fim: '2027-10-26'
-      id: 06302492000156-2-000054/2026
-    - objeto: Renovacao da assinatura da plataforma digital de informacao juridica Jusbrasil - Jus IA Profissional
-      fornecedor: GOSHME SOLUCOES PARA A INTERNET LTDA
-      cnpj_fornecedor: 07112529000146
-      valor: 90169.2
-      assinado: '2026-10-23'
-      vigencia_fim: '2027-10-27'
-      id: 06302492000156-2-000051/2026
-    - objeto: TERMO DE APOSTILAMENTO PARA O REAJUSTE DOS VALORES CONSIGNADOS NA ATA DE REGISTRO DE PREÇOS 086/2025
-      fornecedor: CAFE VIDA NOVA INDUSTRIA E COMERCIO LTDA
-      cnpj_fornecedor: '23713577000146'
-      valor: 12548.8
-      assinado: '2026-10-21'
-      vigencia_fim: '2027-10-24'
-      id: 06302492000156-2-000001/2025
-    - objeto: 'Curso: Gestão e Avaliação de riscos aplicadas a auditoria interna governamental'
-      fornecedor: FUNDACAO CARLOS ALBERTO VANZOLINI
-      cnpj_fornecedor: '62145750000109'
-      valor: 17100.0
-      assinado: '2026-10-21'
-      vigencia_fim: '2026-11-13'
-      id: 06302492000156-2-000056/2026
-    - objeto: Prestação de serviços e/ou apoio logístico com fornecimento de material em eventos, originários e/ou apoiados pelo Tribunal Regional Eleitoral
-        do Esta
-      fornecedor: BRASITUR EVENTOS E TURISMO LTDA
-      cnpj_fornecedor: '23361387000107'
-      valor: 2604.22
-      assinado: '2026-10-20'
-      vigencia_fim: '2027-10-20'
-      id: 06302492000156-2-000044/2026
-    - objeto: 'Inscrição de 01 (um) servidor no curso “Combo EAD: Muito Além da LGPD”'
-      fornecedor: DATA PRIVACY ENSINO LTDA
-      cnpj_fornecedor: '30809465000159'
-      valor: 474.05
-      assinado: '2026-10-20'
-      vigencia_fim: '2026-11-19'
-      id: 06302492000156-2-000050/2026
-    - objeto: Inscrição de 02 (dois) servidores no evento “4º Seminário Brasileiro de RH no Setor Público", na modalidade presencial, organizado pela empresa
-        INFOCO
-      fornecedor: INFOCO-RH LTDA
-      cnpj_fornecedor: '44825501000263'
-      valor: 9780.0
-      assinado: '2026-10-19'
-      vigencia_fim: '2026-11-27'
-      id: 06302492000156-2-000045/2026
-    - objeto: 'inscrição de 1 (uma) servidora no curso ''''Privacidade e Proteção de Dados: Teoria e Prática'', na modalidade online ao vivo, com carga
-        horária total de'
-      fornecedor: DATA PRIVACY ENSINO LTDA
-      cnpj_fornecedor: '30809465000159'
-      valor: 5813.6
-      assinado: '2026-10-15'
-      vigencia_fim: '2026-11-06'
-      id: 06302492000156-2-000038/2026
-    - objeto: Inscrição de 14 (quatorze) servidores no curso "Inteligência Artificial Generativa Aplicada - uma abordagem prática em auditoria interna",
-        na modalida
-      fornecedor: AISALLYN ARTIFICIAL INTELLIGENCE LTDA
-      cnpj_fornecedor: '59870365000110'
-      valor: 15405.88
-      assinado: '2026-10-15'
-      vigencia_fim: '2026-12-18'
-      id: 06302492000156-2-000039/2026
-    - objeto: 'Curso: Google Sheets Domínio Total Analise, Automação e Colaboração'
-      fornecedor: IT SOLUTIONSS KNOWLEDGE TREINAMENTO E SERVICO DE TECNOLOGIA LTDA
-      cnpj_fornecedor: '24949720000166'
-      valor: 18500.0
-      assinado: '2026-10-15'
-      vigencia_fim: '2026-10-28'
-      id: 06302492000156-2-000047/2026
-    - objeto: aquisição, em caráter de urgência e emergência, de 8.000 baterias de chumbo-ácido selada, 12V, 7Ah, para serem utilizadas nas urnas 2013 e
-        2015 no seg
-      fornecedor: SEC POWER COMERCIAL, IMPORTADORA E EXPORTADORA LTDA
-      cnpj_fornecedor: 01938502000716
-      valor: 617680.0
-      assinado: '2026-10-13'
-      vigencia_fim: '2026-10-19'
-      id: 06302492000156-2-000046/2026
-    - objeto: Este contrato tem por objeto a aquisição de computadores do tipo Workstation com monitor 4K, nas condições estabelecidas no Anexo I (Termo
-        de Referênc
-      fornecedor: TORINO INFORMATICA LTDA..
-      cnpj_fornecedor: 03619767000515
-      valor: 378915.6
-      assinado: '2026-10-09'
-      vigencia_fim: '2027-10-08'
-      id: 06302492000156-2-000053/2026
-    - objeto: Renovação de 1 (uma) licença de uso do serviço “Banco de Preços” versão Plus – RENOVA 2026, ferramenta de pesquisa e comparação de preços
-        praticados p
-      fornecedor: NP TECNOLOGIA E GESTAO DE DADOS LTDA
-      cnpj_fornecedor: 07797967000195
-      valor: 12300.0
-      assinado: '2026-10-08'
-      vigencia_fim: '2026-11-09'
-      id: 06302492000156-2-000031/2026
-    - objeto: 'Curso “Capacitação online: Habilitação nas Contratações Públicas”'
-      fornecedor: ZENITE INFORMACAO E CONSULTORIA S/A
-      cnpj_fornecedor: '86781069000115'
-      valor: 9504.0
-      assinado: '2026-10-08'
-      vigencia_fim: '2026-10-16'
-      id: 06302492000156-2-000048/2026
-    - objeto: Inscrição de 2 (dois) servidores no curso “Facilitação para a Inovação”, na modalidade híbrida, com carga horária total de 20 (vinte) horas,
-        sendo 4 (
-      fornecedor: ECHOS SERVICOS LTDA
-      cnpj_fornecedor: '13529665000139'
-      valor: 5400.0
-      assinado: '2026-10-07'
-      vigencia_fim: '2026-11-30'
-      id: 06302492000156-2-000035/2026
-    - objeto: Inscrição de 2 (duas) servidoras no evento "XXX Congresso Nacional de Cerimonial e Protocolo - CONCEP 2026", na modalidade presencial, com
-        carga horár
-      fornecedor: COMITE NACIONAL DE CERIMONIAL E PROTOCOLO - CNCP/BRASIL
-      cnpj_fornecedor: '00312312000130'
-      valor: 3360.0
-      assinado: '2026-10-06'
-      vigencia_fim: '2026-11-16'
-      id: 06302492000156-2-000032/2026
-    - objeto: Aquisição de monitor profissional
-      fornecedor: EUNICE DE OLIVEIRA RODRIGUES DOS SANTOS
-      cnpj_fornecedor: '18791300000100'
-      valor: 4900.0
-      assinado: '2026-10-06'
-      vigencia_fim: '2026-11-13'
-      id: 06302492000156-2-000041/2026
-    - objeto: Este contrato tem por objeto a aquisição de mobiliários sob medida e personalizados para uso nos eventos e exposições no Espaço Democrático
-        Poeta Paul
-      fornecedor: J R MOVEIS PLANEJADOS COMERCIO E SERVICOS LTDA
-      cnpj_fornecedor: '30935672000150'
-      valor: 84082.0
-      assinado: '2026-10-05'
-      vigencia_fim: '2027-10-04'
-      id: 06302492000156-2-000030/2026
-    - objeto: Contratação do curso "Gemini e Notebook Gemini", a ser ministrado pela empresa TEIKENS CURSOS DE TECNOLOGIA E INFORMÁTICA LTDA para 40 (quarenta)
-        serv
-      fornecedor: TEIKENS CURSOS DE TECNOLOGIA E INFORMATICA LTDA
-      cnpj_fornecedor: '14314159000195'
-      valor: 13565.0
-      assinado: '2026-10-02'
-      vigencia_fim: '2026-11-04'
-      id: 06302492000156-2-000033/2026
-    - objeto: contratação do curso "Fundamentos e Práticas de Gestão do Conhecimento (16ª edição)", a ser ministrado pela ASSOCIAÇÃO BRASILEIRA DE GESTAO
-        DO CONHECI
-      fornecedor: ASSOCIACAO BRASILEIRA DE GESTAO DO CONHECIMENTO - SBGC
-      cnpj_fornecedor: '04471222000143'
-      valor: 1600.0
-      assinado: '2026-10-02'
-      vigencia_fim: '2026-10-30'
-      id: 06302492000156-2-000034/2026
-    - objeto: Curso "Treinamento Avançado sobre a ABNT NBR 5419:2026".
-      fornecedor: UNIVERSIDADE DE SAO PAULO
-      cnpj_fornecedor: '63025530004282'
-      valor: 1800.0
-      assinado: '2026-09-23'
-      vigencia_fim: '2026-10-16'
-      id: 06302492000156-2-000029/2026
-    - objeto: Inscrição de 2 (dois) servidores no curso “Design de Futuros”, na modalidade híbrida, com carga horária total de 20 (vinte) horas, sendo 4
-        (quatro) ho
-      fornecedor: ECHOS SERVICOS LTDA
-      cnpj_fornecedor: '13529665000139'
-      valor: 2220.0
-      assinado: '2026-09-23'
-      vigencia_fim: '2026-10-30'
-      id: 06302492000156-2-000036/2026
-    - objeto: 'Inscrição de 01 (um) servidor no curso “Treinamento Autodesk Revit”, na modalidade presencial, organizado pela empresa ENGDTP & MULTIMÍDIA
-        COMÉRCIO E '
-      fornecedor: ENGDTP & MULTIMIDIA COMERCIO E PRESTACAO DE SERVICOS DE INFORMATICA LTDA
-      cnpj_fornecedor: 03556998000101
-      valor: 1980.0
-      assinado: '2026-09-22'
-      vigencia_fim: '2026-10-30'
-      id: 06302492000156-2-000037/2026
-    - objeto: aquisição de equipamentos e acessórios para complementar a estrutura de registro fotográfico da Secretaria do TRE-SP
-      fornecedor: AMORIM COMERCIO VAREJISTA DE PRODUTOS LTDA
-      cnpj_fornecedor: '61379580000164'
-      valor: 851.7
-      assinado: '2026-09-11'
-      vigencia_fim: '2026-10-16'
-      id: 06302492000156-2-000055/2026
-    - objeto: Este contrato tem por objeto a contratação de serviços de 59 (cinquenta e nove) licenças de uso da solução de Inteligência de Negócio (Business
-        Intell
-      fornecedor: BRASOFTWARE INFORMATICA LTDA
-      cnpj_fornecedor: '57142978000105'
-      valor: 68699.6
-      assinado: '2026-08-31'
-      vigencia_fim: '2027-08-31'
-      id: 06302492000156-2-000042/2026
-    - objeto: Locação de monitores - Sala de Imprensa - Eleições 2026 (2º turno)
-      fornecedor: POP SOM EVENTOS LTDA
-      cnpj_fornecedor: 03816994000107
-      valor: 5920.0
-      assinado: '2026-08-20'
-      vigencia_fim: '2026-10-31'
-      id: 06302492000156-2-000040/2026
-    - objeto: Aquisição de camisetas para as eleições de 2026.
-      fornecedor: PMG  PLUS MALHARIA CONFECCAO COMERCIO E ESTAMPARIA LTDA
-      cnpj_fornecedor: '45947139000185'
-      valor: 39200.0
-      assinado: '2026-07-01'
-      vigencia_fim: '2026-08-20'
-      id: 06302492000156-2-000043/2026
-    - objeto: Confecção e instalação de banners para utilização durante as Eleições 2026, na Sala de Imprensa do TRE-SP e na Secretaria de Comunicação Social.
-      fornecedor: F. G. OLIVEIRA PUBLICIDADE
-      cnpj_fornecedor: '45793198000146'
-      valor: 7170.0
-      assinado: '2026-04-07'
-      vigencia_fim: '2026-10-28'
-      id: 06302492000156-2-000049/2026
   br-universidade-federal-de-sao-paulo:
     nome: Universidade Federal de São Paulo
     contratos: 146
@@ -32008,8 +32014,8 @@ orgaos:
       n: 1
       valor: 3259373.4
     - nome: BRS SUPRIMENTOS CORPORATIVOS S/A
-      n: 2
-      valor: 889848.1
+      n: 1
+      valor: 253108.43
     - nome: GIOTTO CONSTRUTORA E INCORPORADORA LTDA
       n: 1
       valor: 222084.52
@@ -33330,12 +33336,12 @@ orgaos:
     - nome: META X INDUSTRIA E COMERCIO LTDA
       n: 1
       valor: 224190.0
-    - nome: ORGANIZACAO DOS AMIGOS,MORADORES E PRODUTORES RURAIS DOS COSTAS - OMOPRUC
-      n: 1
-      valor: 179628.05
     - nome: FUNDACAO DE APOIO E DESENVOL AO ENS PESQ E EXTENSAO
       n: 1
       valor: 108072.5
+    - nome: EMPRESA UNIDA MANSUR & FILHOS LTDA
+      n: 1
+      valor: 63983.5
     recentes:
     - objeto: CONTRATAÇÃO DA OBRA DE CONCLUSÃO DA CONSTRUÇÃO DO GALPÃO DE SALAS DE AULA E LABORATÓRIOS DO CAMPUS MANHUAÇU
       fornecedor: MARENGE ENGENHARIA CONSTRUCOES E SERVICOS  LTDA
@@ -35093,8 +35099,8 @@ orgaos:
       id: 26664015000148-2-000053/2025
   br-centro-federal-de-educacao-tecnologica-de-minas-gerais:
     nome: null
-    contratos: 59
-    valor: 7705118.2
+    contratos: 62
+    valor: 7708950.84
     fornecedores_top:
     - nome: ENGLOBAK COMERCIO E SERVICO LTDA
       n: 1
@@ -35858,18 +35864,12 @@ orgaos:
     contratos: 47
     valor: 7183549.2
     fornecedores_top:
-    - nome: GARTNER DO BRASIL SERVICOS DE PESQUISAS LTDA.
-      n: 1
-      valor: 2884199.76
     - nome: OPEN WORK SERVICE FACILITIES LTDA
       n: 1
       valor: 1085735.7
     - nome: ATENTA SERVICOS TERCEIRIZADOS LTDA
       n: 1
       valor: 910177.2
-    - nome: HEILIGER TECNOLOGIA E SOFTWARE LTDA
-      n: 1
-      valor: 517200.0
     - nome: ANAESP - ASSOCIACAO NACIONAL DE APOIO AO ENSINO, SAUDE E POLITICAS PUBLICAS DE D
       n: 1
       valor: 512387.04
@@ -35882,6 +35882,12 @@ orgaos:
     - nome: RFM GONCALVES LICITACOES PUBLICAS LTDA
       n: 1
       valor: 70596.0
+    - nome: AF SOLUCOES ELETRICAS LTDA
+      n: 1
+      valor: 69552.0
+    - nome: VCS CONSTRUCOES E SERVICOS LTDA
+      n: 1
+      valor: 67463.74
     recentes:
     - objeto: PROGRAMA PARA O DESENVOLVIMENTO E APERFEIÇOAMENTO DE COMPETÊNCIAS RELATIVAS À NEGOCIAÇÃO, GESTÃO DE CONFLITOS, MEDIAÇÃO E DISPUTAS CONCORRENCIAIS,
         VIS
@@ -36353,8 +36359,8 @@ orgaos:
       id: 18621825000199-2-000092/2026
   br-universidade-federal-de-itajuba:
     nome: Universidade Federal de Itajubá
-    contratos: 753
-    valor: 6633069.17
+    contratos: 757
+    valor: 6635511.75
     fornecedores_top:
     - nome: GHS ARTEX CONSTRUCOES SERVICOS E REFORMAS LTDA
       n: 3
@@ -36374,12 +36380,12 @@ orgaos:
     - nome: ATITUDE SABER E SOLUCOES EM SERVICOS LTDA
       n: 1
       valor: 70560.0
-    - nome: ITEC INFORMATICA E TECNOLOGIA LTDA
-      n: 1
-      valor: 37422.0
     - nome: MOBILAB INDUSTRIA E COMERCIO LTDA
       n: 1
       valor: 31977.0
+    - nome: CFR TECNOLOGIA LTDA
+      n: 1
+      valor: 15436.0
     recentes:
     - objeto: SERVIÇOS COMUNS DE MANUTENÇÃO, CORRETIVA E PREVENTIVA, DE VEÍCULOS E EQUIPAMENTOS (EMPILHADEIRA, REBOQUES, TRAILERS, GERADORES E COMPRESSORES)
       fornecedor: JV SERVICE LTDA
@@ -36718,12 +36724,12 @@ orgaos:
     - nome: PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA
       n: 1
       valor: 245634.35
-    - nome: WHITE MARTINS GASES INDUSTRIAIS DO NORDESTE LTDA.
-      n: 1
-      valor: 234000.5
     - nome: COOPERATIVA DE DESENVOLVIMENTO AGROPECUARIO SUSTENTAVEL COOAGROPASSE
       n: 1
       valor: 159177.0
+    - nome: BAHIA CESTAS LTDA
+      n: 1
+      valor: 113495.75
     recentes:
     - objeto: 'AQUISIÇÃO DE GÊNEROS ALIMENTÍCIOS DA AGRICULTURA FAMILIAR PARA ALIMENTAÇÃO ESCOLAR, PARA ALUNOS DA REDE DE EDUCAÇÃO BÁSICA PÚBLICA,
 
@@ -37736,6 +37742,327 @@ orgaos:
       assinado: '2026-10-15'
       vigencia_fim: '2026-12-31'
       id: 10727655000110-2-000615/2026
+  br-fundacao-universidade-federal-do-pampa:
+    nome: Fundação Universidade Federal do Pampa
+    contratos: 801
+    valor: 5898475.51
+    fornecedores_top:
+    - nome: FUNDACAO LUIZ ENGLERT
+      n: 2
+      valor: 197540.29
+    - nome: JOELMAR ARI KERSCH MAGRYTA LTDA
+      n: 1
+      valor: 97800.0
+    - nome: FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE
+      n: 1
+      valor: 18000.0
+    - nome: GORGEN DISTRIBUIDORA LTDA
+      n: 2
+      valor: 17599.2
+    - nome: AGROFORTE COMERCIAL AGROPECUARIA LTDA
+      n: 2
+      valor: 13672.5
+    - nome: IMPAR INDUSTRIA DE PAPEIS LTDA
+      n: 2
+      valor: 12609.5
+    - nome: AMBARLAB PRODUTOS LABORATORIAIS LTDA
+      n: 20
+      valor: 11573.17
+    - nome: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
+      n: 12
+      valor: 11247.44
+    recentes:
+    - objeto: 'REGULAMENTAÇÃO DA ATUAÇÃO DA FUNDAÇÃO NA PRESTAÇÃO DE APOIO, PLANEJAMENTO E EXECUÇÃO  DE  AÇÕES  QUE  PERMITAM  A  REALIZAÇÃO  DO  PROJETO
+        INTITULADO '
+      fornecedor: FUNDACAO LUIZ ENGLERT
+      cnpj_fornecedor: '92971845000142'
+      valor: 110000.0
+      assinado: '2026-11-18'
+      vigencia_fim: '2027-11-17'
+      id: 09341233000122-2-000570/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 44\tBOLA BASQUETEBOL, MATERIAL MICROFIBRA MATRIZADA"
+      fornecedor: 49.958.380 EMERSON MEDEIROS SANTOS
+      cnpj_fornecedor: '49958380000160'
+      valor: 2257.5
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000792/2026
+    - objeto: "PE 90013/2026\r\n\r\nITEM 39\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO,"
+      fornecedor: AMBARLAB PRODUTOS LABORATORIAIS LTDA
+      cnpj_fornecedor: '80243769000170'
+      valor: 1552.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000793/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 13\tAPARELHO / ACESSÓRIO - ACONDICIONAMENTO FÍSICO,"
+      fornecedor: ANTONIA DINAIR LIMA E SILVA
+      cnpj_fornecedor: '52369074000101'
+      valor: 996.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000794/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 47\tBOLA VOLEIBOL, MATERIAL MICROFIBRA, PESO CHEIA 260"
+      fornecedor: DANIEL PEREIRA MARRA 06647177647
+      cnpj_fornecedor: '46784397000150'
+      valor: 3298.9
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000795/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 27\tCOLCHONETE, MATERIAL ESPUMA, REVESTIMENTO NAPA,"
+      fornecedor: L. DE NARDIN LTDA
+      cnpj_fornecedor: '47363565000105'
+      valor: 1176.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000796/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 06\tCONE, MATERIAL PVC, ALTURA 23 CM,"
+      fornecedor: BARONESA LTDA
+      cnpj_fornecedor: '73993362000102'
+      valor: 128.7
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000797/2026
+    - objeto: "PE 90043/2025\r\n\r\nITEM 23\tGARRAFA TÉRMICA, MATERIAL AÇO INOXIDÁVEL,"
+      fornecedor: PHM COMERCIO E CONFECCOES LTDA
+      cnpj_fornecedor: '35794003000129'
+      valor: 819.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000798/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 07\tAPARELHO / EQUIPAMENTO PARA CONDICIONAMENTO FÍSICO \t\r\nITEM 9\tBOLA MEDICINAL, MATERIAL BORRACHA, PESO 5\
+        \ KG, \r\nITEM 29\tEQUIPAME"
+      fornecedor: BRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA
+      cnpj_fornecedor: '62199551000183'
+      valor: 1325.4
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000799/2026
+    - objeto: "PE 90039/2025\r\n\r\nITEM 03\tBALANÇA PRECISÃO, CAPACIDADE MÁXIMA 4.200 G, RESO"
+      fornecedor: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
+      cnpj_fornecedor: 09134068000138
+      valor: 2992.5
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000800/2026
+    - objeto: "PE 90013/2026\r\n\r\nITEM 40\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO, CAPA"
+      fornecedor: CIRURGICA LAJEADENSE LTDA
+      cnpj_fornecedor: '21112395000194'
+      valor: 1670.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000801/2026
+    - objeto: "PE 90043/2025\r\n\r\nITEM 19\tCAIXA PLÁSTICA, MATERIAL PLÁSTICO, COMPRIMENTO 58"
+      fornecedor: MBEM COMERCIO E DISTRIBUICAO DE MATERIAIS ESCOLARES LTDA
+      cnpj_fornecedor: '39700820000121'
+      valor: 1680.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000802/2026
+    - objeto: "PE 90013/2026\r\n\r\nITEM 38\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO, CAPA"
+      fornecedor: AWKALAB PRODUTOS PARA LABORATORIO LTDA
+      cnpj_fornecedor: 04880181000149
+      valor: 182.52
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000803/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 11\tÁCIDO PERACÉTICO, CONCENTRAÇÕES 5%, FORMA FISICA"
+      fornecedor: HOSPBOX DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA
+      cnpj_fornecedor: '23866426000128'
+      valor: 448.5
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000784/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 02\tACETATO DE AMÔNIO, COMPOSIÇÃO BÁSICA NH4C2H3O2, AS \t\r\nITEM 21\tBICARBONATO DE POTÁSSIO, ASPECTO FÍSICO CRISTAL\
+        \ \r\nITEM 25\tCLORE"
+      fornecedor: LSC COMERCIAL LTDA
+      cnpj_fornecedor: '22569484000127'
+      valor: 520.0
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000785/2026
+    - objeto: "PE 90016/2026\r\n\r\n48\tNITRATO DE PRATA, ASPECTO FÍSICO CRISTAL INCOLOR"
+      fornecedor: MERCOSCIENCE COMERCIAL LTDA
+      cnpj_fornecedor: '12925007000101'
+      valor: 254.85
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000786/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 15\tÁLCOOL ETÍLICO, ASPECTO FÍSICO LÍQUIDO LÍMPIDO, \r\nITEM 17\tÁLCOOL PROPÍLICO, ASPECTO FÍSICO LÍQUIDO LÍMPIDO,"
+      fornecedor: AEROQUALITY COMERCIO DE PRODUTOS E SERVICOS LTDA
+      cnpj_fornecedor: 08403769000162
+      valor: 791.0
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000787/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 01\t2,2-DIFENIL-1-PICRILHIDRAZIL (DPPH), ASPECTO FÍSIC\r\nITEM 22\tCARBONATO DE CÁLCIO, ASPECTO FÍSICO PRECIPITADO,PÓ\r\
+        \nITEM 23\tCARBO"
+      fornecedor: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
+      cnpj_fornecedor: 09134068000138
+      valor: 1356.44
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000788/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 53\tSULFATO DE COBRE II, COMPOSIÇÃO QUÍMICA CUSO4.5H2O"
+      fornecedor: SOLUCOES QUIMICAS BRASIL COMERCIO LTDA
+      cnpj_fornecedor: 08584080000181
+      valor: 295.0
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000789/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 05\tACETONITRILA, ASPECTO FÍSICO LÍQUIDO INCOLOR, \r\nITEM 28\tCLORETO DE SÓDIO,\r\nITEM 30\tCORANTE, ASPECTO FÍSICO\
+        \ PÓ, TIPO* VER\r\nITE"
+      fornecedor: GABRIEL LEITZKE GOTUZZO
+      cnpj_fornecedor: '14804690000146'
+      valor: 2573.7
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000790/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 03\tACETATO DE SÓDIO, \r\nITEM 09\tÁCIDO FÓRMICO, \r\nITEM 10\tÁCIDO OXÁLICO, \r\nITEM 19\tBENZOATO DE SÓDIO, \r\
+        \nITEM 24\tCITRATO DE SÓDIO, "
+      fornecedor: PROC9 INDUSTRIA QUIMICA LTDA
+      cnpj_fornecedor: 07944100000115
+      valor: 2033.25
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000791/2026
+    - objeto: 'EXECUÇÃO DE AÇÕES QUE PERMITAM A REALIZAÇÃO DO PROJETO, VIA FUNDAÇÃO DE APOIO, INTITULADO "VI SEMINÁRIO (DES)FAZENDO SABERES NA FRONTEIRA:
+        MUDANÇAS CL'
+      fornecedor: FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE
+      cnpj_fornecedor: 03483912000150
+      valor: 18000.0
+      assinado: '2026-11-10'
+      vigencia_fim: '2027-07-09'
+      id: 09341233000122-2-000536/2026
+    - objeto: "PE 90045/2025\r\n\r\nITEM 16\tRAÇÃO ANIMAL, INGREDIENTES PROTEÍNAS, ESPÉCIE ANIM"
+      fornecedor: A N ROTA FARMACIA VETERINARIA LTDA
+      cnpj_fornecedor: 00479418000123
+      valor: 3377.7
+      assinado: '2026-11-10'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000783/2026
+    - objeto: 'REGULAMENTAÇÃO DA ATUAÇÃO DA FUNDAÇÃO NA PRESTAÇÃO DE APOIO, PLANEJAMENTO E EXECUÇÃO  DE  AÇÕES  QUE  PERMITAM  A  REALIZAÇÃO  DO  PROJETO
+        INTITULADO '
+      fornecedor: FUNDACAO LUIZ ENGLERT
+      cnpj_fornecedor: '92971845000142'
+      valor: 87540.29
+      assinado: '2026-11-09'
+      vigencia_fim: '2027-11-08'
+      id: 09341233000122-2-000527/2026
+    - objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DOS SERVIÇOS NECESSÁRIOS DE INSTALAÇÃO DE UM PAVILHÃO COM ESTRUTURA METÁLICA, COM FORNECIMENTO
+        DE M
+      fornecedor: JOELMAR ARI KERSCH MAGRYTA LTDA
+      cnpj_fornecedor: '24074422000170'
+      valor: 97800.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2027-05-04'
+      id: 09341233000122-2-000509/2026
+      cipi: 141759.43-56
+    - objeto: "PE 90014/2026\r\n\r\nITEM 25 MEIO DE CULTURA\r\nITEM 35 SUPLEMENTO MEIO DE CULTURA"
+      fornecedor: BIOHNANO CIENTIFICA E HOSPITALAR LTDA
+      cnpj_fornecedor: 02944432000186
+      valor: 384.2
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000518/2026
+    - objeto: "PE 90014/2026\r\n\r\nITENS 1 AO 19, EXCETO 14 - ANTIBIOGRAMA\r\nITEM 37 - CORANTE"
+      fornecedor: DIAG SOLUTION ARTIGOS MEDICOS LTDA
+      cnpj_fornecedor: '12021151000105'
+      valor: 3208.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000519/2026
+    - objeto: "PE 90015/2025\r\n\r\nITENS 10 E 11 JALECO, MATERIAL 100% ALGODÃO, TIPO LONGO,"
+      fornecedor: VIVIANNE REZENDE PAES BARRETO
+      cnpj_fornecedor: '40677935000121'
+      valor: 544.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000520/2026
+    - objeto: "PE 90014/2026\r\n\r\nITENS 22 ,30 E 32  MEIO DE CULTURA"
+      fornecedor: COMERCIAL SOL RADIANTE LTDA
+      cnpj_fornecedor: '40392813000199'
+      valor: 2350.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000521/2026
+    - objeto: "PE 90014/2026\r\n\r\nITENS 23, 26 ,27, 28, 33  - MEIO DE CULTURA BIOLOGICO"
+      fornecedor: AMBARLAB PRODUTOS LABORATORIAIS LTDA
+      cnpj_fornecedor: '80243769000170'
+      valor: 2732.4
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000522/2026
+    - objeto: "PE 90015/2025\r\n\r\nITENS 22, 23 E 24\tLUVA P/ PROCEDIMENTO DE SAÚDE NÃO CIRÚRGICO C/ ANV"
+      fornecedor: HC GROUP DO BRASIL IMPORTACAO DISTRIBUICAO LTDA
+      cnpj_fornecedor: '51287327000127'
+      valor: 1930.16
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000762/2026
+    - objeto: "PE 90004/2026\r\n\r\nITEM  06\tDINAMÔMETRO, TIPO MANUAL, CAPACIDADE MÁXIMA 90 KGF"
+      fornecedor: AIQ FERRAMENTAS E INSTRUMENTOS LTDA
+      cnpj_fornecedor: '12134879000143'
+      valor: 289.5
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000763/2026
+    - objeto: "PE 90043/2025\r\n\r\nITEM 20\tCOPO DESCARTÁVEL, MATERIAL PLÁSTICO OXIBIODEGRÁVEL"
+      fornecedor: POA DISTRIBUIDORA DE MATERIAIS DE LIMPEZA E GENEROS ALIMENTICIOS LTDA
+      cnpj_fornecedor: 05804684000106
+      valor: 128.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000764/2026
+    - objeto: "PE 980014/2026\r\n\r\nITEM 34\tPADRÃO DE TURBIDEZ, TIPO ESCALA DE MCFARLAND, ESCA"
+      fornecedor: BIOSAVE-DIAGNOSTICA LTDA
+      cnpj_fornecedor: '10919350000100'
+      valor: 329.7
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000765/2026
+    - objeto: "PE 90004/2026\r\n\r\nITEM 14\tMATERIAL FISIOTERAPIA, TIPO BANCO DE WELLS, MATERI"
+      fornecedor: LICITAFISIO COMERCIO DE PRODUTOS MEDICOS E HOSPITALARES LTDA
+      cnpj_fornecedor: '43235370000110'
+      valor: 894.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000766/2026
+    - objeto: "PE 90014/2026\r\n\r\nITEM 38\tCORANTE, TIPO CONJUNTO REAGENTE PARA COLORAÇÃO\r\nITEM 39\tCORANTE, TIPO LUGOL FORTE, CARACTERÍSTICAS ADICION\
+        \ \r\nITEM 40\tÓLEO DE "
+      fornecedor: PROC9 INDUSTRIA QUIMICA LTDA
+      cnpj_fornecedor: 07944100000115
+      valor: 755.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000767/2026
+    - objeto: "PE 90031/2025\r\n\r\nITEM 07\tCAIXA ACÚSTICA, TIPO AMPLIFICADA, POTÊNCIA 500 WRM"
+      fornecedor: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
+      cnpj_fornecedor: 01682745000140
+      valor: 1246.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000768/2026
+    - objeto: "PE 90043/2025\r\n\r\nITEM 18\tGUARDANAPO DE PAPEL, MATERIAL CELULOSE, LARGURA 24"
+      fornecedor: EF INDUSTRIA DE PAPEIS LTDA
+      cnpj_fornecedor: '57142749000190'
+      valor: 111.5
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000769/2026
+    - objeto: "PE 90031/2025\r\n\r\nITEM 03\tCAIXA ACÚSTICA, POTÊNCIA 1500 W, TAMANHO ALTO-FALA"
+      fornecedor: NANETSHOP COMERCIO AUDIOVISUAL LTDA
+      cnpj_fornecedor: '52823703000113'
+      valor: 2099.72
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000770/2026
+    - objeto: "PE 90031/2025\r\n\r\nITEM 07\tCAIXA ACÚSTICA, TIPO AMPLIFICADA, POTÊNCIA 500 WRM"
+      fornecedor: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
+      cnpj_fornecedor: 01682745000140
+      valor: 3738.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000771/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-triangulo-mineiro:
     nome: Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro
     contratos: 57
@@ -37759,12 +38086,12 @@ orgaos:
     - nome: FADEMA - FUNDACAO DE APOIO AO DESENVOLVIMENTO DA EXTENSAO, PESQUISA, ENSINO PROF
       n: 1
       valor: 100000.0
-    - nome: EGSA TECNOLOGIA E INOVACAO LTDA
-      n: 1
-      valor: 62363.75
     - nome: 49.781.907 ATHOS FONSECA RABELO
       n: 1
       valor: 53089.75
+    - nome: DATAPOOL ELETRONICA LTDA
+      n: 1
+      valor: 52000.0
     recentes:
     - objeto: 'O OBJETO DO PRESENTE CONTRATO DE FORNECIMENTO É A AQUISIÇÃO DE ALIMENTOS DA AGRICULTURA FAMILIAR PARA ALIMENTAÇÃO ESCOLAR, PARA ESTUDANTES
         DA REDE DE '
@@ -38448,338 +38775,14 @@ orgaos:
       assinado: '2026-05-29'
       vigencia_fim: '2026-12-31'
       id: 27136980000100-2-000048/2026
-  br-fundacao-universidade-federal-do-pampa:
-    nome: Fundação Universidade Federal do Pampa
-    contratos: 599
-    valor: 5726230.69
-    fornecedores_top:
-    - nome: PHENIX SOLUCOES LTDA
-      n: 1
-      valor: 2159996.28
-    - nome: ARAUJO EMPREENDIMENTOS LTDA
-      n: 1
-      valor: 429900.0
-    - nome: FUNDACAO LUIZ ENGLERT
-      n: 2
-      valor: 197540.29
-    - nome: JOELMAR ARI KERSCH MAGRYTA LTDA
-      n: 1
-      valor: 97800.0
-    - nome: MARIOLINTO DOS SANTOS DE OLIVEIRA
-      n: 1
-      valor: 78000.0
-    - nome: KPS DISTRIBUIDORA LTDA
-      n: 1
-      valor: 34685.87
-    - nome: JOSAPAR JOAQUIM OLIVEIRA SA PARTICIPACOES
-      n: 1
-      valor: 34420.0
-    - nome: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
-      n: 15
-      valor: 33013.94
-    recentes:
-    - objeto: 'REGULAMENTAÇÃO DA ATUAÇÃO DA FUNDAÇÃO NA PRESTAÇÃO DE APOIO, PLANEJAMENTO E EXECUÇÃO  DE  AÇÕES  QUE  PERMITAM  A  REALIZAÇÃO  DO  PROJETO
-        INTITULADO '
-      fornecedor: FUNDACAO LUIZ ENGLERT
-      cnpj_fornecedor: '92971845000142'
-      valor: 110000.0
-      assinado: '2026-11-18'
-      vigencia_fim: '2027-11-17'
-      id: 09341233000122-2-000570/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 44\tBOLA BASQUETEBOL, MATERIAL MICROFIBRA MATRIZADA"
-      fornecedor: 49.958.380 EMERSON MEDEIROS SANTOS
-      cnpj_fornecedor: '49958380000160'
-      valor: 2257.5
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000792/2026
-    - objeto: "PE 90013/2026\r\n\r\nITEM 39\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO,"
-      fornecedor: AMBARLAB PRODUTOS LABORATORIAIS LTDA
-      cnpj_fornecedor: '80243769000170'
-      valor: 1552.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000793/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 13\tAPARELHO / ACESSÓRIO - ACONDICIONAMENTO FÍSICO,"
-      fornecedor: ANTONIA DINAIR LIMA E SILVA
-      cnpj_fornecedor: '52369074000101'
-      valor: 996.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000794/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 47\tBOLA VOLEIBOL, MATERIAL MICROFIBRA, PESO CHEIA 260"
-      fornecedor: DANIEL PEREIRA MARRA 06647177647
-      cnpj_fornecedor: '46784397000150'
-      valor: 3298.9
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000795/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 27\tCOLCHONETE, MATERIAL ESPUMA, REVESTIMENTO NAPA,"
-      fornecedor: L. DE NARDIN LTDA
-      cnpj_fornecedor: '47363565000105'
-      valor: 1176.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000796/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 06\tCONE, MATERIAL PVC, ALTURA 23 CM,"
-      fornecedor: BARONESA LTDA
-      cnpj_fornecedor: '73993362000102'
-      valor: 128.7
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000797/2026
-    - objeto: "PE 90043/2025\r\n\r\nITEM 23\tGARRAFA TÉRMICA, MATERIAL AÇO INOXIDÁVEL,"
-      fornecedor: PHM COMERCIO E CONFECCOES LTDA
-      cnpj_fornecedor: '35794003000129'
-      valor: 819.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000798/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 07\tAPARELHO / EQUIPAMENTO PARA CONDICIONAMENTO FÍSICO \t\r\nITEM 9\tBOLA MEDICINAL, MATERIAL BORRACHA, PESO 5\
-        \ KG, \r\nITEM 29\tEQUIPAME"
-      fornecedor: BRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA
-      cnpj_fornecedor: '62199551000183'
-      valor: 1325.4
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000799/2026
-    - objeto: "PE 90039/2025\r\n\r\nITEM 03\tBALANÇA PRECISÃO, CAPACIDADE MÁXIMA 4.200 G, RESO"
-      fornecedor: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
-      cnpj_fornecedor: 09134068000138
-      valor: 2992.5
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000800/2026
-    - objeto: "PE 90013/2026\r\n\r\nITEM 40\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO, CAPA"
-      fornecedor: CIRURGICA LAJEADENSE LTDA
-      cnpj_fornecedor: '21112395000194'
-      valor: 1670.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000801/2026
-    - objeto: "PE 90043/2025\r\n\r\nITEM 19\tCAIXA PLÁSTICA, MATERIAL PLÁSTICO, COMPRIMENTO 58"
-      fornecedor: MBEM COMERCIO E DISTRIBUICAO DE MATERIAIS ESCOLARES LTDA
-      cnpj_fornecedor: '39700820000121'
-      valor: 1680.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000802/2026
-    - objeto: "PE 90013/2026\r\n\r\nITEM 38\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO, CAPA"
-      fornecedor: AWKALAB PRODUTOS PARA LABORATORIO LTDA
-      cnpj_fornecedor: 04880181000149
-      valor: 182.52
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000803/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 11\tÁCIDO PERACÉTICO, CONCENTRAÇÕES 5%, FORMA FISICA"
-      fornecedor: HOSPBOX DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA
-      cnpj_fornecedor: '23866426000128'
-      valor: 448.5
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000784/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 02\tACETATO DE AMÔNIO, COMPOSIÇÃO BÁSICA NH4C2H3O2, AS \t\r\nITEM 21\tBICARBONATO DE POTÁSSIO, ASPECTO FÍSICO CRISTAL\
-        \ \r\nITEM 25\tCLORE"
-      fornecedor: LSC COMERCIAL LTDA
-      cnpj_fornecedor: '22569484000127'
-      valor: 520.0
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000785/2026
-    - objeto: "PE 90016/2026\r\n\r\n48\tNITRATO DE PRATA, ASPECTO FÍSICO CRISTAL INCOLOR"
-      fornecedor: MERCOSCIENCE COMERCIAL LTDA
-      cnpj_fornecedor: '12925007000101'
-      valor: 254.85
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000786/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 15\tÁLCOOL ETÍLICO, ASPECTO FÍSICO LÍQUIDO LÍMPIDO, \r\nITEM 17\tÁLCOOL PROPÍLICO, ASPECTO FÍSICO LÍQUIDO LÍMPIDO,"
-      fornecedor: AEROQUALITY COMERCIO DE PRODUTOS E SERVICOS LTDA
-      cnpj_fornecedor: 08403769000162
-      valor: 791.0
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000787/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 01\t2,2-DIFENIL-1-PICRILHIDRAZIL (DPPH), ASPECTO FÍSIC\r\nITEM 22\tCARBONATO DE CÁLCIO, ASPECTO FÍSICO PRECIPITADO,PÓ\r\
-        \nITEM 23\tCARBO"
-      fornecedor: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
-      cnpj_fornecedor: 09134068000138
-      valor: 1356.44
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000788/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 53\tSULFATO DE COBRE II, COMPOSIÇÃO QUÍMICA CUSO4.5H2O"
-      fornecedor: SOLUCOES QUIMICAS BRASIL COMERCIO LTDA
-      cnpj_fornecedor: 08584080000181
-      valor: 295.0
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000789/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 05\tACETONITRILA, ASPECTO FÍSICO LÍQUIDO INCOLOR, \r\nITEM 28\tCLORETO DE SÓDIO,\r\nITEM 30\tCORANTE, ASPECTO FÍSICO\
-        \ PÓ, TIPO* VER\r\nITE"
-      fornecedor: GABRIEL LEITZKE GOTUZZO
-      cnpj_fornecedor: '14804690000146'
-      valor: 2573.7
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000790/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 03\tACETATO DE SÓDIO, \r\nITEM 09\tÁCIDO FÓRMICO, \r\nITEM 10\tÁCIDO OXÁLICO, \r\nITEM 19\tBENZOATO DE SÓDIO, \r\
-        \nITEM 24\tCITRATO DE SÓDIO, "
-      fornecedor: PROC9 INDUSTRIA QUIMICA LTDA
-      cnpj_fornecedor: 07944100000115
-      valor: 2033.25
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000791/2026
-    - objeto: 'EXECUÇÃO DE AÇÕES QUE PERMITAM A REALIZAÇÃO DO PROJETO, VIA FUNDAÇÃO DE APOIO, INTITULADO "VI SEMINÁRIO (DES)FAZENDO SABERES NA FRONTEIRA:
-        MUDANÇAS CL'
-      fornecedor: FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE
-      cnpj_fornecedor: 03483912000150
-      valor: 18000.0
-      assinado: '2026-11-10'
-      vigencia_fim: '2027-07-09'
-      id: 09341233000122-2-000536/2026
-    - objeto: "PE 90045/2025\r\n\r\nITEM 16\tRAÇÃO ANIMAL, INGREDIENTES PROTEÍNAS, ESPÉCIE ANIM"
-      fornecedor: A N ROTA FARMACIA VETERINARIA LTDA
-      cnpj_fornecedor: 00479418000123
-      valor: 3377.7
-      assinado: '2026-11-10'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000783/2026
-    - objeto: 'REGULAMENTAÇÃO DA ATUAÇÃO DA FUNDAÇÃO NA PRESTAÇÃO DE APOIO, PLANEJAMENTO E EXECUÇÃO  DE  AÇÕES  QUE  PERMITAM  A  REALIZAÇÃO  DO  PROJETO
-        INTITULADO '
-      fornecedor: FUNDACAO LUIZ ENGLERT
-      cnpj_fornecedor: '92971845000142'
-      valor: 87540.29
-      assinado: '2026-11-09'
-      vigencia_fim: '2027-11-08'
-      id: 09341233000122-2-000527/2026
-    - objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DOS SERVIÇOS NECESSÁRIOS DE INSTALAÇÃO DE UM PAVILHÃO COM ESTRUTURA METÁLICA, COM FORNECIMENTO
-        DE M
-      fornecedor: JOELMAR ARI KERSCH MAGRYTA LTDA
-      cnpj_fornecedor: '24074422000170'
-      valor: 97800.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2027-05-04'
-      id: 09341233000122-2-000509/2026
-      cipi: 141759.43-56
-    - objeto: "PE 90014/2026\r\n\r\nITEM 25 MEIO DE CULTURA\r\nITEM 35 SUPLEMENTO MEIO DE CULTURA"
-      fornecedor: BIOHNANO CIENTIFICA E HOSPITALAR LTDA
-      cnpj_fornecedor: 02944432000186
-      valor: 384.2
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000518/2026
-    - objeto: "PE 90014/2026\r\n\r\nITENS 1 AO 19, EXCETO 14 - ANTIBIOGRAMA\r\nITEM 37 - CORANTE"
-      fornecedor: DIAG SOLUTION ARTIGOS MEDICOS LTDA
-      cnpj_fornecedor: '12021151000105'
-      valor: 3208.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000519/2026
-    - objeto: "PE 90015/2025\r\n\r\nITENS 10 E 11 JALECO, MATERIAL 100% ALGODÃO, TIPO LONGO,"
-      fornecedor: VIVIANNE REZENDE PAES BARRETO
-      cnpj_fornecedor: '40677935000121'
-      valor: 544.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000520/2026
-    - objeto: "PE 90014/2026\r\n\r\nITENS 22 ,30 E 32  MEIO DE CULTURA"
-      fornecedor: COMERCIAL SOL RADIANTE LTDA
-      cnpj_fornecedor: '40392813000199'
-      valor: 2350.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000521/2026
-    - objeto: "PE 90014/2026\r\n\r\nITENS 23, 26 ,27, 28, 33  - MEIO DE CULTURA BIOLOGICO"
-      fornecedor: AMBARLAB PRODUTOS LABORATORIAIS LTDA
-      cnpj_fornecedor: '80243769000170'
-      valor: 2732.4
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000522/2026
-    - objeto: "PE 90015/2025\r\n\r\nITENS 22, 23 E 24\tLUVA P/ PROCEDIMENTO DE SAÚDE NÃO CIRÚRGICO C/ ANV"
-      fornecedor: HC GROUP DO BRASIL IMPORTACAO DISTRIBUICAO LTDA
-      cnpj_fornecedor: '51287327000127'
-      valor: 1930.16
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000762/2026
-    - objeto: "PE 90004/2026\r\n\r\nITEM  06\tDINAMÔMETRO, TIPO MANUAL, CAPACIDADE MÁXIMA 90 KGF"
-      fornecedor: AIQ FERRAMENTAS E INSTRUMENTOS LTDA
-      cnpj_fornecedor: '12134879000143'
-      valor: 289.5
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000763/2026
-    - objeto: "PE 90043/2025\r\n\r\nITEM 20\tCOPO DESCARTÁVEL, MATERIAL PLÁSTICO OXIBIODEGRÁVEL"
-      fornecedor: POA DISTRIBUIDORA DE MATERIAIS DE LIMPEZA E GENEROS ALIMENTICIOS LTDA
-      cnpj_fornecedor: 05804684000106
-      valor: 128.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000764/2026
-    - objeto: "PE 980014/2026\r\n\r\nITEM 34\tPADRÃO DE TURBIDEZ, TIPO ESCALA DE MCFARLAND, ESCA"
-      fornecedor: BIOSAVE-DIAGNOSTICA LTDA
-      cnpj_fornecedor: '10919350000100'
-      valor: 329.7
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000765/2026
-    - objeto: "PE 90004/2026\r\n\r\nITEM 14\tMATERIAL FISIOTERAPIA, TIPO BANCO DE WELLS, MATERI"
-      fornecedor: LICITAFISIO COMERCIO DE PRODUTOS MEDICOS E HOSPITALARES LTDA
-      cnpj_fornecedor: '43235370000110'
-      valor: 894.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000766/2026
-    - objeto: "PE 90014/2026\r\n\r\nITEM 38\tCORANTE, TIPO CONJUNTO REAGENTE PARA COLORAÇÃO\r\nITEM 39\tCORANTE, TIPO LUGOL FORTE, CARACTERÍSTICAS ADICION\
-        \ \r\nITEM 40\tÓLEO DE "
-      fornecedor: PROC9 INDUSTRIA QUIMICA LTDA
-      cnpj_fornecedor: 07944100000115
-      valor: 755.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000767/2026
-    - objeto: "PE 90031/2025\r\n\r\nITEM 07\tCAIXA ACÚSTICA, TIPO AMPLIFICADA, POTÊNCIA 500 WRM"
-      fornecedor: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
-      cnpj_fornecedor: 01682745000140
-      valor: 1246.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000768/2026
-    - objeto: "PE 90043/2025\r\n\r\nITEM 18\tGUARDANAPO DE PAPEL, MATERIAL CELULOSE, LARGURA 24"
-      fornecedor: EF INDUSTRIA DE PAPEIS LTDA
-      cnpj_fornecedor: '57142749000190'
-      valor: 111.5
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000769/2026
-    - objeto: "PE 90031/2025\r\n\r\nITEM 03\tCAIXA ACÚSTICA, POTÊNCIA 1500 W, TAMANHO ALTO-FALA"
-      fornecedor: NANETSHOP COMERCIO AUDIOVISUAL LTDA
-      cnpj_fornecedor: '52823703000113'
-      valor: 2099.72
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000770/2026
-    - objeto: "PE 90031/2025\r\n\r\nITEM 07\tCAIXA ACÚSTICA, TIPO AMPLIFICADA, POTÊNCIA 500 WRM"
-      fornecedor: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
-      cnpj_fornecedor: 01682745000140
-      valor: 3738.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000771/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-farroupilha:
     nome: Instituto Federal de Educação, Ciência e Tecnologia Farroupilha
-    contratos: 456
-    valor: 5635370.34
+    contratos: 457
+    valor: 5642650.34
     fornecedores_top:
     - nome: CENTRAL NORTE SERVICOS TERCEIRIZADOS LTDA
       n: 1
       valor: 1723972.8
-    - nome: SULCLEAN SERVICOS DE SEGURANCA LTDA
-      n: 1
-      valor: 564709.13
     - nome: ALFALOG CONSTRUCAO CIVIL LTDA
       n: 1
       valor: 532500.0
@@ -38798,6 +38801,9 @@ orgaos:
     - nome: TK ELEVADORES BRASIL LTDA
       n: 1
       valor: 48300.0
+    - nome: EMPRESA BRASILEIRA DE CORREIOS E TELEGRAFOS
+      n: 1
+      valor: 24999.6
     recentes:
     - objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA PRESTAÇÃO DE SERVIÇOS DE INTERPRETAÇÃO EM LÍNGUA BRASILEIRA DE SINAIS (LIBRAS), PRIORITARIAMENTE
         NA MODALIDA
@@ -40692,9 +40698,9 @@ orgaos:
     - nome: FACILITA PRESTADORA DE SERVICOS LTDA
       n: 1
       valor: 110388.1
-    - nome: IOC CAPACITACAO LTDA
-      n: 5
-      valor: 68600.0
+    - nome: SPLIT SERVICE REFRIGERACAO COMERCIO E SERVICOS LTDA
+      n: 1
+      valor: 62685.0
     recentes:
     - objeto: AQUISIÇÃO DE MATERIAL DE CONSUMO
       fornecedor: CAFE TRES CORACOES S.A
@@ -44162,29 +44168,29 @@ orgaos:
     valor: 3047349.02
     fornecedores_top:
     - nome: FUNDACAO CULTURAL E DE FOMENTO A PESQUISA, ENSINO, EXTENSAO E INOVACAO - FADEX
-      n: 2
-      valor: 2830000.0
-    - nome: DIAGSERVICE PRODUTOS E SERVICOS LTDA
       n: 1
-      valor: 31400.0
-    - nome: GEOCENTER COMERCIO DE EQUIPAMENTOS OPTICOS ELETRONICOS LTDA
-      n: 1
-      valor: 26999.0
+      valor: 2500000.0
     - nome: COMPANHIA DE ELETRICIDADE DO ESTADO DA BAHIA COELBA
       n: 1
       valor: 23160.12
     - nome: GF TRANSPORTADORA LTDA
       n: 1
       valor: 20022.0
-    - nome: KIACHA LABOR COMERCIAL LTDA
-      n: 2
-      valor: 14708.0
     - nome: 30.403.674 DARIO PEIXOTO WANDERLEY JUNIOR
       n: 1
       valor: 11050.0
     - nome: 55.079.082 CARLOS ALBERTO DE SOUZA SANTOS
       n: 1
       valor: 11025.0
+    - nome: 62.025.637 EVAILDO GONCALVES VANDERLEI
+      n: 2
+      valor: 10000.0
+    - nome: DOUGLAS CORDEIRO LTDA
+      n: 1
+      valor: 5600.0
+    - nome: FAVO - DISTRIBUIDORA E SERVICOS LTDA
+      n: 1
+      valor: 5518.5
     recentes:
     - objeto: O OBJETO DO PRESENTE CONTRATO É A GESTÃO ADMINISTRATIVA E FINANCEIRA, PELA CONTRATADA, DO PROJETO “ACREDITA NO PRIMEIRO PASSO – PROJETO DE
         PESQUISA AP
@@ -45429,9 +45435,6 @@ orgaos:
     - nome: C.F.EMBALAGENS PLASTICAS LTDA
       n: 1
       valor: 18466.0
-    - nome: ESAFI - ESCOLA DE ADMINISTRACAO E TREINAMENTO LTDA
-      n: 2
-      valor: 9780.0
     - nome: ARRO COMERCIO E REPRESENTACAO LTDA
       n: 1
       valor: 7833.6
@@ -45444,6 +45447,9 @@ orgaos:
     - nome: COMERCIAL ELETRICA FARDIM LTDA
       n: 2
       valor: 5075.61
+    - nome: ELETROWAY LTDA
+      n: 1
+      valor: 4950.0
     recentes:
     - objeto: 'NOTA DE EMPENHO PARA PAGAMENTO DE EQUIPAMENTO ELETRODOMESTICO (VENTILADORES DE PAREDE) PARA O IFRJ/CAMPUS PARACAMBI SOLICITADO NO DESPACHO
         Nº 37769 / '
@@ -48056,12 +48062,12 @@ orgaos:
     - nome: SEGER COMERCIAL IMPORTADORA E EXPORTADORA S.A.
       n: 1
       valor: 425600.0
-    - nome: UNA COMUNICACAO E PARTICIPACOES LTDA
-      n: 13
-      valor: 389928.4
     - nome: OR-TECH PROMOCAO DE VENDAS LTDA
       n: 1
       valor: 77920.0
+    - nome: UNA COMUNICACAO E PARTICIPACOES LTDA
+      n: 12
+      valor: 48648.4
     - nome: VERTICE COMERCIAL LTDA
       n: 2
       valor: 30792.0
@@ -50243,9 +50249,6 @@ orgaos:
     - nome: GLICIA MARCIA CORREIA DE SOUSA LTDA
       n: 1
       valor: 30000.0
-    - nome: R D N CONFECCOES LTDA
-      n: 3
-      valor: 25330.0
     - nome: GDAI INDUSTRIA & COMERCIO ELETRONICOS LTDA
       n: 1
       valor: 10610.0
@@ -50264,6 +50267,9 @@ orgaos:
     - nome: MAB PRODUCOES DE EVENTOS E SERVICOS LTDA
       n: 1
       valor: 5740.24
+    - nome: R D N CONFECCOES LTDA
+      n: 2
+      valor: 4930.0
     recentes:
     - objeto: AQUISIÇÃO DE RAÇÕES DESTINADAS À ALIMENTAÇÃO DAS AVES DO SETOR DE AVICULTURA E DOS CÃES DA GUARITA DA FAZENDA ESCOLA DO CENTRO MULTIDISCIPLINAR
         DE BAR
@@ -52358,8 +52364,8 @@ orgaos:
       id: 29507878000108-2-000029/2026
   br-supremo-tribunal-federal:
     nome: Supremo Tribunal Federal
-    contratos: 6
-    valor: 375109.22
+    contratos: 7
+    valor: 381709.22
     fornecedores_top:
     - nome: GLOCK AMÉRICA S.A
       n: 1
@@ -52371,8 +52377,8 @@ orgaos:
       n: 1
       valor: 74925.46
     - nome: E F TELLES MARKETING DIGITAL E EDITORA
-      n: 1
-      valor: 45000.0
+      n: 2
+      valor: 51600.0
     - nome: UDIMAXBR COMERCIO LTDA
       n: 1
       valor: 31428.0
@@ -52380,6 +52386,14 @@ orgaos:
       n: 1
       valor: 1816.0
     recentes:
+    - objeto: 'Prestação de serviços técnicos especializados para a implantação e configuração da publicação Sophia: Revista Ibero-Americana de Estudos
+        Constituciona'
+      fornecedor: E F TELLES MARKETING DIGITAL E EDITORA
+      cnpj_fornecedor: '27339106000170'
+      valor: 6600.0
+      assinado: '2026-11-23'
+      vigencia_fim: '2027-01-17'
+      id: 00531640000128-2-000054/2026
     - objeto: Aquisição de câmeras, lentes e acessórios fotográficos profissionais.
       fornecedor: UDIMAXBR COMERCIO LTDA
       cnpj_fornecedor: '57115331000194'
@@ -54972,63 +54986,63 @@ cnpj_no:
   '94877586000110': br-fundacao-universidade-federal-do-rio-grande
   '95591764000105': br-universidade-federal-de-santa-maria
 nao_casados:
-- orgao: UNIVERSIDADE FEDERAL DE SAO JOAO DEL-REI
-  n: 14
 - orgao: CONSELHO REG DOS REPRESENTANTES COMERCIAIS NO EST DE GO
-  n: 10
-- orgao: CENTRO NACIONAL DE TEC ELETRONICA AVANçADA SA
-  n: 8
-- orgao: CONS REG DOS REPRES COMERCIAIS DO ESTADO DE SAO PAULO
-  n: 8
+  n: 21
 - orgao: TRIBUNAL REGIONAL ELEITORAL DO PARANA
-  n: 8
-- orgao: INSTITUTO FEDERAL DE EDUCACAO, CIENCIA E TECNOLOGIA DE ALAGO
-  n: 6
-- orgao: CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RN
-  n: 5
-- orgao: CONSELHO DE ARQUITETURA E URBANISMO DE SANTA CATARINA
-  n: 4
+  n: 7
 - orgao: CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 4 REGIAO
-  n: 4
-- orgao: CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS NO ESTADO DE
   n: 4
 - orgao: CONSELHO REGIONAL DE CONTABILIDADE DE MINAS GERAIS
   n: 4
-- orgao: CONSELHO REGIONAL DE QUIMICA IV REGIAO
-  n: 3
-- orgao: TRIBUNAL REGIONAL ELEITORAL DO AMAPA
-  n: 3
-- orgao: FUNDO CONSTITUCIONAL DO DISTRITO FEDERAL - FCDF
-  n: 3
-- orgao: CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 1 REGIAO
+- orgao: CONSELHO FEDERAL DE ODONTOLOGIA
+  n: 4
+- orgao: CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE SANTA CATARIN
   n: 3
 - orgao: CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 4
   n: 3
-- orgao: CONSELHO FEDERAL DE ODONTOLOGIA
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE EM PERNAMBUCO
   n: 3
-- orgao: CONSELHO DE ARQUITETURA E URBANISMO DE SAO PAULO (CAU-SP)
-  n: 2
-- orgao: CONSELHO REGIONAL DE ENFERMAGEM DO RIO DE JANEIRO
-  n: 2
-- orgao: CONSELHO REGIONAL DE FARMACIA DO ESTADO DE SAO PAULO
-  n: 2
-- orgao: CONSELHO REGIONAL DE MEDICINA DO ESTADO DA BAHIA
-  n: 2
-- orgao: TRIBUNAL REGIONAL ELEITORAL DO RIO DE JANEIRO
-  n: 2
-- orgao: CONSELHO REGIONAL DE ADMINISTRACAO DO PARANA
-  n: 2
-- orgao: MINISTERIO DO DESENVOLVIMENTO REGIONAL
-  n: 2
-- orgao: CONSELHO REGIONAL DE BIOLOGIA DA SETIMA REGIAO
-  n: 2
-- orgao: CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS NO ESTADO DO
-  n: 2
-- orgao: CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DO PARANA
-  n: 2
-- orgao: UNIVERSIDADE FEDERAL DE PELOTAS
+- orgao: CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS NO ESTADO DE
+  n: 3
+- orgao: CONSELHO REGIONAL DE ENFERMAGEM DO RIO GRANDE DO SUL
+  n: 3
+- orgao: CONSELHO REGIONAL DE QUIMICA IV REGIAO
+  n: 3
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DA BAHIA
   n: 2
 - orgao: CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE GOIAS
   n: 2
-- orgao: CONSELHO REGIONAL DE CONTABILIDADE EM PERNAMBUCO
+- orgao: CONSELHO REGIONAL DE MEDICINA DO MARANHAO
   n: 2
+- orgao: CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RN
+  n: 2
+- orgao: CONSELHO REGIONAL DE PSICOLOGIA DA 6 REGIAO - CRP-06
+  n: 2
+- orgao: FUNDO CONSTITUCIONAL DO DISTRITO FEDERAL - FCDF
+  n: 2
+- orgao: CONSELHO REGIONAL DE MEDICINA VETERINARIA DO EST DE SP
+  n: 2
+- orgao: CONSELHO REGIONAL DE ODONTOLOGIA DO AMAPA
+  n: 2
+- orgao: CONSELHO REGIONAL DE ENFERMAGEM DO RIO DE JANEIRO
+  n: 2
+- orgao: CONSELHO DE ARQUITETURA E URBANISMO DO RIO GRANDE DO SUL
+  n: 2
+- orgao: CONSELHO DE ARQUITETURA E URBANISMO DE SAO PAULO (CAU-SP)
+  n: 2
+- orgao: CONSELHO REGIONAL DE ODONTOLOGIA DE GOIAS
+  n: 2
+- orgao: CONSELHO REGIONAL DE ODONTOLOGIA DE RORAIMA
+  n: 2
+- orgao: CONSELHO REGIONAL DE MEDICINA DO ESTADO DA PARAIBA
+  n: 1
+- orgao: CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS NO ESTADO DO
+  n: 1
+- orgao: CONSELHO REGIONAL DE EDUCACAO FISICA  DA 15A REGIAO - CREF15
+  n: 1
+- orgao: CONSELHO REGIONAL DE FARMACIA DE SANTA CATARINA
+  n: 1
+- orgao: CONSELHO REGIONAL DE ADMINISTRACAO DO PARANA
+  n: 1
+- orgao: CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 1
+  n: 1
