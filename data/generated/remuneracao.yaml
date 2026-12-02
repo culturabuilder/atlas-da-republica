@@ -1,19 +1,19 @@
 # GERADO por etl/remuneracao.py. Não edite à mão.
-generated_at: '2026-11-30'
+generated_at: '2026-12-02'
 mes: '202609'
-mes_senado: '202610'
+mes_senado: '202611'
 fonte: Portal da Transparência, remuneração de servidores civis (SIAPE)
 fonte_senado: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
 resumo:
-  ocupantes_no_grafo: 1212
+  ocupantes_no_grafo: 1211
   com_remuneracao: 496
   por_setor:
     executivo:
-      ocupantes: 479
+      ocupantes: 478
       antes: 393
       depois: 411
-      pct_antes: 82.0
-      pct_depois: 85.8
+      pct_antes: 82.2
+      pct_depois: 86.0
     essenciais:
       ocupantes: 30
       antes: 4
@@ -44,17 +44,17 @@ resumo:
     alta: 472
     media: 24
   sem_remuneracao:
-    total: 94
+    total: 93
     por_motivo:
       ausente na folha: 28
       só há homônimo por primeiro+último sobrenome fora do órgão (...): 16
       órgão fora do SIAPE (empresa publica com folha própria): 14
-      no cadastro do SIAPE mas sem linha de remuneração no mês: 14
       órgão não consta do arquivo do SIAPE (folha própria ou fora do Executivo civil): 13
+      no cadastro do SIAPE mas sem linha de remuneração no mês: 13
       órgão fora do SIAPE (sociedade economia mista com folha própria): 6
       vários servidores compatíveis no órgão (...) sem desempate: 2
       a entidade não aparece como órgão na folha do SIAPE (folha própria): 1
-  parlamentares: 'Senado: folha mensal nominal do Senado Federal cobre 81 de 81 senadores (202610). Câmara: sem fonte nominal
+  parlamentares: 'Senado: folha mensal nominal do Senado Federal cobre 81 de 81 senadores (202611). Câmara: sem fonte nominal
     — o relatório consolidado da Câmara é pseudonimizado (''Deputado 11530'') e a consulta nominal só cobre servidores; o
     subsídio do cargo vem de data/subsidios.yaml (513 deputados sem registro individual).'
   judiciario: 'sem fonte nominal aqui: o SIAPE não cobre o Judiciário nem o Ministério Público — cada tribunal e cada ramo
@@ -13383,7 +13383,7 @@ people:
     cargo: PROFESSOR DO MAGISTERIO SUPERIOR
     funcao: Sem informação
   br-p-sf-3830:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13411,13 +13411,13 @@ people:
     confianca: media
     nome_na_folha: David Samuel Alcolumbre Tobelem
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-presidente-do-senado-federal
     position_name: Presidente do Senado Federal
   br-p-sf-5672:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13445,13 +13445,13 @@ people:
     confianca: alta
     nome_na_folha: Alan Rick Miranda
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5982:
-    mes: '202610'
+    mes: '202611'
     bruto: 41784.13
     abate_teto: 0.0
     bruto_apos_abate: 41784.13
@@ -13479,13 +13479,13 @@ people:
     confianca: alta
     nome_na_folha: Alessandro Vieira
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6358:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13513,13 +13513,13 @@ people:
     confianca: alta
     nome_na_folha: Ana Paula Dias Lobato Nova Alves
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5967:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13547,13 +13547,13 @@ people:
     confianca: alta
     nome_na_folha: Angelo Mário Coronel De Azevedo Martins
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6009:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13581,13 +13581,13 @@ people:
     confianca: alta
     nome_na_folha: Marcos Cesar Pontes
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-4639:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13615,13 +13615,13 @@ people:
     confianca: alta
     nome_na_folha: José Roberto Oliveira Faro
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6336:
-    mes: '202610'
+    mes: '202611'
     bruto: 41497.46
     abate_teto: 0.0
     bruto_apos_abate: 41497.46
@@ -13649,13 +13649,13 @@ people:
     confianca: alta
     nome_na_folha: Camilo Sobreira De Santana
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6295:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13683,13 +13683,13 @@ people:
     confianca: alta
     nome_na_folha: Carlos Henrique Baqueta Fávaro
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5936:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13717,13 +13717,13 @@ people:
     confianca: alta
     nome_na_folha: Carlos Francisco Portinho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5990:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13751,13 +13751,13 @@ people:
     confianca: alta
     nome_na_folha: Carlos Alberto Dias Viana
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-470:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13785,13 +13785,13 @@ people:
     confianca: alta
     nome_na_folha: Francisco De Assis Rodrigues
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5973:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13819,13 +13819,13 @@ people:
     confianca: alta
     nome_na_folha: Cid Ferreira Gomes
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-739:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13835,12 +13835,12 @@ people:
       gratificacoes: 0.0
       funcao: 0.0
       eventuais: 0.0
-      indenizatorias: 22000.0
+      indenizatorias: 0.0
       vantagens_pessoais: 0.0
       abono_permanencia: 0.0
     bruta: 46366.19
     liquida: 29048.49
-    indenizatorias: 22000.0
+    indenizatorias: 0.0
     gratificacao_natalina: 0.0
     ferias: 0.0
     eventuais: 0.0
@@ -13853,13 +13853,13 @@ people:
     confianca: alta
     nome_na_folha: Ciro Nogueira Lima Filho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6337:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13887,13 +13887,13 @@ people:
     confianca: alta
     nome_na_folha: Cleiton Gontijo De Azevedo
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-475:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13921,13 +13921,13 @@ people:
     confianca: alta
     nome_na_folha: Confucio Aires Moura
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6335:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13955,13 +13955,13 @@ people:
     confianca: alta
     nome_na_folha: Damares Regina Alves
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5998:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -13989,13 +13989,13 @@ people:
     confianca: alta
     nome_na_folha: Daniella Velloso Borges Ribeiro
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5793:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14023,13 +14023,13 @@ people:
     confianca: alta
     nome_na_folha: Hiran Manuel Gonçalves Da Silva
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5906:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14057,13 +14057,13 @@ people:
     confianca: alta
     nome_na_folha: Eudocia Maria Holanda De Araujo Caldas
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-4994:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14091,13 +14091,13 @@ people:
     confianca: alta
     nome_na_folha: Carlos Eduardo De Souza Braga
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-3777:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14125,13 +14125,13 @@ people:
     confianca: alta
     nome_na_folha: Carlos Eduardo Torres Gomes
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-4642:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14159,13 +14159,13 @@ people:
     confianca: alta
     nome_na_folha: Efraim De Araújo Morais Filho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5718:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14193,13 +14193,13 @@ people:
     confianca: alta
     nome_na_folha: Eliziane Pereira Gama Melo
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-22:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14227,13 +14227,13 @@ people:
     confianca: alta
     nome_na_folha: Esperidião Amin Helou Filho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5953:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14261,13 +14261,13 @@ people:
     confianca: alta
     nome_na_folha: Fabiano Contarato
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5917:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14295,13 +14295,13 @@ people:
     confianca: alta
     nome_na_folha: Fernando Antonio Caminha Dueire
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-345:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14311,12 +14311,12 @@ people:
       gratificacoes: 0.0
       funcao: 0.0
       eventuais: 0.0
-      indenizatorias: 0.0
+      indenizatorias: 1633.98
       vantagens_pessoais: 0.0
       abono_permanencia: 0.0
     bruta: 46366.19
     liquida: 29048.49
-    indenizatorias: 0.0
+    indenizatorias: 1633.98
     gratificacao_natalina: 0.0
     ferias: 0.0
     eventuais: 0.0
@@ -14329,13 +14329,13 @@ people:
     confianca: alta
     nome_na_folha: Flavio Jose Arns
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5894:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14363,13 +14363,13 @@ people:
     confianca: alta
     nome_na_folha: Flávio Nantes Bolsonaro
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6008:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14397,13 +14397,13 @@ people:
     confianca: alta
     nome_na_folha: Alexandre Luiz Giordano
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6341:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14431,13 +14431,13 @@ people:
     confianca: alta
     nome_na_folha: Antonio Hamilton Martins Mourão
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5008:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14465,17 +14465,17 @@ people:
     confianca: alta
     nome_na_folha: Humberto Sérgio Costa Lima
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5385:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
-    liquido: 33867.23
+    liquido: 33812.94
     componentes:
       basica: 46366.19
       gratificacoes: 0.0
@@ -14485,7 +14485,7 @@ people:
       vantagens_pessoais: 0.0
       abono_permanencia: 0.0
     bruta: 46366.19
-    liquida: 33867.23
+    liquida: 33812.94
     indenizatorias: 0.0
     gratificacao_natalina: 0.0
     ferias: 0.0
@@ -14499,13 +14499,13 @@ people:
     confianca: alta
     nome_na_folha: Irajá Silvestre Filho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6010:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14533,13 +14533,13 @@ people:
     confianca: alta
     nome_na_folha: Ivete Marli Appel Da Silveira
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-4770:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14567,13 +14567,13 @@ people:
     confianca: alta
     nome_na_folha: Izalci Lucas Ferreira
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-35:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14601,13 +14601,13 @@ people:
     confianca: alta
     nome_na_folha: Jader Fontenelle Barbalho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6340:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14635,13 +14635,13 @@ people:
     confianca: alta
     nome_na_folha: Jaime Maximino Bagattoli
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-581:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14669,13 +14669,13 @@ people:
     confianca: alta
     nome_na_folha: Jaques Wagner
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-4531:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14703,13 +14703,13 @@ people:
     confianca: alta
     nome_na_folha: Jayme Verissimo De Campos
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5895:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14737,17 +14737,17 @@ people:
     confianca: alta
     nome_na_folha: Jorge Kajuru Reis Da Costa Nasser
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6342:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
-    liquido: 33912.13
+    liquido: 36088.87
     componentes:
       basica: 46366.19
       gratificacoes: 0.0
@@ -14757,7 +14757,7 @@ people:
       vantagens_pessoais: 0.0
       abono_permanencia: 0.0
     bruta: 46366.19
-    liquida: 33912.13
+    liquida: 36088.87
     indenizatorias: 0.0
     gratificacao_natalina: 0.0
     ferias: 0.0
@@ -14771,29 +14771,29 @@ people:
     confianca: alta
     nome_na_folha: Jorge Seif Júnior
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6369:
-    mes: '202610'
-    bruto: 46366.19
+    mes: '202611'
+    bruto: 40881.51
     abate_teto: 0.0
-    bruto_apos_abate: 46366.19
-    liquido: 33807.86
+    bruto_apos_abate: 40881.51
+    liquido: 27335.09
     componentes:
-      basica: 46366.19
-      gratificacoes: 0.0
+      basica: 27819.71
+      gratificacoes: 13061.8
       funcao: 0.0
       eventuais: 0.0
       indenizatorias: 0.0
       vantagens_pessoais: 0.0
       abono_permanencia: 0.0
-    bruta: 46366.19
-    liquida: 33807.86
+    bruta: 27819.71
+    liquida: 27335.09
     indenizatorias: 0.0
-    gratificacao_natalina: 0.0
+    gratificacao_natalina: 13061.8
     ferias: 0.0
     eventuais: 0.0
     orgao: Senado Federal
@@ -14805,13 +14805,13 @@ people:
     confianca: alta
     nome_na_folha: Antonia Jussara Gomes Alves De Sousa Lima
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-4811:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14839,29 +14839,29 @@ people:
     confianca: alta
     nome_na_folha: Laércio José De Oliveira
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5977:
-    mes: '202610'
-    bruto: 48910.98
-    abate_teto: 1391.26
-    bruto_apos_abate: 47519.72
-    liquido: 34814.79
+    mes: '202611'
+    bruto: 45378.09
+    abate_teto: 0.0
+    bruto_apos_abate: 45378.09
+    liquido: 33979.03
     componentes:
-      basica: 45574.06
-      gratificacoes: 0.0
-      funcao: 1153.53
+      basica: 46366.19
+      gratificacoes: -988.1
+      funcao: 0.0
       eventuais: 0.0
-      indenizatorias: 46616.21
-      vantagens_pessoais: 2183.39
+      indenizatorias: 0.0
+      vantagens_pessoais: 0.0
       abono_permanencia: 0.0
-    bruta: 45574.06
-    liquida: 34814.79
-    indenizatorias: 46616.21
-    gratificacao_natalina: 0.0
+    bruta: 46366.19
+    liquida: 33979.03
+    indenizatorias: 0.0
+    gratificacao_natalina: -988.1
     ferias: 0.0
     eventuais: 0.0
     orgao: Senado Federal
@@ -14873,13 +14873,13 @@ people:
     confianca: alta
     nome_na_folha: Leany Barreiro De Sousa Lemos
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5926:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14907,13 +14907,13 @@ people:
     confianca: alta
     nome_na_folha: Luiz Cantuária Barreto
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-1186:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14941,13 +14941,13 @@ people:
     confianca: alta
     nome_na_folha: Luis Carlos Heinze
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-631:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -14975,13 +14975,13 @@ people:
     confianca: alta
     nome_na_folha: Magno Pereira Malta
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5376:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15009,13 +15009,13 @@ people:
     confianca: alta
     nome_na_folha: Mara Cristina Gabrilli
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-742:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15043,13 +15043,13 @@ people:
     confianca: alta
     nome_na_folha: Marcelo Costa E Castro
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-285:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15077,13 +15077,13 @@ people:
     confianca: alta
     nome_na_folha: Marcio Miguel Bittar
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5422:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15111,13 +15111,13 @@ people:
     confianca: alta
     nome_na_folha: Marcos Rogério Da Silva Brito
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5942:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15145,13 +15145,13 @@ people:
     confianca: alta
     nome_na_folha: Marcos Ribeiro Do Val
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5985:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15179,13 +15179,13 @@ people:
     confianca: alta
     nome_na_folha: Nelson Trad Filho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5525:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15213,13 +15213,13 @@ people:
     confianca: alta
     nome_na_folha: Omar José Abdel Aziz
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5924:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15247,13 +15247,13 @@ people:
     confianca: alta
     nome_na_folha: Oriovisto Guimarães
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5523:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15281,13 +15281,13 @@ people:
     confianca: alta
     nome_na_folha: Otto Roberto Mendonça De Alencar
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-825:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15315,13 +15315,13 @@ people:
     confianca: alta
     nome_na_folha: Paulo Renato Paim
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5502:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15349,13 +15349,13 @@ people:
     confianca: alta
     nome_na_folha: Francisco Plinio Valerio Tomaz
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5386:
-    mes: '202610'
+    mes: '202611'
     bruto: 45211.83
     abate_teto: 0.0
     bruto_apos_abate: 45211.83
@@ -15383,13 +15383,13 @@ people:
     confianca: alta
     nome_na_folha: Maria Auxiliadora Seabra Rezende
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5012:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15417,13 +15417,13 @@ people:
     confianca: alta
     nome_na_folha: Randolph Frederich Rodrigues Alves
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-70:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15451,13 +15451,13 @@ people:
     confianca: alta
     nome_na_folha: José Renan Vasconcelos Calheiros
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5207:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15485,28 +15485,28 @@ people:
     confianca: alta
     nome_na_folha: José Renan Vasconcelos Calheiros Filho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5257:
-    mes: '202610'
-    bruto: 47911.73
+    mes: '202611'
+    bruto: 46366.19
     abate_teto: 0.0
-    bruto_apos_abate: 47911.73
-    liquido: 34844.34
+    bruto_apos_abate: 46366.19
+    liquido: 24289.11
     componentes:
-      basica: 47911.73
+      basica: 46366.19
       gratificacoes: 0.0
       funcao: 0.0
       eventuais: 0.0
-      indenizatorias: 51866.19
+      indenizatorias: 5500.0
       vantagens_pessoais: 0.0
       abono_permanencia: 0.0
-    bruta: 47911.73
-    liquida: 34844.34
-    indenizatorias: 51866.19
+    bruta: 46366.19
+    liquida: 24289.11
+    indenizatorias: 5500.0
     gratificacao_natalina: 0.0
     ferias: 0.0
     eventuais: 0.0
@@ -15519,13 +15519,13 @@ people:
     confianca: alta
     nome_na_folha: Renzo Do Amaral Braz
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6025:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15553,13 +15553,13 @@ people:
     confianca: alta
     nome_na_folha: Roberta Leontina Xisto Acioly
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-4694:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15587,13 +15587,13 @@ people:
     confianca: alta
     nome_na_folha: Rogério Simonetti Marinho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5352:
-    mes: '202610'
+    mes: '202611'
     bruto: 45958.92
     abate_teto: 0.0
     bruto_apos_abate: 45958.92
@@ -15621,13 +15621,13 @@ people:
     confianca: alta
     nome_na_folha: Rogério Carvalho Santos
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5322:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15655,13 +15655,13 @@ people:
     confianca: alta
     nome_na_folha: Romario De Souza Faria
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5974:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15671,12 +15671,12 @@ people:
       gratificacoes: 0.0
       funcao: 0.0
       eventuais: 0.0
-      indenizatorias: 1709.38
+      indenizatorias: 4938.12
       vantagens_pessoais: 0.0
       abono_permanencia: 0.0
     bruta: 46366.19
     liquida: 33859.99
-    indenizatorias: 1709.38
+    indenizatorias: 4938.12
     gratificacao_natalina: 0.0
     ferias: 0.0
     eventuais: 0.0
@@ -15689,13 +15689,13 @@ people:
     confianca: alta
     nome_na_folha: Reginauro Sousa Nascimento
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6331:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15723,13 +15723,13 @@ people:
     confianca: alta
     nome_na_folha: Sergio Fernando Moro
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5988:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15757,13 +15757,13 @@ people:
     confianca: alta
     nome_na_folha: Soraya Vieira Thronicke
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5959:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15791,13 +15791,13 @@ people:
     confianca: alta
     nome_na_folha: Eann Styvenson Valentim Mendes
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-4560:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15825,13 +15825,13 @@ people:
     confianca: alta
     nome_na_folha: Sérgio De Oliveira Cunha
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-6338:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15859,13 +15859,13 @@ people:
     confianca: alta
     nome_na_folha: Maria Teresa Leitão De Melo
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5736:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15893,17 +15893,17 @@ people:
     confianca: alta
     nome_na_folha: Tereza Cristina Corrêa Da Costa Dias
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5899:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
-    liquido: 33807.86
+    liquido: 33859.99
     componentes:
       basica: 46366.19
       gratificacoes: 0.0
@@ -15913,7 +15913,7 @@ people:
       vantagens_pessoais: 0.0
       abono_permanencia: 0.0
     bruta: 46366.19
-    liquida: 33807.86
+    liquida: 33859.99
     indenizatorias: 0.0
     gratificacao_natalina: 0.0
     ferias: 0.0
@@ -15927,13 +15927,13 @@ people:
     confianca: alta
     nome_na_folha: Vanderlan Vieira Cardoso
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5748:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15961,13 +15961,13 @@ people:
     confianca: alta
     nome_na_folha: Veneziano Vital Do Rêgo Segundo Neto
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-1173:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -15995,13 +15995,13 @@ people:
     confianca: alta
     nome_na_folha: Wellington Antonio Fagundes
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5411:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -16029,13 +16029,13 @@ people:
     confianca: alta
     nome_na_folha: Weverton Rocha Marques De Sousa
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5070:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -16063,13 +16063,13 @@ people:
     confianca: alta
     nome_na_folha: Wilder Pedro De Morais
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-5783:
-    mes: '202610'
+    mes: '202611'
     bruto: 45553.59
     abate_teto: 0.0
     bruto_apos_abate: 45553.59
@@ -16097,13 +16097,13 @@ people:
     confianca: alta
     nome_na_folha: Zenaide Maia Calado Pereira Dos Santos
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
     position_name: Senador da República
   br-p-sf-3806:
-    mes: '202610'
+    mes: '202611'
     bruto: 46366.19
     abate_teto: 0.0
     bruto_apos_abate: 46366.19
@@ -16131,7 +16131,7 @@ people:
     confianca: alta
     nome_na_folha: José Da Cruz Marinho
     fonte: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
-    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/10/csv
+    fonte_url: https://adm.senado.gov.br/adm-dadosabertos/api/v1/servidores/remuneracoes/2026/11/csv
     cargo: Senador da República
     funcao: ''
     position: br-senador
@@ -16312,11 +16312,6 @@ nao_encontrados:
   cargo: Presidente da Telebras
   setor: executivo
   motivo: órgão fora do SIAPE (sociedade economia mista com folha própria)
-- id: br-p-wp-antonia-pellegrino
-  nome: Antonia Pellegrino
-  cargo: Diretor-Presidente da EBC
-  setor: executivo
-  motivo: no cadastro do SIAPE mas sem linha de remuneração no mês
 - id: br-p-antonio-fernando-souza-oliveira
   nome: Antônio Fernando Souza Oliveira
   cargo: Diretor-Geral da Polícia Rodoviária Federal

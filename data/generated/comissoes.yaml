@@ -1,7 +1,7 @@
 # GERADO por etl/comissoes.py. Não edite à mão.
 generated_from: legis.senado.leg.br/dadosabertos + dadosabertos.camara.leg.br
-generated_at: '2026-11-30'
-pessoas_reaproveitadas: 65
+generated_at: '2026-12-02'
+pessoas_reaproveitadas: 66
 ids_corrigidos:
   br-p-cd-353: br-p-cd-73788 (Ricardo Barros)
   br-p-cd-3695: br-p-cd-74858 (Lindbergh Farias)
@@ -36,6 +36,7 @@ ids_corrigidos:
   br-p-cd-6059: br-p-cd-198197 (Greyce Elias)
   br-p-cd-6105: br-p-cd-204396 (Vermelho)
   br-p-cd-6125: br-p-cd-204419 (Glaustin da Fokus)
+  br-p-cd-613: br-p-cd-74295 (Inácio Arruda)
   br-p-cd-6130: br-p-cd-204425 (Silvio Costa Filho)
   br-p-cd-6158: br-p-cd-204455 (Luiz Lima)
   br-p-cd-6175: br-p-cd-204473 (General Girão)
@@ -481,11 +482,11 @@ nodes:
       - Comissão de Desenvolvimento Urbano
     description: 'Comissão permanente da Câmara dos Deputados (CDU). Discute e vota as proposições da sua área temática,
       podendo aprová-las em caráter conclusivo sem passar pelo Plenário, e fiscaliza os atos do Executivo no seu
-      campo. Composição atual: 10 titulares.'
+      campo. Composição atual: 11 titulares.'
     cite: CF/88 art. 58; RICD arts. 22 e 32
     cite_url: https://www.camara.leg.br/internet/legislacao/regimento_interno/RIpdf/RegInterno.pdf
     official_url: https://www.camara.leg.br/comissoes/cdu
-    seats_count: 10
+    seats_count: 11
     verified: true
   - id: br-comissao-de-educacao-da-camara
     type: commission
@@ -2168,15 +2169,15 @@ positions:
       source: senado
       source_url: https://legis.senado.leg.br/comissoes/comissao?codcol=34
       image_url: http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5936.jpg
-    - id: br-p-sf-5974
-      name: Sargento Reginauro
-      party: PSDB
-      uf: CE
+    - id: br-p-sf-1173
+      name: Wellington Fagundes
+      party: PL
+      uf: MT
       role: Titular
       entry_mode: eleito
       source: senado
       source_url: https://legis.senado.leg.br/comissoes/comissao?codcol=34
-      image_url: http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5974.jpg
+      image_url: http://www.senado.leg.br/senadores/img/fotos-oficiais/senador1173.jpg
     - id: br-p-sf-631
       name: Magno Malta
       party: PL
@@ -3251,6 +3252,15 @@ positions:
       source: senado
       source_url: https://legis.senado.leg.br/comissoes/comissao?codcol=1306
       image_url: http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5718.jpg
+    - id: br-p-sf-5988
+      name: Soraya Thronicke
+      party: PSB
+      uf: MS
+      role: Titular
+      entry_mode: eleito
+      source: senado
+      source_url: https://legis.senado.leg.br/comissoes/comissao?codcol=1306
+      image_url: http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5988.jpg
     - id: br-p-sf-470
       name: Chico Rodrigues
       party: PSB
@@ -9206,6 +9216,16 @@ positions:
       entry_mode: eleito
       source: camara
       source_url: https://dadosabertos.camara.leg.br/api/v2/deputados/141533
+    - id: br-p-cd-74295
+      name: Inácio Arruda
+      party: PCdoB
+      uf: CE
+      image_url: https://www.camara.leg.br/internet/deputado/bandep/74295.jpg
+      role: Suplente
+      started_at: '2026-12-01'
+      entry_mode: eleito
+      source: camara
+      source_url: https://dadosabertos.camara.leg.br/api/v2/deputados/74295
   br-comissao-de-cultura-da-camara:
     - id: br-p-cd-220704
       name: Carol Dartora
@@ -10521,6 +10541,16 @@ positions:
       entry_mode: eleito
       source: camara
       source_url: https://dadosabertos.camara.leg.br/api/v2/deputados/179000
+    - id: br-p-cd-74295
+      name: Inácio Arruda
+      party: PCdoB
+      uf: CE
+      image_url: https://www.camara.leg.br/internet/deputado/bandep/74295.jpg
+      role: Titular
+      started_at: '2026-12-01'
+      entry_mode: eleito
+      source: camara
+      source_url: https://dadosabertos.camara.leg.br/api/v2/deputados/74295
     - id: br-p-cd-204444
       name: Helio Lopes
       party: PL
@@ -20215,6 +20245,15 @@ positions:
       source: senado
       source_url: https://www.congressonacional.leg.br/comissoes
       image_url: https://www.camara.leg.br/internet/deputado/bandep/220682.jpg
+    - id: br-p-cd-74295
+      name: Inácio Arruda
+      party: PCdoB
+      uf: CE
+      role: Titular
+      entry_mode: eleito
+      source: senado
+      source_url: https://www.congressonacional.leg.br/comissoes
+      image_url: https://www.camara.leg.br/internet/deputado/bandep/74295.jpg
     - id: br-p-cd-91228
       name: Waldemar Oliveira
       party: AVANTE
