@@ -1,12 +1,12 @@
 # GERADO por etl/ocupantes_dou.py. Não edite à mão.
-generated_at: '2026-11-12T17:47:56'
+generated_at: '2026-12-03T11:00:08'
 fonte: Diário Oficial da União — busca pública www.in.gov.br/consulta (todas as seções), consulta pelo nome do cargo
 nota: 'Ocupante achado buscando o CARGO no DOU (o inverso de etl/posses.py, que busca o nome). started_at = dia da PUBLICAÇÃO do ato de nomeação/designação/recondução, não o da posse. Só entra quando o
   cargo citado no ato casa com o cargo do grafo em todos os termos significativos; confiança alta = cargo e órgão casam, média = só o cargo casa (órgão vindo da sigla ou da hierarquia do ato) ou a nomeação
   é interina. Ato de exoneração/dispensa posterior descarta a pessoa. Em reitoria e estatal, ato anterior a quatro anos e meio cai para média: é o mais recente do DOU, mas o mandato já venceu.'
 janela:
   de: '2018-01-01'
-  ate: '2026-11-12'
+  ate: '2026-12-03'
 positions:
   br-autoridade-nacional-de-seguranca-nuclear-diretor-presidente:
   - id: br-p-alessandro-facure-neves-de-salles-soares
@@ -1630,6 +1630,7 @@ positions:
     cargo_no_ato: Reitor da referida Universidade
     note: 'NOMEAR publicado no DOU em 05/12/2024; cargo no ato: "Reitor da referida Universidade". Data = publicação do ato, não a posse.'
 nao_encontrados:
+- br-agencia-brasileira-gestora-de-fundos-garantidores-e-garantias-s-a-presidente
 - br-amazonia-azul-tecnologias-de-defesa-s-a-presidente
 - br-autoridade-portuaria-de-santos-s-a-presidente
 - br-banco-da-amazonia-s-a-presidente
@@ -1647,6 +1648,7 @@ nao_encontrados:
 - br-companhia-docas-do-ceara-presidente
 - br-companhia-docas-do-para-presidente
 - br-eletronuclear-s-a-presidente
+- br-embrapa-dirigente
 - br-empresa-brasileira-de-participacoes-em-energia-nuclear-e-binacional-s-a-presidente
 - br-empresa-de-trens-urbanos-de-porto-alegre-s-a-presidente
 - br-empresa-gerencial-de-projetos-navais-presidente
@@ -1657,8 +1659,8 @@ nao_encontrados:
 - br-industria-de-material-belico-do-brasil-presidente
 - br-industrias-nucleares-do-brasil-s-a-presidente
 - br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-sertao-paraibano-reitor
-- br-secretaria-de-defesa-agropecuaria-secretario
 - br-secretaria-de-integridade-publica-secretario
+- br-secretaria-de-polit-p-quilombolas-povos-e-comunidades-tradic-de-mat-africana-povos-de-terreiros-e-ciganos-secretario
 - br-secretaria-nacional-de-enfrentamento-a-violencia-contra-mulheres-secretario
 - br-secretaria-nacional-de-geologia-mineracao-e-transformacao-mineral-secretario
 - br-universidade-federal-da-fronteira-norte-reitor
@@ -1671,11 +1673,17 @@ nao_encontrados_detalhe:
   cargo: Diretor da Caixa de Construções de Casas para o Pessoal da Marinha
   tipo: autarquia
   consultas: 4
-  atos_lidos: 1
+  atos_lidos: 0
   motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-caixa-de-financiamento-imobiliario-da-aeronautica-diretor
   cargo: Diretor da Caixa de Financiamento Imobiliário da Aeronáutica
   tipo: autarquia
+  consultas: 4
+  atos_lidos: 0
+  motivo: nenhum ato de nomeação citando o cargo
+- cargo_id: br-agencia-brasileira-gestora-de-fundos-garantidores-e-garantias-s-a-presidente
+  cargo: Presidente da Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A.
+  tipo: estatal
   consultas: 4
   atos_lidos: 0
   motivo: nenhum ato de nomeação citando o cargo
@@ -1695,8 +1703,8 @@ nao_encontrados_detalhe:
   cargo: Presidente do Banco da Amazônia S.A.
   tipo: estatal
   consultas: 4
-  atos_lidos: 1
-  motivo: cargo do ato (Diretor da Empresa de Tecnologia e Informações da Previdência) não casa em todos os termos
+  atos_lidos: 0
+  motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-caixa-cartoes-holding-s-a-presidente
   cargo: Presidente da CAIXA Cartões Holding S.A.
   tipo: estatal
@@ -1769,6 +1777,12 @@ nao_encontrados_detalhe:
   consultas: 4
   atos_lidos: 0
   motivo: nenhum ato de nomeação citando o cargo
+- cargo_id: br-embrapa-dirigente
+  cargo: Presidente da Embrapa
+  tipo: estatal
+  consultas: 4
+  atos_lidos: 0
+  motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-empresa-brasileira-de-participacoes-em-energia-nuclear-e-binacional-s-a-presidente
   cargo: Presidente da Empresa Brasileira de Participações em Energia Nuclear e Binacional S.A.
   tipo: estatal
@@ -1821,8 +1835,8 @@ nao_encontrados_detalhe:
   cargo: Diretor-Presidente da Fundação Habitacional do Exército
   tipo: fundacao
   consultas: 6
-  atos_lidos: 37
-  motivo: cargo do ato (Diretor-Presidente da Codevasf) não casa em todos os termos
+  atos_lidos: 0
+  motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-fundacao-osorio-diretor
   cargo: Diretor da Fundação Osório
   tipo: fundacao
@@ -1833,40 +1847,40 @@ nao_encontrados_detalhe:
   cargo: Reitor do Instituto Federal de Educação, Ciência e Tecnologia do Sertão Paraibano
   tipo: reitoria
   consultas: 4
-  atos_lidos: 188
-  motivo: cargo do ato é vice/adjunto/substituto
+  atos_lidos: 0
+  motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-universidade-federal-da-fronteira-norte-reitor
   cargo: Reitor da Universidade Federal da Fronteira Norte
   tipo: reitoria
   consultas: 4
   atos_lidos: 0
-  motivo: cargo do ato é vice/adjunto/substituto
+  motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-universidade-federal-de-ciencia-e-inovacao-do-rio-de-janeiro-reitor
   cargo: Reitor da Universidade Federal de Ciência e Inovação do Rio de Janeiro
   tipo: reitoria
   consultas: 4
   atos_lidos: 0
-  motivo: cargo do ato é vice/adjunto/substituto
+  motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-universidade-federal-do-esporte-reitor
   cargo: Reitor da Universidade Federal do Esporte
   tipo: reitoria
   consultas: 4
   atos_lidos: 0
-  motivo: cargo do ato é vice/adjunto/substituto
+  motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-universidade-federal-indigena-reitor
   cargo: Reitor da Universidade Federal Indígena
   tipo: reitoria
   consultas: 4
   atos_lidos: 0
-  motivo: cargo do ato é vice/adjunto/substituto
-- cargo_id: br-secretaria-de-defesa-agropecuaria-secretario
-  cargo: Secretário de Defesa Agropecuária do Ministério da Agricultura e Pecuária
-  tipo: secretaria
-  consultas: 6
-  atos_lidos: 3
-  motivo: cargo do ato (Assessora Especial da Secretaria Especial de Administração da Secretar) não casa em todos os termos
+  motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-secretaria-de-integridade-publica-secretario
   cargo: Secretário de Integridade Pública da Controladoria-Geral da União
+  tipo: secretaria
+  consultas: 6
+  atos_lidos: 0
+  motivo: nenhum ato de nomeação citando o cargo
+- cargo_id: br-secretaria-de-polit-p-quilombolas-povos-e-comunidades-tradic-de-mat-africana-povos-de-terreiros-e-ciganos-secretario
+  cargo: Secretário de Polít. p/ Quilombolas, Povos e Comunidades Tradic de Mat. Africana, Povos de Terreiros e Ciganos do Ministério da Igualdade Racial
   tipo: secretaria
   consultas: 6
   atos_lidos: 0
@@ -1881,20 +1895,18 @@ nao_encontrados_detalhe:
   cargo: Secretário Nacional de Geologia, Mineração e Transformação Mineral do Ministério de Minas e Energia
   tipo: secretaria
   consultas: 6
-  atos_lidos: 1
-  motivo: cargo do ato (Assessora Especial da Secretaria-Executiva da Secretaria de Relações I) não casa em todos os termos
+  atos_lidos: 0
+  motivo: nenhum ato de nomeação citando o cargo
 resumo:
-  cargos_alvo: 37
+  cargos_alvo: 38
   cargos_alvo_por_tipo:
     autarquia: 2
-    estatal: 23
+    estatal: 25
     fundacao: 2
-    reitoria: 6
+    reitoria: 5
     secretaria: 4
-  cargos_processados: 37
+  cargos_processados: 38
   resolvidos: 108
-  por_confianca:
-    alta: 1
-  por_tipo:
-    reitoria: 1
-  sem_ato: 36
+  por_confianca: {}
+  por_tipo: {}
+  sem_ato: 38

@@ -1,19 +1,19 @@
 # GERADO por etl/remuneracao.py. Não edite à mão.
-generated_at: '2026-12-02'
+generated_at: '2026-12-03'
 mes: '202609'
 mes_senado: '202611'
 fonte: Portal da Transparência, remuneração de servidores civis (SIAPE)
 fonte_senado: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
 resumo:
-  ocupantes_no_grafo: 1211
+  ocupantes_no_grafo: 1210
   com_remuneracao: 496
   por_setor:
     executivo:
-      ocupantes: 478
-      antes: 393
+      ocupantes: 477
+      antes: 392
       depois: 411
       pct_antes: 82.2
-      pct_depois: 86.0
+      pct_depois: 86.2
     essenciais:
       ocupantes: 30
       antes: 4
@@ -33,22 +33,22 @@ resumo:
       pct_antes: 0.0
       pct_depois: 0.0
   por_criterio:
-    nome_completo+orgao: 375
+    nome_completo+orgao: 374
     nome_completo: 96
     primeiro_ultimo+orgao: 17
-    subsequencia_no_orgao: 5
+    subsequencia_no_orgao: 6
     primeiro_ultimo_unico: 1
     nome_sem_sufixo: 1
     subsequencia_subsidio: 1
   por_confianca:
-    alta: 472
-    media: 24
+    alta: 471
+    media: 25
   sem_remuneracao:
-    total: 93
+    total: 92
     por_motivo:
       ausente na folha: 28
       só há homônimo por primeiro+último sobrenome fora do órgão (...): 16
-      órgão fora do SIAPE (empresa publica com folha própria): 14
+      órgão fora do SIAPE (empresa publica com folha própria): 13
       órgão não consta do arquivo do SIAPE (folha própria ou fora do Executivo civil): 13
       no cadastro do SIAPE mas sem linha de remuneração no mês: 13
       órgão fora do SIAPE (sociedade economia mista com folha própria): 6
@@ -9830,7 +9830,7 @@ people:
     eventuais: 0.0
     cargo: PROFESSOR DO MAGISTERIO SUPERIOR
     funcao: Sem informação
-  br-p-marcia-angela-da-silva-aguiar:
+  br-p-marcia-angela:
     mes: '202609'
     bruto: 27943.17
     abate_teto: 0.0
@@ -9847,8 +9847,8 @@ people:
     cargo_na_folha: Sem informaç
     funcao_na_folha: CARGO COMISSIONADO EXECUTIVO
     vinculo: Função
-    criterio: nome_completo+orgao
-    confianca: alta
+    criterio: subsequencia_no_orgao
+    confianca: media
     nome_na_folha: MARCIA ANGELA DA SILVA AGUIAR
     fonte: Portal da Transparência, remuneração de servidores civis (SIAPE)
     fonte_url: https://portaldatransparencia.gov.br/servidores/389007
@@ -13190,38 +13190,38 @@ people:
     eventuais: 0.0
     cargo: PROFESSOR DO MAGISTERIO SUPERIOR
     funcao: Sem informação
-  br-p-antonio-claudio-lucas-da-nobrega:
+  br-p-roberto-de-souza-salles:
     mes: '202609'
-    bruto: 45308.03
+    bruto: 40000.06
     abate_teto: 0.0
-    bruto_apos_abate: 45308.03
-    liquido: 30804.23
+    bruto_apos_abate: 40000.06
+    liquido: 26044.28
     componentes:
-      basica: 41235.16
+      basica: 34669.72
       gratificacoes: 0.0
       funcao: null
-      eventuais: 4072.87
-      indenizatorias: 1557.42
+      eventuais: 5330.34
+      indenizatorias: 1374.71
     orgao: Universidade Federal Fluminense - RJ
     orgao_superior: Ministério da Educação
-    cargo_na_folha: Sem informaç
-    funcao_na_folha: CARGO DE DIRECAO - CD - IFES
-    vinculo: Função
+    cargo_na_folha: PROFESSOR DO MAGISTERIO SUPERIOR
+    funcao_na_folha: Sem informação
+    vinculo: Cargo
     criterio: nome_completo+orgao
     confianca: alta
-    nome_na_folha: ANTONIO CLAUDIO LUCAS DA NOBREGA
+    nome_na_folha: ROBERTO DE SOUZA SALLES
     fonte: Portal da Transparência, remuneração de servidores civis (SIAPE)
-    fonte_url: https://portaldatransparencia.gov.br/servidores/2847800
+    fonte_url: https://portaldatransparencia.gov.br/servidores/3242133
     position: br-universidade-federal-fluminense-reitor
     position_name: Reitor da Universidade Federal Fluminense
-    bruta: 41235.16
-    liquida: 30804.23
-    indenizatorias: 1557.42
+    bruta: 34669.72
+    liquida: 26044.28
+    indenizatorias: 1374.71
     gratificacao_natalina: 0.0
     ferias: 0.0
-    eventuais: 4072.87
-    cargo: Sem informaç
-    funcao: CARGO DE DIRECAO - CD - IFES
+    eventuais: 5330.34
+    cargo: PROFESSOR DO MAGISTERIO SUPERIOR
+    funcao: Sem informação
   br-p-gracialda-costa-ferreira:
     mes: '202609'
     bruto: 43099.05
@@ -16312,6 +16312,11 @@ nao_encontrados:
   cargo: Presidente da Telebras
   setor: executivo
   motivo: órgão fora do SIAPE (sociedade economia mista com folha própria)
+- id: br-p-wp-antonia-pellegrino
+  nome: Antonia Pellegrino
+  cargo: Diretor-Presidente da EBC
+  setor: executivo
+  motivo: no cadastro do SIAPE mas sem linha de remuneração no mês
 - id: br-p-antonio-fernando-souza-oliveira
   nome: Antônio Fernando Souza Oliveira
   cargo: Diretor-Geral da Polícia Rodoviária Federal
@@ -16488,11 +16493,6 @@ nao_encontrados:
   cargo: Secretário Especial do Programa de Aceleração do Crescimento da Casa Civil da Presidência da República
   setor: executivo
   motivo: só há homônimo por primeiro+último sobrenome fora do órgão (21)
-- id: br-p-maira-madrid-barbosa-da-silva
-  nome: Maíra Madrid Barbosa da Silva
-  cargo: Presidente da Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A.
-  setor: executivo
-  motivo: órgão fora do SIAPE (empresa publica com folha própria)
 - id: br-p-marcia-abrahao-moura
   nome: Márcia Abrahão Moura
   cargo: Reitor da Fundação Universidade de Brasília
@@ -16574,11 +16574,6 @@ nao_encontrados:
   cargo: Secretário Nacional de Futebol e Defesa dos Direitos do Torcedor do Ministério do Esporte
   setor: executivo
   motivo: só há homônimo por primeiro+último sobrenome fora do órgão (3)
-- id: br-p-wp-silvia-massruha
-  nome: Silvia Massruhá
-  cargo: Presidente da Embrapa
-  setor: executivo
-  motivo: no cadastro do SIAPE mas sem linha de remuneração no mês
 - id: br-p-sergio-perini-rodrigues
   nome: Sérgio Perini Rodrigues
   cargo: Presidente da Casa da Moeda

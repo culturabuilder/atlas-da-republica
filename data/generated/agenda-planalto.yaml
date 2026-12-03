@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-02'
+generated_at: '2026-12-03'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-04'
+janela_inicio: '2026-09-05'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,14 +11,14 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 196
+    compromissos_90d: 192
     dias_com_agenda: 52
     por_tipo:
-      viagem: 57
-      evento: 56
       audiencia: 56
+      viagem: 55
+      evento: 55
       reuniao: 20
-      outro: 7
+      outro: 6
     entidades_top:
     - nome: Oswaldo Malatesta (Chefe do Gabinete Pessoal do Presidente da República)
       n: 13
@@ -44,9 +44,9 @@ people:
     - nome: Palácio da Alvorada
       n: 42
     - nome: Palácio do Planalto
-      n: 30
+      n: 29
     - nome: Base Aérea de Brasília
-      n: 24
+      n: 23
     - nome: Esplanada dos Ministérios, Brasília
       n: 5
     - nome: Aeroporto de Congonhas
@@ -61,8 +61,26 @@ people:
       n: 3
     - nome: Centro de Convenções Internacional das Filipinas
       n: 3
-    ultimo: '2026-12-02'
+    ultimo: '2026-12-03'
     recentes:
+    - data: '2026-12-03'
+      hora: '21:00'
+      titulo: Chegada a Montevidéu
+      tipo: viagem
+      local: Base Aérea nº 1 de Montevidéu, Aeroporto Internacional de Carrasco
+      participantes: []
+    - data: '2026-12-03'
+      hora: '18:00'
+      titulo: Partida para Montevidéu
+      tipo: viagem
+      local: Base Aérea de Brasília
+      participantes: []
+    - data: '2026-12-03'
+      hora: '11:00'
+      titulo: Sessão Solene do Congresso Nacional para a Promulgação da Proposta de Emenda à Constituição da Segurança Pública
+      tipo: evento
+      local: Plenário do Senado Federal
+      participantes: []
     - data: '2026-12-02'
       hora: '15:00'
       titulo: Assinatura do Projeto de Lei que institui o Processo Administrativo Antifacção no Serviço Público
@@ -100,50 +118,8 @@ people:
       tipo: audiencia
       local: Palácio da Alvorada
       participantes: []
-    - data: '2026-12-01'
-      hora: '10:45'
-      titulo: Velório do ex-Presidente do Senado Federal, Eunício Oliveira
-      tipo: outro
-      local: Congresso Nacional
-      participantes: []
-    - data: '2026-12-01'
-      hora: '10:00'
-      titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
-      tipo: audiencia
-      local: Palácio da Alvorada
-      participantes:
-      - nome: Oswaldo Malatesta
-        entidade: Chefe do Gabinete Pessoal do Presidente da República
-    - data: '2026-11-30'
-      hora: '15:00'
-      titulo: Ato Brasil pela Igualdade Racial
-      tipo: outro
-      local: Palácio do Planalto
-      participantes: []
     dias_nao_lidos: 0
     dias:
-      presidente/2026-09-04:
-      - hora: '10:00'
-        titulo: Sanções relacionadas a fundos do sistema de Justiça
-        local: Palácio do Planalto
-      - hora: '12:00'
-        titulo: Partida para Juazeiro do Norte
-        local: Base Aérea de Brasília
-      - hora: '13:50'
-        titulo: Chegada a Juazeiro do Norte
-        local: Aeroporto de Juazeiro do Norte
-      - hora: '15:20'
-        titulo: Visita às obras do Cinturão das Águas do Ceará
-        local: Cinturão das Águas do Ceará – Barro Branco, Crato (CE)
-      - hora: '16:10'
-        titulo: Intervenções no contexto da visita às obras do Cinturão das Águas do Ceará
-        local: Cinturão das Águas – Barro Branco, Crato (CE)
-      - hora: '20:10'
-        titulo: Partida para Brasília
-        local: Aeroporto de Juazeiro do Norte
-      - hora: '22:00'
-        titulo: Chegada a Brasília
-        local: Base Aérea de Brasília
       presidente/2026-09-05:
       - hora: 08:00
         titulo: Partida para Barretos
@@ -818,6 +794,16 @@ people:
       - hora: '15:00'
         titulo: Assinatura do Projeto de Lei que institui o Processo Administrativo Antifacção no Serviço Público
         local: Palácio do Planalto
+      presidente/2026-12-03:
+      - hora: '11:00'
+        titulo: Sessão Solene do Congresso Nacional para a Promulgação da Proposta de Emenda à Constituição da Segurança Pública
+        local: Plenário do Senado Federal
+      - hora: '18:00'
+        titulo: Partida para Montevidéu
+        local: Base Aérea de Brasília
+      - hora: '21:00'
+        titulo: Chegada a Montevidéu
+        local: Base Aérea nº 1 de Montevidéu, Aeroporto Internacional de Carrasco
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -825,14 +811,14 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 36
-    dias_com_agenda: 26
+    compromissos_90d: 37
+    dias_com_agenda: 27
     por_tipo:
       evento: 16
       audiencia: 11
       viagem: 4
       reuniao: 4
-      outro: 1
+      outro: 2
     entidades_top:
     - nome: Sidônio Palmeira (Ministro-Chefe da Secretaria de Comunicação Social - SECOM)
       n: 2
@@ -842,17 +828,15 @@ people:
       n: 1
     - nome: Paco Britto (Secretário de Relações Internacionais do Governo do Distrito Federal)
       n: 1
-    - nome: Miriam Belchior (Ministra-Chefe da Casa Civil)
-      n: 1
     - nome: Wellington César Lima e Silva (Ministro de Estado da Justiça e Segurança Pública)
       n: 1
     locais_top:
-    - nome: Palácio do Planalto, Anexo II
-      n: 11
     - nome: Palácio do Planalto
       n: 10
+    - nome: Palácio do Planalto, Anexo II
+      n: 10
     - nome: Brasília/DF
-      n: 6
+      n: 8
     - nome: São Paulo/SP
       n: 2
     - nome: São José do Rio Preto/SP
@@ -867,8 +851,20 @@ people:
       n: 1
     - nome: São José do Barreiro/SP
       n: 1
-    ultimo: '2026-12-02'
+    ultimo: '2026-12-03'
     recentes:
+    - data: '2026-12-03'
+      hora: '12:00'
+      titulo: Senador Randolfe Rodrigues – PT/AP
+      tipo: audiencia
+      local: Brasília/DF
+      participantes: []
+    - data: '2026-12-03'
+      hora: '10:00'
+      titulo: Promulgação da Emenda Constitucional nº 142 de 2026 (PEC da Segurança Pública)
+      tipo: outro
+      local: Brasília/DF
+      participantes: []
     - data: '2026-12-02'
       hora: '11:00'
       titulo: Wellington César Lima e Silva, Ministro de Estado da Justiça e Segurança Pública
@@ -877,14 +873,6 @@ people:
       participantes:
       - nome: Wellington César Lima e Silva
         entidade: Ministro de Estado da Justiça e Segurança Pública
-    - data: '2026-12-02'
-      hora: 09:00
-      titulo: Miriam Belchior, Ministra-Chefe da Casa Civil
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes:
-      - nome: Miriam Belchior
-        entidade: Ministra-Chefe da Casa Civil
     - data: '2026-12-01'
       hora: '11:00'
       titulo: Sidônio Palmeira, Ministro de Estado da Secretaria de Comunicação Social da Presidência da República
@@ -919,18 +907,8 @@ people:
       participantes:
       - nome: Paco Britto
         entidade: Secretário de Relações Internacionais do Governo do Distrito Federal
-    - data: '2026-11-24'
-      hora: 08:15
-      titulo: Ricardo Alban, Presidente da Confederação Nacional da Indústria - CNI
-      tipo: audiencia
-      local: Brasília/DF
-      participantes:
-      - nome: Ricardo Alban
-        entidade: Presidente da Confederação Nacional da Indústria - CNI
     dias_nao_lidos: 0
     dias:
-      vice/2026-09-04: []
-      vice/2026-09-04-b1: []
       vice/2026-09-05:
       - hora: '13:30'
         titulo: Visita ao futuro campus da Universidade Federal de São Carlos em São José do Rio Preto
@@ -1212,13 +1190,18 @@ people:
         local: Palácio do Planalto, Anexo II
       vice/2026-12-01-b1: []
       vice/2026-12-02:
-      - hora: 09:00
-        titulo: Miriam Belchior, Ministra-Chefe da Casa Civil
-        local: Palácio do Planalto, Anexo II
       - hora: '11:00'
         titulo: Wellington César Lima e Silva, Ministro de Estado da Justiça e Segurança Pública
         local: Palácio do Planalto, Anexo II
       vice/2026-12-02-b1: []
+      vice/2026-12-03:
+      - hora: '10:00'
+        titulo: Promulgação da Emenda Constitucional nº 142 de 2026 (PEC da Segurança Pública)
+        local: Brasília/DF
+      - hora: '12:00'
+        titulo: Senador Randolfe Rodrigues – PT/AP
+        local: Brasília/DF
+      vice/2026-12-03-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 196 compromissos em 52 dias (0 dias não lidos)'
-- 'br-p-geraldo-alckmin: 36 compromissos em 26 dias (0 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 192 compromissos em 52 dias (0 dias não lidos)'
+- 'br-p-geraldo-alckmin: 37 compromissos em 27 dias (0 dias não lidos)'

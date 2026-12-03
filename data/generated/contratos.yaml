@@ -1,18 +1,13 @@
 # GERADO por etl/contratos.py. Não edite à mão.
-generated_at: '2026-11-30'
+generated_at: '2026-12-03'
 fonte: Portal Nacional de Contratações Públicas (PNCP), API pública de consulta, Lei 14.133/2021
 nota: 'Contratos de esfera federal publicados no PNCP. O arquivo acumula: cada rodada acrescenta a janela nova ao que já havia por órgão. A API não filtra
   por esfera e não preenche o campo de emenda parlamentar, então não é possível amarrar emenda a contrato por esta fonte. Não é o total de contratos da
   União: é o que foi publicado no PNCP nas janelas já lidas.'
 janela_atual:
-  de: '2026-11-20'
-  ate: '2026-11-30'
+  de: '2026-11-23'
+  ate: '2026-12-03'
 janelas:
-- de: '2026-10-22'
-  ate: '2026-11-01'
-  federais: 7150
-  paginas: 107
-  lido_em: '2026-11-01'
 - de: '2026-10-23'
   ate: '2026-11-02'
   federais: 5984
@@ -158,14 +153,19 @@ janelas:
   federais: 791
   paginas: 34
   lido_em: '2026-11-30'
+- de: '2026-11-23'
+  ate: '2026-12-03'
+  federais: 111
+  paginas: 13
+  lido_em: '2026-12-03'
 resumo:
   orgaos: 217
-  contratos: 113172
-  valor: 23172986287.29
-  federais_nesta_janela: 791
-  lidos_nesta_janela: 17000
+  contratos: 113191
+  valor: 23174807636.43
+  federais_nesta_janela: 111
+  lidos_nesta_janela: 6500
   com_identificador_de_obra: 0
-  com_emenda_parlamentar: 6
+  com_emenda_parlamentar: 0
 fornecedor_sob_sancao:
   nota: 'Contrato assinado por empresa que, NAQUELE DIA, tinha sanção vigente no CEIS ou no CNEP. Entram só as sanções que proíbem contratar — impedimento,
     suspensão e declaração de inidoneidade — e que alcançavam o órgão contratante pela abrangência registrada. Multa e publicação extraordinária da condenação
@@ -2159,15 +2159,9 @@ orgaos:
       id: 33781055000135-2-006964/2026
   br-marinha-do-brasil:
     nome: Marinha do Brasil
-    contratos: 1435
-    valor: 900443050.09
+    contratos: 1437
+    valor: 901740150.09
     fornecedores_top:
-    - nome: UTR - UNIDADE DE TERAPIA RENAL LTDA - EM RECUPERACAO JUDICIAL
-      n: 1
-      valor: 43750174.8
-    - nome: RENAL ASSISTENCIA MEDICA LTDA
-      n: 1
-      valor: 43750174.8
     - nome: DE NORA DO BRASIL LTDA
       n: 1
       valor: 1548000.0
@@ -2180,12 +2174,18 @@ orgaos:
     - nome: FUNDACAO GETULIO VARGAS
       n: 1
       valor: 1287100.0
-    - nome: AAVA LOCACOES E TRANSPORTES LTDA
-      n: 1
-      valor: 722479.2
     - nome: RDM SERVICOS E MANUTENCAO LTDA
       n: 4
       valor: 526151.5
+    - nome: EMFORMATE EMPRESA FORNECEDORA DE MATERIAIS LTDA
+      n: 1
+      valor: 444883.2
+    - nome: FLEET CARDS GESTAO DE FROTAS LTDA
+      n: 1
+      valor: 348074.88
+    - nome: SC SERVICOS E LOCACOES DE TENDAS GERADORES E CLIMATIZADORES LTDA
+      n: 1
+      valor: 278310.0
     recentes:
     - objeto: O objeto do presente instrumento é a contratação de Contratado de empresa especializada na serviços comuns de manutenção, conservação e reparação,
         com
@@ -2495,33 +2495,33 @@ orgaos:
       id: 00394502000144-2-002168/2026
   br-tribunal-superior-do-trabalho:
     nome: Tribunal Superior do Trabalho
-    contratos: 4317
-    valor: 852648684.47
+    contratos: 4325
+    valor: 852893330.47
     fornecedores_top:
     - nome: ENSIVA X VIGILANCIA E SEGURANCA LTDA
       n: 1
       valor: 5920015.69
-    - nome: UMPRAUM ARQUITETOS ASSOCIADOS S/S
-      n: 1
-      valor: 2184292.46
-    - nome: 2D&B ENGENHARIA LTDA
-      n: 1
-      valor: 1960000.0
-    - nome: GERSYSTEM SOLUCOES INTEGRADAS LTDA
-      n: 1
-      valor: 1255671.5
     - nome: O2 SOLUCOES EM TECNOLOGIA DIGITAL LTDA
       n: 1
       valor: 934382.0
-    - nome: CENTRO DE DIAGNOSTICO BORIS BERENSTEIN LTDA
-      n: 1
-      valor: 500000.0
     - nome: ROKA ASSISTANCE COMÉRCIO E SERVIÇOS LTDA
       n: 1
       valor: 477170.92
     - nome: INTELLISISTEMAS - SISTEMAS DE AUTOMACAO E MANUTENCAO LTDA
       n: 1
       valor: 221454.0
+    - nome: IMP HOME CENTER COMÉRCIO VAREJISTA LTDA
+      n: 1
+      valor: 219650.0
+    - nome: ALUBAN SERVICE LTDA
+      n: 1
+      valor: 205000.0
+    - nome: IBM BRASIL - INDÚSTRIA, MÁQUINAS E SERVIÇOS LTDA.
+      n: 1
+      valor: 143792.88
+    - nome: ADS CONEXAO LTDA
+      n: 1
+      valor: 124912.0
     recentes:
     - objeto: Serviço de pronto atendimento de alarmes de intrusão e detecção de incidentes - Foro Trabalhista de Camaquã.
       fornecedor: HENRIQUE & CIA LTDA - EPP
@@ -3525,8 +3525,8 @@ orgaos:
       id: 00394494010441-2-000989/2026
   br-ministerio-publico-da-uniao:
     nome: Ministério Público da União
-    contratos: 1968
-    valor: 577142765.31
+    contratos: 1972
+    valor: 577316366.95
     fornecedores_top:
     - nome: MUSSA CONSTRUTORA LTDA
       n: 1
@@ -3534,12 +3534,6 @@ orgaos:
     - nome: A FORCA COMERCIAL E SERVICOS LTDA
       n: 1
       valor: 642838.39
-    - nome: PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA
-      n: 2
-      valor: 617897.24
-    - nome: F A FERRARI DE SOUZA
-      n: 1
-      valor: 400000.0
     - nome: HOST SERVER DO BRASIL INFORMATICA EIRELI
       n: 1
       valor: 284595.6
@@ -3549,9 +3543,15 @@ orgaos:
     - nome: COMPWIRE INFORMATICA LTDA
       n: 1
       valor: 230248.8
+    - nome: PRIME CONSULTORIA E ASSESSORIA EMPRESARIAL LTDA
+      n: 1
+      valor: 144902.59
     - nome: NUCTECH DO BRASIL LTDA
       n: 1
       valor: 110000.0
+    - nome: MCL CONSTRUTORA, PROJETOS E CONSULTORIA LTDA
+      n: 1
+      valor: 106870.0
     recentes:
     - objeto: CONTRATACAO DE EMPRESA ESPECIALIZADA PARA REALIZACAO DA MANUTENCAO PREVENTIVA E CORRETIVA EM EQUIPAMENTOS DE AR CONDICIONADO TIPO SPLIT NA
         PRT/19 EM M
@@ -4191,8 +4191,8 @@ orgaos:
       id: 00508903000188-2-001617/2026
   br-receita-federal-do-brasil:
     nome: Secretaria Especial da Receita Federal do Brasil
-    contratos: 7674
-    valor: 461750409.0
+    contratos: 7677
+    valor: 461845183.0
     fornecedores_top:
     - nome: JNA TELECOMUNICACOES LTDA
       n: 2
@@ -4200,24 +4200,24 @@ orgaos:
     - nome: CAZCA FABRICACAO DE EMBALAGENS DE MATERIAL PLASTICO LTDA
       n: 4
       valor: 425000.0
-    - nome: CARLOS FERNANDO SCHMIDT BANDEIRA
-      n: 2
-      valor: 259235.0
-    - nome: APARECIDO CAMAROTTO GIMENES
-      n: 1
-      valor: 174333.0
     - nome: ELIN IMPORTS COM DE VARIEDADES LTDA
       n: 1
       valor: 135200.0
     - nome: RMM GESTAO AMBIENTAL DE RESIDUOS LTDA
       n: 3
       valor: 119600.0
-    - nome: F C COMERCIO DE INFORMATICA LTDA
-      n: 7
-      valor: 110900.0
     - nome: FABIO BRIZOLA DA SILVA 94488479049
       n: 1
       valor: 94000.0
+    - nome: V. G. DE FREITAS MIDIA DIGITAL
+      n: 2
+      valor: 83774.0
+    - nome: F C COMERCIO DE INFORMATICA LTDA
+      n: 5
+      valor: 81900.0
+    - nome: F 1 COMERCIO DE PRESENTES E ARMARINHOS LTDA
+      n: 1
+      valor: 72600.0
     recentes:
     - objeto: Alienação de mercadorias apreendidas pela Receita Federal
       fornecedor: RL UTILIDADES LTDA
@@ -6276,8 +6276,8 @@ orgaos:
       id: 37753638000103-2-000068/2026
   br-tribunal-de-contas-da-uniao:
     nome: Tribunal de Contas da União
-    contratos: 142
-    valor: 209392468.2
+    contratos: 144
+    valor: 209403695.7
     fornecedores_top:
     - nome: G&E SERVICOS TERCEIRIZADOS LTDA
       n: 1
@@ -10485,8 +10485,8 @@ orgaos:
       n: 6
       valor: 72570.7
     - nome: COMPWIRE INFORMATICA LTDA
-      n: 4
-      valor: 58283.25
+      n: 3
+      valor: 50933.25
     - nome: UNIBRASIL COMERCIO DE MOVEIS PARA ESCRITORIO LTDA
       n: 1
       valor: 47940.0
@@ -10494,8 +10494,8 @@ orgaos:
       n: 1
       valor: 39780.0
     - nome: JH2P-ENGENHARIA, CONSTRUCAO E DECORACAO LTDA
-      n: 5
-      valor: 38004.33
+      n: 4
+      valor: 33556.26
     - nome: RENTALSUL LOCACOES LTDA
       n: 1
       valor: 30777.97
@@ -14261,8 +14261,8 @@ orgaos:
       n: 2
       valor: 141269.6
     - nome: MANUEL OSORIO DOS SANTOS
-      n: 2
-      valor: 51819.0
+      n: 1
+      valor: 51800.0
     - nome: ARPLAN ENGENHARIA TERMICA LTDA
       n: 1
       valor: 39810.0
@@ -20708,9 +20708,9 @@ orgaos:
     - nome: BASECAMP CONFECCOES LTDA
       n: 1
       valor: 236100.0
-    - nome: ROSILAN COMERCIO E LICITACOES LTDA
-      n: 2
-      valor: 69983.16
+    - nome: COMTEXTO COMUNICACAO E PESQUISA LTDA
+      n: 1
+      valor: 65000.0
     recentes:
     - objeto: 'FORNECIMENTO DE REFEIÇÃO NA MODALIDADE LANCHE REFORÇADO, CONFORME CARDÁPIO SUGERIDO, PRIORITARIAMENTE PARA OS ALUNOS SELECIONADOS NO
 
@@ -37756,21 +37756,21 @@ orgaos:
     - nome: FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE
       n: 1
       valor: 18000.0
-    - nome: GORGEN DISTRIBUIDORA LTDA
+    - nome: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
       n: 2
-      valor: 17599.2
-    - nome: AGROFORTE COMERCIAL AGROPECUARIA LTDA
-      n: 2
-      valor: 13672.5
-    - nome: IMPAR INDUSTRIA DE PAPEIS LTDA
-      n: 2
-      valor: 12609.5
-    - nome: AMBARLAB PRODUTOS LABORATORIAIS LTDA
-      n: 20
-      valor: 11573.17
+      valor: 4984.0
     - nome: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
-      n: 12
-      valor: 11247.44
+      n: 2
+      valor: 4348.94
+    - nome: AMBARLAB PRODUTOS LABORATORIAIS LTDA
+      n: 2
+      valor: 4284.4
+    - nome: A N ROTA FARMACIA VETERINARIA LTDA
+      n: 1
+      valor: 3377.7
+    - nome: DANIEL PEREIRA MARRA 06647177647
+      n: 1
+      valor: 3298.9
     recentes:
     - objeto: 'REGULAMENTAÇÃO DA ATUAÇÃO DA FUNDAÇÃO NA PRESTAÇÃO DE APOIO, PLANEJAMENTO E EXECUÇÃO  DE  AÇÕES  QUE  PERMITAM  A  REALIZAÇÃO  DO  PROJETO
         INTITULADO '
@@ -54987,62 +54987,58 @@ cnpj_no:
   '95591764000105': br-universidade-federal-de-santa-maria
 nao_casados:
 - orgao: CONSELHO REG DOS REPRESENTANTES COMERCIAIS NO EST DE GO
-  n: 21
-- orgao: TRIBUNAL REGIONAL ELEITORAL DO PARANA
-  n: 7
-- orgao: CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 4 REGIAO
-  n: 4
-- orgao: CONSELHO REGIONAL DE CONTABILIDADE DE MINAS GERAIS
-  n: 4
-- orgao: CONSELHO FEDERAL DE ODONTOLOGIA
-  n: 4
-- orgao: CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE SANTA CATARIN
-  n: 3
+  n: 6
 - orgao: CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 4
   n: 3
-- orgao: CONSELHO REGIONAL DE CONTABILIDADE EM PERNAMBUCO
+- orgao: CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 4 REGIAO
   n: 3
-- orgao: CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS NO ESTADO DE
+- orgao: CONSELHO FEDERAL DE ODONTOLOGIA
   n: 3
-- orgao: CONSELHO REGIONAL DE ENFERMAGEM DO RIO GRANDE DO SUL
-  n: 3
-- orgao: CONSELHO REGIONAL DE QUIMICA IV REGIAO
-  n: 3
-- orgao: CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DA BAHIA
+- orgao: TRIBUNAL REGIONAL ELEITORAL DO PARANA
   n: 2
 - orgao: CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE GOIAS
   n: 2
-- orgao: CONSELHO REGIONAL DE MEDICINA DO MARANHAO
-  n: 2
-- orgao: CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RN
-  n: 2
-- orgao: CONSELHO REGIONAL DE PSICOLOGIA DA 6 REGIAO - CRP-06
-  n: 2
-- orgao: FUNDO CONSTITUCIONAL DO DISTRITO FEDERAL - FCDF
-  n: 2
-- orgao: CONSELHO REGIONAL DE MEDICINA VETERINARIA DO EST DE SP
-  n: 2
-- orgao: CONSELHO REGIONAL DE ODONTOLOGIA DO AMAPA
-  n: 2
-- orgao: CONSELHO REGIONAL DE ENFERMAGEM DO RIO DE JANEIRO
-  n: 2
-- orgao: CONSELHO DE ARQUITETURA E URBANISMO DO RIO GRANDE DO SUL
-  n: 2
-- orgao: CONSELHO DE ARQUITETURA E URBANISMO DE SAO PAULO (CAU-SP)
-  n: 2
-- orgao: CONSELHO REGIONAL DE ODONTOLOGIA DE GOIAS
-  n: 2
-- orgao: CONSELHO REGIONAL DE ODONTOLOGIA DE RORAIMA
-  n: 2
-- orgao: CONSELHO REGIONAL DE MEDICINA DO ESTADO DA PARAIBA
-  n: 1
 - orgao: CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS NO ESTADO DO
   n: 1
 - orgao: CONSELHO REGIONAL DE EDUCACAO FISICA  DA 15A REGIAO - CREF15
   n: 1
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DA BAHIA
+  n: 1
+- orgao: CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE SANTA CATARIN
+  n: 1
 - orgao: CONSELHO REGIONAL DE FARMACIA DE SANTA CATARINA
+  n: 1
+- orgao: CONSELHO REGIONAL DE MEDICINA DO MARANHAO
   n: 1
 - orgao: CONSELHO REGIONAL DE ADMINISTRACAO DO PARANA
   n: 1
 - orgao: CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 1
+  n: 1
+- orgao: CONSELHO FEDERAL DOS TECNICOS INDUSTRIAIS
+  n: 1
+- orgao: CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RN
+  n: 1
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE DE MINAS GERAIS
+  n: 1
+- orgao: CONSELHO REGIONAL DE PSICOLOGIA DA 6 REGIAO - CRP-06
+  n: 1
+- orgao: CONSELHO REGIONAL DE ADMINISTRACAO DE SAO PAULO
+  n: 1
+- orgao: CONSELHO REGIONAL DE FARMACIA DO ESTADO DE SAO PAULO
+  n: 1
+- orgao: 'CONSELHO REGIONAL DOS TECNICOS INDUSTRIAIS DO RIO GRANDE DO '
+  n: 1
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE DO CEARA
+  n: 1
+- orgao: CONSELHO FEDERAL DE FARMACIA
+  n: 1
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE EM PERNAMBUCO
+  n: 1
+- orgao: FUNDO CONSTITUCIONAL DO DISTRITO FEDERAL - FCDF
+  n: 1
+- orgao: CONSELHO DE ARQUITETURA E URBANISMO DO ESTADO DE MINAS GERAI
+  n: 1
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE DE TOCANTINS
+  n: 1
+- orgao: CONSELHO REGIONAL DE MEDICINA VETERINARIA DO EST DE SP
   n: 1
