@@ -1,18 +1,13 @@
 # GERADO por etl/contratos.py. Não edite à mão.
-generated_at: '2026-12-03'
+generated_at: '2026-12-04'
 fonte: Portal Nacional de Contratações Públicas (PNCP), API pública de consulta, Lei 14.133/2021
 nota: 'Contratos de esfera federal publicados no PNCP. O arquivo acumula: cada rodada acrescenta a janela nova ao que já havia por órgão. A API não filtra
   por esfera e não preenche o campo de emenda parlamentar, então não é possível amarrar emenda a contrato por esta fonte. Não é o total de contratos da
   União: é o que foi publicado no PNCP nas janelas já lidas.'
 janela_atual:
-  de: '2026-11-23'
-  ate: '2026-12-03'
+  de: '2026-11-24'
+  ate: '2026-12-04'
 janelas:
-- de: '2026-10-23'
-  ate: '2026-11-02'
-  federais: 5984
-  paginas: 90
-  lido_em: '2026-11-02'
 - de: '2026-10-24'
   ate: '2026-11-03'
   federais: 5245
@@ -158,14 +153,19 @@ janelas:
   federais: 111
   paginas: 13
   lido_em: '2026-12-03'
+- de: '2026-11-24'
+  ate: '2026-12-04'
+  federais: 570
+  paginas: 17
+  lido_em: '2026-12-04'
 resumo:
   orgaos: 217
-  contratos: 113191
-  valor: 23174807636.43
-  federais_nesta_janela: 111
-  lidos_nesta_janela: 6500
+  contratos: 113574
+  valor: 23267560310.28
+  federais_nesta_janela: 570
+  lidos_nesta_janela: 8500
   com_identificador_de_obra: 0
-  com_emenda_parlamentar: 0
+  com_emenda_parlamentar: 4
 fornecedor_sob_sancao:
   nota: 'Contrato assinado por empresa que, NAQUELE DIA, tinha sanção vigente no CEIS ou no CNEP. Entram só as sanções que proíbem contratar — impedimento,
     suspensão e declaração de inidoneidade — e que alcançavam o órgão contratante pela abrangência registrada. Multa e publicação extraordinária da condenação
@@ -799,8 +799,8 @@ orgaos:
       id: 04892707000968-2-000016/2026
   br-ministerio-da-saude:
     nome: Ministério da Saúde
-    contratos: 10920
-    valor: 2930701596.43
+    contratos: 10923
+    valor: 2930845169.18
     fornecedores_top:
     - nome: BANCO INTERAMERICANO DE DESENVOLVIMENTO
       n: 1
@@ -1835,8 +1835,8 @@ orgaos:
       id: 59949362000176-2-000152/2026
   br-fiocruz:
     nome: Fundação Oswaldo Cruz
-    contratos: 4937
-    valor: 1036976822.24
+    contratos: 4978
+    valor: 1037092590.94
     fornecedores_top:
     - nome: INSTITUTO DE PROFESSORES PUBLICOS E PARTICULARES
       n: 1
@@ -2159,9 +2159,15 @@ orgaos:
       id: 33781055000135-2-006964/2026
   br-marinha-do-brasil:
     nome: Marinha do Brasil
-    contratos: 1437
-    valor: 901740150.09
+    contratos: 1440
+    valor: 989962978.89
     fornecedores_top:
+    - nome: UTR - UNIDADE DE TERAPIA RENAL LTDA - EM RECUPERACAO JUDICIAL
+      n: 1
+      valor: 43750174.8
+    - nome: RENAL ASSISTENCIA MEDICA LTDA
+      n: 1
+      valor: 43750174.8
     - nome: DE NORA DO BRASIL LTDA
       n: 1
       valor: 1548000.0
@@ -2171,21 +2177,15 @@ orgaos:
     - nome: SCANSOURCE BRASIL DISTRIBUIDORA DE TECNOLOGIAS LTDA
       n: 1
       valor: 1453000.0
-    - nome: FUNDACAO GETULIO VARGAS
+    - nome: AAVA LOCACOES E TRANSPORTES LTDA
       n: 1
-      valor: 1287100.0
+      valor: 722479.2
     - nome: RDM SERVICOS E MANUTENCAO LTDA
       n: 4
       valor: 526151.5
     - nome: EMFORMATE EMPRESA FORNECEDORA DE MATERIAIS LTDA
       n: 1
       valor: 444883.2
-    - nome: FLEET CARDS GESTAO DE FROTAS LTDA
-      n: 1
-      valor: 348074.88
-    - nome: SC SERVICOS E LOCACOES DE TENDAS GERADORES E CLIMATIZADORES LTDA
-      n: 1
-      valor: 278310.0
     recentes:
     - objeto: O objeto do presente instrumento é a contratação de Contratado de empresa especializada na serviços comuns de manutenção, conservação e reparação,
         com
@@ -2495,12 +2495,15 @@ orgaos:
       id: 00394502000144-2-002168/2026
   br-tribunal-superior-do-trabalho:
     nome: Tribunal Superior do Trabalho
-    contratos: 4325
-    valor: 852893330.47
+    contratos: 4336
+    valor: 855239444.72
     fornecedores_top:
     - nome: ENSIVA X VIGILANCIA E SEGURANCA LTDA
       n: 1
       valor: 5920015.69
+    - nome: UMPRAUM ARQUITETOS ASSOCIADOS S/S
+      n: 1
+      valor: 2184292.46
     - nome: O2 SOLUCOES EM TECNOLOGIA DIGITAL LTDA
       n: 1
       valor: 934382.0
@@ -2513,9 +2516,6 @@ orgaos:
     - nome: IMP HOME CENTER COMÉRCIO VAREJISTA LTDA
       n: 1
       valor: 219650.0
-    - nome: ALUBAN SERVICE LTDA
-      n: 1
-      valor: 205000.0
     - nome: IBM BRASIL - INDÚSTRIA, MÁQUINAS E SERVIÇOS LTDA.
       n: 1
       valor: 143792.88
@@ -3525,8 +3525,8 @@ orgaos:
       id: 00394494010441-2-000989/2026
   br-ministerio-publico-da-uniao:
     nome: Ministério Público da União
-    contratos: 1972
-    valor: 577316366.95
+    contratos: 1974
+    valor: 577716867.35
     fornecedores_top:
     - nome: MUSSA CONSTRUTORA LTDA
       n: 1
@@ -3534,6 +3534,9 @@ orgaos:
     - nome: A FORCA COMERCIAL E SERVICOS LTDA
       n: 1
       valor: 642838.39
+    - nome: F A FERRARI DE SOUZA
+      n: 1
+      valor: 400000.0
     - nome: HOST SERVER DO BRASIL INFORMATICA EIRELI
       n: 1
       valor: 284595.6
@@ -3549,9 +3552,6 @@ orgaos:
     - nome: NUCTECH DO BRASIL LTDA
       n: 1
       valor: 110000.0
-    - nome: MCL CONSTRUTORA, PROJETOS E CONSULTORIA LTDA
-      n: 1
-      valor: 106870.0
     recentes:
     - objeto: CONTRATACAO DE EMPRESA ESPECIALIZADA PARA REALIZACAO DA MANUTENCAO PREVENTIVA E CORRETIVA EM EQUIPAMENTOS DE AR CONDICIONADO TIPO SPLIT NA
         PRT/19 EM M
@@ -3864,8 +3864,8 @@ orgaos:
       id: 26989715000102-2-002506/2026
   br-tribunal-regional-federal-da-5a-regiao:
     nome: Tribunal Regional Federal da 5ª Região
-    contratos: 536
-    valor: 563902639.2
+    contratos: 537
+    valor: 563953865.6
     fornecedores_top:
     - nome: LANLINK SOLUCOES E COMERCIALIZACAO EM INFORMATICA S/A
       n: 1
@@ -4191,8 +4191,8 @@ orgaos:
       id: 00508903000188-2-001617/2026
   br-receita-federal-do-brasil:
     nome: Secretaria Especial da Receita Federal do Brasil
-    contratos: 7677
-    valor: 461845183.0
+    contratos: 7693
+    valor: 462541080.0
     fornecedores_top:
     - nome: JNA TELECOMUNICACOES LTDA
       n: 2
@@ -4200,6 +4200,12 @@ orgaos:
     - nome: CAZCA FABRICACAO DE EMBALAGENS DE MATERIAL PLASTICO LTDA
       n: 4
       valor: 425000.0
+    - nome: CARLOS FERNANDO SCHMIDT BANDEIRA
+      n: 2
+      valor: 259235.0
+    - nome: APARECIDO CAMAROTTO GIMENES
+      n: 1
+      valor: 174333.0
     - nome: ELIN IMPORTS COM DE VARIEDADES LTDA
       n: 1
       valor: 135200.0
@@ -4209,15 +4215,9 @@ orgaos:
     - nome: FABIO BRIZOLA DA SILVA 94488479049
       n: 1
       valor: 94000.0
-    - nome: V. G. DE FREITAS MIDIA DIGITAL
-      n: 2
-      valor: 83774.0
     - nome: F C COMERCIO DE INFORMATICA LTDA
       n: 5
       valor: 81900.0
-    - nome: F 1 COMERCIO DE PRESENTES E ARMARINHOS LTDA
-      n: 1
-      valor: 72600.0
     recentes:
     - objeto: Alienação de mercadorias apreendidas pela Receita Federal
       fornecedor: RL UTILIDADES LTDA
@@ -6276,8 +6276,8 @@ orgaos:
       id: 37753638000103-2-000068/2026
   br-tribunal-de-contas-da-uniao:
     nome: Tribunal de Contas da União
-    contratos: 144
-    valor: 209403695.7
+    contratos: 146
+    valor: 209476695.7
     fornecedores_top:
     - nome: G&E SERVICOS TERCEIRIZADOS LTDA
       n: 1
@@ -7593,8 +7593,8 @@ orgaos:
       id: 00394445000101-2-000288/2026
   br-fundacao-universidade-federal-de-vicosa:
     nome: Fundação Universidade Federal de Viçosa
-    contratos: 1230
-    valor: 130502885.33
+    contratos: 1232
+    valor: 130509840.33
     fornecedores_top:
     - nome: CEMIG DISTRIBUICAO S.A
       n: 2
@@ -8239,8 +8239,8 @@ orgaos:
       id: 75101873000190-2-001505/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-sao-paulo:
     nome: Instituto Federal de Educação, Ciência e Tecnologia de São Paulo
-    contratos: 2532
-    valor: 106094765.31
+    contratos: 2538
+    valor: 106142562.3
     fornecedores_top:
     - nome: CATEDRAL DE SERVICOS LTDA
       n: 1
@@ -10472,8 +10472,8 @@ orgaos:
       id: 07421906000129-2-000087/2026
   br-universidade-federal-do-rio-grande-do-sul:
     nome: Universidade Federal do Rio Grande do Sul
-    contratos: 331
-    valor: 69913204.61
+    contratos: 336
+    valor: 69943010.56
     fornecedores_top:
     - nome: K2 IT LTDA
       n: 3
@@ -10485,8 +10485,8 @@ orgaos:
       n: 6
       valor: 72570.7
     - nome: COMPWIRE INFORMATICA LTDA
-      n: 3
-      valor: 50933.25
+      n: 4
+      valor: 58283.25
     - nome: UNIBRASIL COMERCIO DE MOVEIS PARA ESCRITORIO LTDA
       n: 1
       valor: 47940.0
@@ -10494,8 +10494,8 @@ orgaos:
       n: 1
       valor: 39780.0
     - nome: JH2P-ENGENHARIA, CONSTRUCAO E DECORACAO LTDA
-      n: 4
-      valor: 33556.26
+      n: 5
+      valor: 38004.33
     - nome: RENTALSUL LOCACOES LTDA
       n: 1
       valor: 30777.97
@@ -10784,8 +10784,8 @@ orgaos:
       id: 92969856000198-2-001186/2026
   br-universidade-federal-de-goias:
     nome: Universidade Federal de Goiás
-    contratos: 212
-    valor: 63416595.89
+    contratos: 213
+    valor: 63419875.89
     fornecedores_top:
     - nome: REAL JG FACILITIES S/A
       n: 1
@@ -14248,8 +14248,8 @@ orgaos:
       id: 29979036000140-2-000366/2026
   br-universidade-federal-do-rio-grande-do-norte:
     nome: Universidade Federal do Rio Grande do Norte
-    contratos: 2011
-    valor: 40302722.13
+    contratos: 2057
+    valor: 40383852.51
     fornecedores_top:
     - nome: FUNDACAO NORTE RIO GRANDENSE DE PESQUISA E CULTURA
       n: 4
@@ -14261,8 +14261,8 @@ orgaos:
       n: 2
       valor: 141269.6
     - nome: MANUEL OSORIO DOS SANTOS
-      n: 1
-      valor: 51800.0
+      n: 2
+      valor: 51819.0
     - nome: ARPLAN ENGENHARIA TERMICA LTDA
       n: 1
       valor: 39810.0
@@ -14565,8 +14565,8 @@ orgaos:
       id: 24365710000183-2-001520/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana:
     nome: Instituto Federal de Educação, Ciência e Tecnologia do Paraná
-    contratos: 1103
-    valor: 40004571.81
+    contratos: 1106
+    valor: 40015773.01
     fornecedores_top:
     - nome: LJS COMERCIO E SERVICOS LTDA
       n: 7
@@ -15936,8 +15936,8 @@ orgaos:
       id: 10735145000194-2-000293/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-santa-catarina:
     nome: Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina
-    contratos: 212
-    valor: 35193692.0
+    contratos: 213
+    valor: 35229389.0
     fornecedores_top:
     - nome: AZ CONSTRUCOES LTDA
       n: 1
@@ -16260,8 +16260,8 @@ orgaos:
       id: 11402887000160-2-000356/2026
   br-ministerio-da-agricultura-e-pecuaria:
     nome: Ministério da Agricultura e Pecuária
-    contratos: 1005
-    valor: 34613083.18
+    contratos: 1006
+    valor: 34617279.18
     fornecedores_top:
     - nome: ESPACO & FORMA MOVEIS E DIVISORIAS LTDA
       n: 1
@@ -20684,8 +20684,8 @@ orgaos:
       id: 15461510000133-2-001240/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-minas-gerais:
     nome: Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais
-    contratos: 707
-    valor: 25340241.34
+    contratos: 725
+    valor: 25528606.32
     fornecedores_top:
     - nome: WATT CONSTRUTORA LTDA
       n: 4
@@ -20708,9 +20708,9 @@ orgaos:
     - nome: BASECAMP CONFECCOES LTDA
       n: 1
       valor: 236100.0
-    - nome: COMTEXTO COMUNICACAO E PESQUISA LTDA
-      n: 1
-      valor: 65000.0
+    - nome: ROSILAN COMERCIO E LICITACOES LTDA
+      n: 2
+      valor: 69983.16
     recentes:
     - objeto: 'FORNECIMENTO DE REFEIÇÃO NA MODALIDADE LANCHE REFORÇADO, CONFORME CARDÁPIO SUGERIDO, PRIORITARIAMENTE PARA OS ALUNOS SELECIONADOS NO
 
@@ -21572,8 +21572,8 @@ orgaos:
       id: 00043711000143-2-000199/2025
   br-universidade-federal-fluminense:
     nome: Universidade Federal Fluminense
-    contratos: 2025
-    valor: 23669882.67
+    contratos: 2027
+    valor: 23692793.83
     fornecedores_top:
     - nome: FUNDACAO EUCLIDES DA CUNHA DE APOIO INSTITUCIONAL A UFF
       n: 6
@@ -23334,8 +23334,8 @@ orgaos:
       id: 49582441000138-2-000064/2026
   br-companhia-de-pesquisa-de-recursos-minerais:
     nome: Companhia de Pesquisa de Recursos Minerais
-    contratos: 866
-    valor: 19550435.95
+    contratos: 872
+    valor: 19581513.7
     fornecedores_top:
     - nome: SHINE RIO SERVICOS LTDA
       n: 1
@@ -25635,8 +25635,8 @@ orgaos:
       id: 07777800000162-2-000116/2026
   br-universidade-federal-do-rio-de-janeiro:
     nome: Universidade Federal do Rio de Janeiro
-    contratos: 1898
-    valor: 14837051.09
+    contratos: 1899
+    valor: 14845283.09
     fornecedores_top:
     - nome: CONSEG EQUIPAMENTOS E SISTEMAS CONTRA INCENDIO LTDA
       n: 1
@@ -25961,8 +25961,8 @@ orgaos:
       id: 33663683000116-2-001576/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-baiano:
     nome: Instituto Federal de Educação, Ciência e Tecnologia Baiano
-    contratos: 365
-    valor: 14453313.6
+    contratos: 366
+    valor: 14499730.7
     fornecedores_top:
     - nome: ESTILO SOLUCOES EMPRESARIAIS LTDA
       n: 2
@@ -30109,8 +30109,8 @@ orgaos:
       id: 04071106000137-2-000122/2026
   br-universidade-federal-de-minas-gerais:
     nome: Universidade Federal de Minas Gerais
-    contratos: 831
-    valor: 10954481.65
+    contratos: 832
+    valor: 10955381.65
     fornecedores_top:
     - nome: FUNDACAO INSTITUTO DE PESQUISAS ECONOMICAS, ADMINISTRATIVAS E CONTABEIS DE MINAS
       n: 2
@@ -35099,8 +35099,8 @@ orgaos:
       id: 26664015000148-2-000053/2025
   br-centro-federal-de-educacao-tecnologica-de-minas-gerais:
     nome: null
-    contratos: 62
-    valor: 7708950.84
+    contratos: 65
+    valor: 7712783.48
     fornecedores_top:
     - nome: ENGLOBAK COMERCIO E SERVICO LTDA
       n: 1
@@ -36359,8 +36359,8 @@ orgaos:
       id: 18621825000199-2-000092/2026
   br-universidade-federal-de-itajuba:
     nome: Universidade Federal de Itajubá
-    contratos: 757
-    valor: 6635511.75
+    contratos: 761
+    valor: 6637954.33
     fornecedores_top:
     - nome: GHS ARTEX CONSTRUCOES SERVICOS E REFORMAS LTDA
       n: 3
@@ -37225,6 +37225,327 @@ orgaos:
       assinado: '2025-08-25'
       vigencia_fim: '2025-12-31'
       id: 10820882000195-2-000210/2025
+  br-fundacao-universidade-federal-do-pampa:
+    nome: Fundação Universidade Federal do Pampa
+    contratos: 1003
+    valor: 6070720.33
+    fornecedores_top:
+    - nome: FUNDACAO LUIZ ENGLERT
+      n: 2
+      valor: 197540.29
+    - nome: JOELMAR ARI KERSCH MAGRYTA LTDA
+      n: 1
+      valor: 97800.0
+    - nome: FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE
+      n: 1
+      valor: 18000.0
+    - nome: GORGEN DISTRIBUIDORA LTDA
+      n: 2
+      valor: 17599.2
+    - nome: AGROFORTE COMERCIAL AGROPECUARIA LTDA
+      n: 2
+      valor: 13672.5
+    - nome: IMPAR INDUSTRIA DE PAPEIS LTDA
+      n: 2
+      valor: 12609.5
+    - nome: AMBARLAB PRODUTOS LABORATORIAIS LTDA
+      n: 20
+      valor: 11573.17
+    - nome: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
+      n: 12
+      valor: 11247.44
+    recentes:
+    - objeto: 'REGULAMENTAÇÃO DA ATUAÇÃO DA FUNDAÇÃO NA PRESTAÇÃO DE APOIO, PLANEJAMENTO E EXECUÇÃO  DE  AÇÕES  QUE  PERMITAM  A  REALIZAÇÃO  DO  PROJETO
+        INTITULADO '
+      fornecedor: FUNDACAO LUIZ ENGLERT
+      cnpj_fornecedor: '92971845000142'
+      valor: 110000.0
+      assinado: '2026-11-18'
+      vigencia_fim: '2027-11-17'
+      id: 09341233000122-2-000570/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 44\tBOLA BASQUETEBOL, MATERIAL MICROFIBRA MATRIZADA"
+      fornecedor: 49.958.380 EMERSON MEDEIROS SANTOS
+      cnpj_fornecedor: '49958380000160'
+      valor: 2257.5
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000792/2026
+    - objeto: "PE 90013/2026\r\n\r\nITEM 39\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO,"
+      fornecedor: AMBARLAB PRODUTOS LABORATORIAIS LTDA
+      cnpj_fornecedor: '80243769000170'
+      valor: 1552.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000793/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 13\tAPARELHO / ACESSÓRIO - ACONDICIONAMENTO FÍSICO,"
+      fornecedor: ANTONIA DINAIR LIMA E SILVA
+      cnpj_fornecedor: '52369074000101'
+      valor: 996.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000794/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 47\tBOLA VOLEIBOL, MATERIAL MICROFIBRA, PESO CHEIA 260"
+      fornecedor: DANIEL PEREIRA MARRA 06647177647
+      cnpj_fornecedor: '46784397000150'
+      valor: 3298.9
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000795/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 27\tCOLCHONETE, MATERIAL ESPUMA, REVESTIMENTO NAPA,"
+      fornecedor: L. DE NARDIN LTDA
+      cnpj_fornecedor: '47363565000105'
+      valor: 1176.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000796/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 06\tCONE, MATERIAL PVC, ALTURA 23 CM,"
+      fornecedor: BARONESA LTDA
+      cnpj_fornecedor: '73993362000102'
+      valor: 128.7
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000797/2026
+    - objeto: "PE 90043/2025\r\n\r\nITEM 23\tGARRAFA TÉRMICA, MATERIAL AÇO INOXIDÁVEL,"
+      fornecedor: PHM COMERCIO E CONFECCOES LTDA
+      cnpj_fornecedor: '35794003000129'
+      valor: 819.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000798/2026
+    - objeto: "PE 90046/2025\r\n\r\nITEM 07\tAPARELHO / EQUIPAMENTO PARA CONDICIONAMENTO FÍSICO \t\r\nITEM 9\tBOLA MEDICINAL, MATERIAL BORRACHA, PESO 5\
+        \ KG, \r\nITEM 29\tEQUIPAME"
+      fornecedor: BRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA
+      cnpj_fornecedor: '62199551000183'
+      valor: 1325.4
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000799/2026
+    - objeto: "PE 90039/2025\r\n\r\nITEM 03\tBALANÇA PRECISÃO, CAPACIDADE MÁXIMA 4.200 G, RESO"
+      fornecedor: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
+      cnpj_fornecedor: 09134068000138
+      valor: 2992.5
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000800/2026
+    - objeto: "PE 90013/2026\r\n\r\nITEM 40\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO, CAPA"
+      fornecedor: CIRURGICA LAJEADENSE LTDA
+      cnpj_fornecedor: '21112395000194'
+      valor: 1670.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000801/2026
+    - objeto: "PE 90043/2025\r\n\r\nITEM 19\tCAIXA PLÁSTICA, MATERIAL PLÁSTICO, COMPRIMENTO 58"
+      fornecedor: MBEM COMERCIO E DISTRIBUICAO DE MATERIAIS ESCOLARES LTDA
+      cnpj_fornecedor: '39700820000121'
+      valor: 1680.0
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000802/2026
+    - objeto: "PE 90013/2026\r\n\r\nITEM 38\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO, CAPA"
+      fornecedor: AWKALAB PRODUTOS PARA LABORATORIO LTDA
+      cnpj_fornecedor: 04880181000149
+      valor: 182.52
+      assinado: '2026-11-12'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000803/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 11\tÁCIDO PERACÉTICO, CONCENTRAÇÕES 5%, FORMA FISICA"
+      fornecedor: HOSPBOX DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA
+      cnpj_fornecedor: '23866426000128'
+      valor: 448.5
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000784/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 02\tACETATO DE AMÔNIO, COMPOSIÇÃO BÁSICA NH4C2H3O2, AS \t\r\nITEM 21\tBICARBONATO DE POTÁSSIO, ASPECTO FÍSICO CRISTAL\
+        \ \r\nITEM 25\tCLORE"
+      fornecedor: LSC COMERCIAL LTDA
+      cnpj_fornecedor: '22569484000127'
+      valor: 520.0
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000785/2026
+    - objeto: "PE 90016/2026\r\n\r\n48\tNITRATO DE PRATA, ASPECTO FÍSICO CRISTAL INCOLOR"
+      fornecedor: MERCOSCIENCE COMERCIAL LTDA
+      cnpj_fornecedor: '12925007000101'
+      valor: 254.85
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000786/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 15\tÁLCOOL ETÍLICO, ASPECTO FÍSICO LÍQUIDO LÍMPIDO, \r\nITEM 17\tÁLCOOL PROPÍLICO, ASPECTO FÍSICO LÍQUIDO LÍMPIDO,"
+      fornecedor: AEROQUALITY COMERCIO DE PRODUTOS E SERVICOS LTDA
+      cnpj_fornecedor: 08403769000162
+      valor: 791.0
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000787/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 01\t2,2-DIFENIL-1-PICRILHIDRAZIL (DPPH), ASPECTO FÍSIC\r\nITEM 22\tCARBONATO DE CÁLCIO, ASPECTO FÍSICO PRECIPITADO,PÓ\r\
+        \nITEM 23\tCARBO"
+      fornecedor: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
+      cnpj_fornecedor: 09134068000138
+      valor: 1356.44
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000788/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 53\tSULFATO DE COBRE II, COMPOSIÇÃO QUÍMICA CUSO4.5H2O"
+      fornecedor: SOLUCOES QUIMICAS BRASIL COMERCIO LTDA
+      cnpj_fornecedor: 08584080000181
+      valor: 295.0
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000789/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 05\tACETONITRILA, ASPECTO FÍSICO LÍQUIDO INCOLOR, \r\nITEM 28\tCLORETO DE SÓDIO,\r\nITEM 30\tCORANTE, ASPECTO FÍSICO\
+        \ PÓ, TIPO* VER\r\nITE"
+      fornecedor: GABRIEL LEITZKE GOTUZZO
+      cnpj_fornecedor: '14804690000146'
+      valor: 2573.7
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000790/2026
+    - objeto: "PE 90016/2026\r\n\r\nITEM 03\tACETATO DE SÓDIO, \r\nITEM 09\tÁCIDO FÓRMICO, \r\nITEM 10\tÁCIDO OXÁLICO, \r\nITEM 19\tBENZOATO DE SÓDIO, \r\
+        \nITEM 24\tCITRATO DE SÓDIO, "
+      fornecedor: PROC9 INDUSTRIA QUIMICA LTDA
+      cnpj_fornecedor: 07944100000115
+      valor: 2033.25
+      assinado: '2026-11-11'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000791/2026
+    - objeto: 'EXECUÇÃO DE AÇÕES QUE PERMITAM A REALIZAÇÃO DO PROJETO, VIA FUNDAÇÃO DE APOIO, INTITULADO "VI SEMINÁRIO (DES)FAZENDO SABERES NA FRONTEIRA:
+        MUDANÇAS CL'
+      fornecedor: FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE
+      cnpj_fornecedor: 03483912000150
+      valor: 18000.0
+      assinado: '2026-11-10'
+      vigencia_fim: '2027-07-09'
+      id: 09341233000122-2-000536/2026
+    - objeto: "PE 90045/2025\r\n\r\nITEM 16\tRAÇÃO ANIMAL, INGREDIENTES PROTEÍNAS, ESPÉCIE ANIM"
+      fornecedor: A N ROTA FARMACIA VETERINARIA LTDA
+      cnpj_fornecedor: 00479418000123
+      valor: 3377.7
+      assinado: '2026-11-10'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000783/2026
+    - objeto: 'REGULAMENTAÇÃO DA ATUAÇÃO DA FUNDAÇÃO NA PRESTAÇÃO DE APOIO, PLANEJAMENTO E EXECUÇÃO  DE  AÇÕES  QUE  PERMITAM  A  REALIZAÇÃO  DO  PROJETO
+        INTITULADO '
+      fornecedor: FUNDACAO LUIZ ENGLERT
+      cnpj_fornecedor: '92971845000142'
+      valor: 87540.29
+      assinado: '2026-11-09'
+      vigencia_fim: '2027-11-08'
+      id: 09341233000122-2-000527/2026
+    - objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DOS SERVIÇOS NECESSÁRIOS DE INSTALAÇÃO DE UM PAVILHÃO COM ESTRUTURA METÁLICA, COM FORNECIMENTO
+        DE M
+      fornecedor: JOELMAR ARI KERSCH MAGRYTA LTDA
+      cnpj_fornecedor: '24074422000170'
+      valor: 97800.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2027-05-04'
+      id: 09341233000122-2-000509/2026
+      cipi: 141759.43-56
+    - objeto: "PE 90014/2026\r\n\r\nITEM 25 MEIO DE CULTURA\r\nITEM 35 SUPLEMENTO MEIO DE CULTURA"
+      fornecedor: BIOHNANO CIENTIFICA E HOSPITALAR LTDA
+      cnpj_fornecedor: 02944432000186
+      valor: 384.2
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000518/2026
+    - objeto: "PE 90014/2026\r\n\r\nITENS 1 AO 19, EXCETO 14 - ANTIBIOGRAMA\r\nITEM 37 - CORANTE"
+      fornecedor: DIAG SOLUTION ARTIGOS MEDICOS LTDA
+      cnpj_fornecedor: '12021151000105'
+      valor: 3208.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000519/2026
+    - objeto: "PE 90015/2025\r\n\r\nITENS 10 E 11 JALECO, MATERIAL 100% ALGODÃO, TIPO LONGO,"
+      fornecedor: VIVIANNE REZENDE PAES BARRETO
+      cnpj_fornecedor: '40677935000121'
+      valor: 544.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000520/2026
+    - objeto: "PE 90014/2026\r\n\r\nITENS 22 ,30 E 32  MEIO DE CULTURA"
+      fornecedor: COMERCIAL SOL RADIANTE LTDA
+      cnpj_fornecedor: '40392813000199'
+      valor: 2350.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000521/2026
+    - objeto: "PE 90014/2026\r\n\r\nITENS 23, 26 ,27, 28, 33  - MEIO DE CULTURA BIOLOGICO"
+      fornecedor: AMBARLAB PRODUTOS LABORATORIAIS LTDA
+      cnpj_fornecedor: '80243769000170'
+      valor: 2732.4
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000522/2026
+    - objeto: "PE 90015/2025\r\n\r\nITENS 22, 23 E 24\tLUVA P/ PROCEDIMENTO DE SAÚDE NÃO CIRÚRGICO C/ ANV"
+      fornecedor: HC GROUP DO BRASIL IMPORTACAO DISTRIBUICAO LTDA
+      cnpj_fornecedor: '51287327000127'
+      valor: 1930.16
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000762/2026
+    - objeto: "PE 90004/2026\r\n\r\nITEM  06\tDINAMÔMETRO, TIPO MANUAL, CAPACIDADE MÁXIMA 90 KGF"
+      fornecedor: AIQ FERRAMENTAS E INSTRUMENTOS LTDA
+      cnpj_fornecedor: '12134879000143'
+      valor: 289.5
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000763/2026
+    - objeto: "PE 90043/2025\r\n\r\nITEM 20\tCOPO DESCARTÁVEL, MATERIAL PLÁSTICO OXIBIODEGRÁVEL"
+      fornecedor: POA DISTRIBUIDORA DE MATERIAIS DE LIMPEZA E GENEROS ALIMENTICIOS LTDA
+      cnpj_fornecedor: 05804684000106
+      valor: 128.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000764/2026
+    - objeto: "PE 980014/2026\r\n\r\nITEM 34\tPADRÃO DE TURBIDEZ, TIPO ESCALA DE MCFARLAND, ESCA"
+      fornecedor: BIOSAVE-DIAGNOSTICA LTDA
+      cnpj_fornecedor: '10919350000100'
+      valor: 329.7
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000765/2026
+    - objeto: "PE 90004/2026\r\n\r\nITEM 14\tMATERIAL FISIOTERAPIA, TIPO BANCO DE WELLS, MATERI"
+      fornecedor: LICITAFISIO COMERCIO DE PRODUTOS MEDICOS E HOSPITALARES LTDA
+      cnpj_fornecedor: '43235370000110'
+      valor: 894.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000766/2026
+    - objeto: "PE 90014/2026\r\n\r\nITEM 38\tCORANTE, TIPO CONJUNTO REAGENTE PARA COLORAÇÃO\r\nITEM 39\tCORANTE, TIPO LUGOL FORTE, CARACTERÍSTICAS ADICION\
+        \ \r\nITEM 40\tÓLEO DE "
+      fornecedor: PROC9 INDUSTRIA QUIMICA LTDA
+      cnpj_fornecedor: 07944100000115
+      valor: 755.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000767/2026
+    - objeto: "PE 90031/2025\r\n\r\nITEM 07\tCAIXA ACÚSTICA, TIPO AMPLIFICADA, POTÊNCIA 500 WRM"
+      fornecedor: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
+      cnpj_fornecedor: 01682745000140
+      valor: 1246.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000768/2026
+    - objeto: "PE 90043/2025\r\n\r\nITEM 18\tGUARDANAPO DE PAPEL, MATERIAL CELULOSE, LARGURA 24"
+      fornecedor: EF INDUSTRIA DE PAPEIS LTDA
+      cnpj_fornecedor: '57142749000190'
+      valor: 111.5
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000769/2026
+    - objeto: "PE 90031/2025\r\n\r\nITEM 03\tCAIXA ACÚSTICA, POTÊNCIA 1500 W, TAMANHO ALTO-FALA"
+      fornecedor: NANETSHOP COMERCIO AUDIOVISUAL LTDA
+      cnpj_fornecedor: '52823703000113'
+      valor: 2099.72
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000770/2026
+    - objeto: "PE 90031/2025\r\n\r\nITEM 07\tCAIXA ACÚSTICA, TIPO AMPLIFICADA, POTÊNCIA 500 WRM"
+      fornecedor: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
+      cnpj_fornecedor: 01682745000140
+      valor: 3738.0
+      assinado: '2026-11-06'
+      vigencia_fim: '2026-12-31'
+      id: 09341233000122-2-000771/2026
   br-anm:
     nome: Agência Nacional de Mineração
     contratos: 21
@@ -37742,327 +38063,6 @@ orgaos:
       assinado: '2026-10-15'
       vigencia_fim: '2026-12-31'
       id: 10727655000110-2-000615/2026
-  br-fundacao-universidade-federal-do-pampa:
-    nome: Fundação Universidade Federal do Pampa
-    contratos: 801
-    valor: 5898475.51
-    fornecedores_top:
-    - nome: FUNDACAO LUIZ ENGLERT
-      n: 2
-      valor: 197540.29
-    - nome: JOELMAR ARI KERSCH MAGRYTA LTDA
-      n: 1
-      valor: 97800.0
-    - nome: FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE
-      n: 1
-      valor: 18000.0
-    - nome: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
-      n: 2
-      valor: 4984.0
-    - nome: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
-      n: 2
-      valor: 4348.94
-    - nome: AMBARLAB PRODUTOS LABORATORIAIS LTDA
-      n: 2
-      valor: 4284.4
-    - nome: A N ROTA FARMACIA VETERINARIA LTDA
-      n: 1
-      valor: 3377.7
-    - nome: DANIEL PEREIRA MARRA 06647177647
-      n: 1
-      valor: 3298.9
-    recentes:
-    - objeto: 'REGULAMENTAÇÃO DA ATUAÇÃO DA FUNDAÇÃO NA PRESTAÇÃO DE APOIO, PLANEJAMENTO E EXECUÇÃO  DE  AÇÕES  QUE  PERMITAM  A  REALIZAÇÃO  DO  PROJETO
-        INTITULADO '
-      fornecedor: FUNDACAO LUIZ ENGLERT
-      cnpj_fornecedor: '92971845000142'
-      valor: 110000.0
-      assinado: '2026-11-18'
-      vigencia_fim: '2027-11-17'
-      id: 09341233000122-2-000570/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 44\tBOLA BASQUETEBOL, MATERIAL MICROFIBRA MATRIZADA"
-      fornecedor: 49.958.380 EMERSON MEDEIROS SANTOS
-      cnpj_fornecedor: '49958380000160'
-      valor: 2257.5
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000792/2026
-    - objeto: "PE 90013/2026\r\n\r\nITEM 39\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO,"
-      fornecedor: AMBARLAB PRODUTOS LABORATORIAIS LTDA
-      cnpj_fornecedor: '80243769000170'
-      valor: 1552.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000793/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 13\tAPARELHO / ACESSÓRIO - ACONDICIONAMENTO FÍSICO,"
-      fornecedor: ANTONIA DINAIR LIMA E SILVA
-      cnpj_fornecedor: '52369074000101'
-      valor: 996.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000794/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 47\tBOLA VOLEIBOL, MATERIAL MICROFIBRA, PESO CHEIA 260"
-      fornecedor: DANIEL PEREIRA MARRA 06647177647
-      cnpj_fornecedor: '46784397000150'
-      valor: 3298.9
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000795/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 27\tCOLCHONETE, MATERIAL ESPUMA, REVESTIMENTO NAPA,"
-      fornecedor: L. DE NARDIN LTDA
-      cnpj_fornecedor: '47363565000105'
-      valor: 1176.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000796/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 06\tCONE, MATERIAL PVC, ALTURA 23 CM,"
-      fornecedor: BARONESA LTDA
-      cnpj_fornecedor: '73993362000102'
-      valor: 128.7
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000797/2026
-    - objeto: "PE 90043/2025\r\n\r\nITEM 23\tGARRAFA TÉRMICA, MATERIAL AÇO INOXIDÁVEL,"
-      fornecedor: PHM COMERCIO E CONFECCOES LTDA
-      cnpj_fornecedor: '35794003000129'
-      valor: 819.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000798/2026
-    - objeto: "PE 90046/2025\r\n\r\nITEM 07\tAPARELHO / EQUIPAMENTO PARA CONDICIONAMENTO FÍSICO \t\r\nITEM 9\tBOLA MEDICINAL, MATERIAL BORRACHA, PESO 5\
-        \ KG, \r\nITEM 29\tEQUIPAME"
-      fornecedor: BRINQUEDOLANDIA COMERCIO DE ARTIGOS INFANTIS LTDA
-      cnpj_fornecedor: '62199551000183'
-      valor: 1325.4
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000799/2026
-    - objeto: "PE 90039/2025\r\n\r\nITEM 03\tBALANÇA PRECISÃO, CAPACIDADE MÁXIMA 4.200 G, RESO"
-      fornecedor: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
-      cnpj_fornecedor: 09134068000138
-      valor: 2992.5
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000800/2026
-    - objeto: "PE 90013/2026\r\n\r\nITEM 40\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO, CAPA"
-      fornecedor: CIRURGICA LAJEADENSE LTDA
-      cnpj_fornecedor: '21112395000194'
-      valor: 1670.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000801/2026
-    - objeto: "PE 90043/2025\r\n\r\nITEM 19\tCAIXA PLÁSTICA, MATERIAL PLÁSTICO, COMPRIMENTO 58"
-      fornecedor: MBEM COMERCIO E DISTRIBUICAO DE MATERIAIS ESCOLARES LTDA
-      cnpj_fornecedor: '39700820000121'
-      valor: 1680.0
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000802/2026
-    - objeto: "PE 90013/2026\r\n\r\nITEM 38\tPONTEIRA LABORATÓRIO, MATERIAL POLIPROPILENO, CAPA"
-      fornecedor: AWKALAB PRODUTOS PARA LABORATORIO LTDA
-      cnpj_fornecedor: 04880181000149
-      valor: 182.52
-      assinado: '2026-11-12'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000803/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 11\tÁCIDO PERACÉTICO, CONCENTRAÇÕES 5%, FORMA FISICA"
-      fornecedor: HOSPBOX DISTRIBUIDORA DE PRODUTOS HOSPITALARES LTDA
-      cnpj_fornecedor: '23866426000128'
-      valor: 448.5
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000784/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 02\tACETATO DE AMÔNIO, COMPOSIÇÃO BÁSICA NH4C2H3O2, AS \t\r\nITEM 21\tBICARBONATO DE POTÁSSIO, ASPECTO FÍSICO CRISTAL\
-        \ \r\nITEM 25\tCLORE"
-      fornecedor: LSC COMERCIAL LTDA
-      cnpj_fornecedor: '22569484000127'
-      valor: 520.0
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000785/2026
-    - objeto: "PE 90016/2026\r\n\r\n48\tNITRATO DE PRATA, ASPECTO FÍSICO CRISTAL INCOLOR"
-      fornecedor: MERCOSCIENCE COMERCIAL LTDA
-      cnpj_fornecedor: '12925007000101'
-      valor: 254.85
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000786/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 15\tÁLCOOL ETÍLICO, ASPECTO FÍSICO LÍQUIDO LÍMPIDO, \r\nITEM 17\tÁLCOOL PROPÍLICO, ASPECTO FÍSICO LÍQUIDO LÍMPIDO,"
-      fornecedor: AEROQUALITY COMERCIO DE PRODUTOS E SERVICOS LTDA
-      cnpj_fornecedor: 08403769000162
-      valor: 791.0
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000787/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 01\t2,2-DIFENIL-1-PICRILHIDRAZIL (DPPH), ASPECTO FÍSIC\r\nITEM 22\tCARBONATO DE CÁLCIO, ASPECTO FÍSICO PRECIPITADO,PÓ\r\
-        \nITEM 23\tCARBO"
-      fornecedor: OBAH PRODUTOS E SERVICOS ANALITICOS LTDA
-      cnpj_fornecedor: 09134068000138
-      valor: 1356.44
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000788/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 53\tSULFATO DE COBRE II, COMPOSIÇÃO QUÍMICA CUSO4.5H2O"
-      fornecedor: SOLUCOES QUIMICAS BRASIL COMERCIO LTDA
-      cnpj_fornecedor: 08584080000181
-      valor: 295.0
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000789/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 05\tACETONITRILA, ASPECTO FÍSICO LÍQUIDO INCOLOR, \r\nITEM 28\tCLORETO DE SÓDIO,\r\nITEM 30\tCORANTE, ASPECTO FÍSICO\
-        \ PÓ, TIPO* VER\r\nITE"
-      fornecedor: GABRIEL LEITZKE GOTUZZO
-      cnpj_fornecedor: '14804690000146'
-      valor: 2573.7
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000790/2026
-    - objeto: "PE 90016/2026\r\n\r\nITEM 03\tACETATO DE SÓDIO, \r\nITEM 09\tÁCIDO FÓRMICO, \r\nITEM 10\tÁCIDO OXÁLICO, \r\nITEM 19\tBENZOATO DE SÓDIO, \r\
-        \nITEM 24\tCITRATO DE SÓDIO, "
-      fornecedor: PROC9 INDUSTRIA QUIMICA LTDA
-      cnpj_fornecedor: 07944100000115
-      valor: 2033.25
-      assinado: '2026-11-11'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000791/2026
-    - objeto: 'EXECUÇÃO DE AÇÕES QUE PERMITAM A REALIZAÇÃO DO PROJETO, VIA FUNDAÇÃO DE APOIO, INTITULADO "VI SEMINÁRIO (DES)FAZENDO SABERES NA FRONTEIRA:
-        MUDANÇAS CL'
-      fornecedor: FUNDACAO DE APOIO A UNIVERSIDADE DO RIO GRANDE
-      cnpj_fornecedor: 03483912000150
-      valor: 18000.0
-      assinado: '2026-11-10'
-      vigencia_fim: '2027-07-09'
-      id: 09341233000122-2-000536/2026
-    - objeto: "PE 90045/2025\r\n\r\nITEM 16\tRAÇÃO ANIMAL, INGREDIENTES PROTEÍNAS, ESPÉCIE ANIM"
-      fornecedor: A N ROTA FARMACIA VETERINARIA LTDA
-      cnpj_fornecedor: 00479418000123
-      valor: 3377.7
-      assinado: '2026-11-10'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000783/2026
-    - objeto: 'REGULAMENTAÇÃO DA ATUAÇÃO DA FUNDAÇÃO NA PRESTAÇÃO DE APOIO, PLANEJAMENTO E EXECUÇÃO  DE  AÇÕES  QUE  PERMITAM  A  REALIZAÇÃO  DO  PROJETO
-        INTITULADO '
-      fornecedor: FUNDACAO LUIZ ENGLERT
-      cnpj_fornecedor: '92971845000142'
-      valor: 87540.29
-      assinado: '2026-11-09'
-      vigencia_fim: '2027-11-08'
-      id: 09341233000122-2-000527/2026
-    - objeto: CONTRATAÇÃO DE EMPRESA ESPECIALIZADA PARA EXECUÇÃO DOS SERVIÇOS NECESSÁRIOS DE INSTALAÇÃO DE UM PAVILHÃO COM ESTRUTURA METÁLICA, COM FORNECIMENTO
-        DE M
-      fornecedor: JOELMAR ARI KERSCH MAGRYTA LTDA
-      cnpj_fornecedor: '24074422000170'
-      valor: 97800.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2027-05-04'
-      id: 09341233000122-2-000509/2026
-      cipi: 141759.43-56
-    - objeto: "PE 90014/2026\r\n\r\nITEM 25 MEIO DE CULTURA\r\nITEM 35 SUPLEMENTO MEIO DE CULTURA"
-      fornecedor: BIOHNANO CIENTIFICA E HOSPITALAR LTDA
-      cnpj_fornecedor: 02944432000186
-      valor: 384.2
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000518/2026
-    - objeto: "PE 90014/2026\r\n\r\nITENS 1 AO 19, EXCETO 14 - ANTIBIOGRAMA\r\nITEM 37 - CORANTE"
-      fornecedor: DIAG SOLUTION ARTIGOS MEDICOS LTDA
-      cnpj_fornecedor: '12021151000105'
-      valor: 3208.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000519/2026
-    - objeto: "PE 90015/2025\r\n\r\nITENS 10 E 11 JALECO, MATERIAL 100% ALGODÃO, TIPO LONGO,"
-      fornecedor: VIVIANNE REZENDE PAES BARRETO
-      cnpj_fornecedor: '40677935000121'
-      valor: 544.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000520/2026
-    - objeto: "PE 90014/2026\r\n\r\nITENS 22 ,30 E 32  MEIO DE CULTURA"
-      fornecedor: COMERCIAL SOL RADIANTE LTDA
-      cnpj_fornecedor: '40392813000199'
-      valor: 2350.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000521/2026
-    - objeto: "PE 90014/2026\r\n\r\nITENS 23, 26 ,27, 28, 33  - MEIO DE CULTURA BIOLOGICO"
-      fornecedor: AMBARLAB PRODUTOS LABORATORIAIS LTDA
-      cnpj_fornecedor: '80243769000170'
-      valor: 2732.4
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000522/2026
-    - objeto: "PE 90015/2025\r\n\r\nITENS 22, 23 E 24\tLUVA P/ PROCEDIMENTO DE SAÚDE NÃO CIRÚRGICO C/ ANV"
-      fornecedor: HC GROUP DO BRASIL IMPORTACAO DISTRIBUICAO LTDA
-      cnpj_fornecedor: '51287327000127'
-      valor: 1930.16
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000762/2026
-    - objeto: "PE 90004/2026\r\n\r\nITEM  06\tDINAMÔMETRO, TIPO MANUAL, CAPACIDADE MÁXIMA 90 KGF"
-      fornecedor: AIQ FERRAMENTAS E INSTRUMENTOS LTDA
-      cnpj_fornecedor: '12134879000143'
-      valor: 289.5
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000763/2026
-    - objeto: "PE 90043/2025\r\n\r\nITEM 20\tCOPO DESCARTÁVEL, MATERIAL PLÁSTICO OXIBIODEGRÁVEL"
-      fornecedor: POA DISTRIBUIDORA DE MATERIAIS DE LIMPEZA E GENEROS ALIMENTICIOS LTDA
-      cnpj_fornecedor: 05804684000106
-      valor: 128.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000764/2026
-    - objeto: "PE 980014/2026\r\n\r\nITEM 34\tPADRÃO DE TURBIDEZ, TIPO ESCALA DE MCFARLAND, ESCA"
-      fornecedor: BIOSAVE-DIAGNOSTICA LTDA
-      cnpj_fornecedor: '10919350000100'
-      valor: 329.7
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000765/2026
-    - objeto: "PE 90004/2026\r\n\r\nITEM 14\tMATERIAL FISIOTERAPIA, TIPO BANCO DE WELLS, MATERI"
-      fornecedor: LICITAFISIO COMERCIO DE PRODUTOS MEDICOS E HOSPITALARES LTDA
-      cnpj_fornecedor: '43235370000110'
-      valor: 894.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000766/2026
-    - objeto: "PE 90014/2026\r\n\r\nITEM 38\tCORANTE, TIPO CONJUNTO REAGENTE PARA COLORAÇÃO\r\nITEM 39\tCORANTE, TIPO LUGOL FORTE, CARACTERÍSTICAS ADICION\
-        \ \r\nITEM 40\tÓLEO DE "
-      fornecedor: PROC9 INDUSTRIA QUIMICA LTDA
-      cnpj_fornecedor: 07944100000115
-      valor: 755.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000767/2026
-    - objeto: "PE 90031/2025\r\n\r\nITEM 07\tCAIXA ACÚSTICA, TIPO AMPLIFICADA, POTÊNCIA 500 WRM"
-      fornecedor: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
-      cnpj_fornecedor: 01682745000140
-      valor: 1246.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000768/2026
-    - objeto: "PE 90043/2025\r\n\r\nITEM 18\tGUARDANAPO DE PAPEL, MATERIAL CELULOSE, LARGURA 24"
-      fornecedor: EF INDUSTRIA DE PAPEIS LTDA
-      cnpj_fornecedor: '57142749000190'
-      valor: 111.5
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000769/2026
-    - objeto: "PE 90031/2025\r\n\r\nITEM 03\tCAIXA ACÚSTICA, POTÊNCIA 1500 W, TAMANHO ALTO-FALA"
-      fornecedor: NANETSHOP COMERCIO AUDIOVISUAL LTDA
-      cnpj_fornecedor: '52823703000113'
-      valor: 2099.72
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000770/2026
-    - objeto: "PE 90031/2025\r\n\r\nITEM 07\tCAIXA ACÚSTICA, TIPO AMPLIFICADA, POTÊNCIA 500 WRM"
-      fornecedor: ISALTEC COMERCIO DE INSTRUMENTOS DE MEDICAO LTDA
-      cnpj_fornecedor: 01682745000140
-      valor: 3738.0
-      assinado: '2026-11-06'
-      vigencia_fim: '2026-12-31'
-      id: 09341233000122-2-000771/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-triangulo-mineiro:
     nome: Instituto Federal de Educação, Ciência e Tecnologia do Triângulo Mineiro
     contratos: 57
@@ -38777,8 +38777,8 @@ orgaos:
       id: 27136980000100-2-000048/2026
   br-instituto-federal-de-educacao-ciencia-e-tecnologia-farroupilha:
     nome: Instituto Federal de Educação, Ciência e Tecnologia Farroupilha
-    contratos: 457
-    valor: 5642650.34
+    contratos: 458
+    valor: 5649930.34
     fornecedores_top:
     - nome: CENTRAL NORTE SERVICOS TERCEIRIZADOS LTDA
       n: 1
@@ -54987,58 +54987,62 @@ cnpj_no:
   '95591764000105': br-universidade-federal-de-santa-maria
 nao_casados:
 - orgao: CONSELHO REG DOS REPRESENTANTES COMERCIAIS NO EST DE GO
-  n: 6
-- orgao: CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 4
+  n: 15
+- orgao: CONSELHO REGIONAL DE ENFERMAGEM DO RIO GRANDE DO SUL
   n: 3
-- orgao: CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 4 REGIAO
+- orgao: CONSELHO REGIONAL DE QUIMICA IV REGIAO
   n: 3
-- orgao: CONSELHO FEDERAL DE ODONTOLOGIA
-  n: 3
-- orgao: TRIBUNAL REGIONAL ELEITORAL DO PARANA
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE EM PERNAMBUCO
   n: 2
-- orgao: CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE GOIAS
-  n: 2
-- orgao: CONSELHO REGIONAL DOS REPRESENTANTES COMERCIAIS NO ESTADO DO
-  n: 1
-- orgao: CONSELHO REGIONAL DE EDUCACAO FISICA  DA 15A REGIAO - CREF15
-  n: 1
-- orgao: CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DA BAHIA
-  n: 1
 - orgao: CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE SANTA CATARIN
-  n: 1
-- orgao: CONSELHO REGIONAL DE FARMACIA DE SANTA CATARINA
-  n: 1
-- orgao: CONSELHO REGIONAL DE MEDICINA DO MARANHAO
-  n: 1
-- orgao: CONSELHO REGIONAL DE ADMINISTRACAO DO PARANA
-  n: 1
-- orgao: CONSELHO REGIONAL DE FISIOTERAPIA E TERAPIA OCUPACIONAL DA 1
-  n: 1
-- orgao: CONSELHO FEDERAL DOS TECNICOS INDUSTRIAIS
+  n: 2
+- orgao: CONSELHO REGIONAL DE ENFERMAGEM DO RIO DE JANEIRO
+  n: 2
+- orgao: CONSELHO DE ARQUITETURA E URBANISMO DO RIO GRANDE DO SUL
+  n: 2
+- orgao: CONSELHO DE ARQUITETURA E URBANISMO DE SAO PAULO (CAU-SP)
+  n: 2
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE DE MINAS GERAIS
+  n: 2
+- orgao: CONSELHO REGIONAL DE ODONTOLOGIA DE GOIAS
+  n: 2
+- orgao: CONSELHO REGIONAL DE ODONTOLOGIA DE RORAIMA
+  n: 2
+- orgao: CONSELHO REGIONAL DE ENGENHARIA E AGRONOMIA DE MINAS GERAIS
   n: 1
 - orgao: CONSELHO REGIONAL DE MEDICINA DO ESTADO DO RN
   n: 1
-- orgao: CONSELHO REGIONAL DE CONTABILIDADE DE MINAS GERAIS
+- orgao: CONSELHO REGIONAL DE CONTABILIDADE DO ESTADO DA BAHIA
+  n: 1
+- orgao: 'CONSELHO REGIONAL DOS TECNICOS INDUSTRIAIS DO ESTADO DE SAO '
+  n: 1
+- orgao: CONSELHO REG DE CONTABILIDADE DO RIO GRANDE DO SUL
+  n: 1
+- orgao: CONSELHO REGIONAL DE MEDICINA DO MARANHAO
+  n: 1
+- orgao: CONSELHO REGIONAL DE ADMINISTRACAO DO CEARA
+  n: 1
+- orgao: CONSELHO REGIONAL DE FARMÁCIA - AP
+  n: 1
+- orgao: CONSELHO REGIONAL DE NUTRICIONISTAS DA 7 REGIAO
+  n: 1
+- orgao: CONSELHO REGIONAL DOS CORRETORES DE IMOVEIS 4 REGIAO
+  n: 1
+- orgao: CONSELHO REGIONAL DE MEDICINA VETERINARIA DO ESTADO DO PARA
+  n: 1
+- orgao: CONSELHO REGIONAL DE ADMINISTRACAO DO RIO GRANDE DO SUL (CRA
+  n: 1
+- orgao: CONSELHO REGIONAL DE NUTRICIONISTAS DA 4 REGIAO
+  n: 1
+- orgao: CONSELHO REG DE FISIOTERAPIA E TERAPIA OCUPACIONAL 5 RE
   n: 1
 - orgao: CONSELHO REGIONAL DE PSICOLOGIA DA 6 REGIAO - CRP-06
   n: 1
-- orgao: CONSELHO REGIONAL DE ADMINISTRACAO DE SAO PAULO
+- orgao: CONSELHO REGIONAL DE MEDICINA DO EST DO ESPIRITO SANTO
   n: 1
-- orgao: CONSELHO REGIONAL DE FARMACIA DO ESTADO DE SAO PAULO
+- orgao: CONSELHO REGIONAL DE ADMINISTRACAO DE SERGIPE
   n: 1
-- orgao: 'CONSELHO REGIONAL DOS TECNICOS INDUSTRIAIS DO RIO GRANDE DO '
+- orgao: CONSELHO REGIONAL DE BIOLOGIA - 1A. REGIAO - (SP,MT,MS)
   n: 1
-- orgao: CONSELHO REGIONAL DE CONTABILIDADE DO CEARA
-  n: 1
-- orgao: CONSELHO FEDERAL DE FARMACIA
-  n: 1
-- orgao: CONSELHO REGIONAL DE CONTABILIDADE EM PERNAMBUCO
-  n: 1
-- orgao: FUNDO CONSTITUCIONAL DO DISTRITO FEDERAL - FCDF
-  n: 1
-- orgao: CONSELHO DE ARQUITETURA E URBANISMO DO ESTADO DE MINAS GERAI
-  n: 1
-- orgao: CONSELHO REGIONAL DE CONTABILIDADE DE TOCANTINS
-  n: 1
-- orgao: CONSELHO REGIONAL DE MEDICINA VETERINARIA DO EST DE SP
+- orgao: CONSELHO FEDERAL DE ODONTOLOGIA
   n: 1
