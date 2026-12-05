@@ -1,5 +1,5 @@
 # GERADO por etl/recebidos.py. Não edite à mão.
-generated_at: '2026-12-04'
+generated_at: '2026-12-05'
 fonte: https://eagendas.cgu.gov.br (rotas públicas /pesquisa/orgaos, /pesquisa/agentes-publicos-obrigados-por-orgao e /?filtro_servidor=...)
 agenda_lida_em: '2026-11-29'
 janela_dias: 90
@@ -21,11 +21,11 @@ por_classe:
     entidades: 36
     encontros: 89
   nao_classificado:
-    entidades: 1311
-    encontros: 2683
+    entidades: 1310
+    encontros: 2681
   orgao_federal:
-    entidades: 846
-    encontros: 21243
+    entidades: 847
+    encontros: 21245
   publico_outro:
     entidades: 599
     encontros: 1416
@@ -10607,8 +10607,8 @@ entidades:
     via: marca
   MJ - MINIST. DA JUSTICA E SEGURANCA PUBLICA:
     classe: orgao_federal
-    via: resto
-    'no': br-ministerio-da-justica-e-seguranca-publica
+    via: sigla
+    'no': br-ministerio-da-justica
   MJSP - Ministério da Justiça e Segurança Pública:
     classe: orgao_federal
     via: sigla
@@ -11045,8 +11045,9 @@ entidades:
     via: nome
     'no': br-ministerio-da-justica-e-seguranca-publica
   'Ministério da Justiça:':
-    classe: nao_classificado
-    via: null
+    classe: orgao_federal
+    via: nome
+    'no': br-ministerio-da-justica
   Ministério da Pesca e Aquicultura:
     classe: orgao_federal
     via: nome

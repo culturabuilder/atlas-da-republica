@@ -1,14 +1,14 @@
 # GERADO por etl/pep.py. Não edite à mão.
-generated_at: '2026-12-04'
+generated_at: '2026-12-05'
 fonte: Portal da Transparência, cadastro de Pessoas Expostas Politicamente (/api-de-dados/peps)
 nota: 'Data de início e fim de exercício de quem ocupa função de poder no Executivo federal. A data só é aceita quando o órgão do registro no
   PEP casa com o órgão do cargo no Atlas: o nome sozinho não basta, porque homônimo existe e a data entraria no cargo errado. O que não casa fica
   em ''recusados'', para conferência humana, e não é usado.'
 resumo:
-  consultados_nesta_rodada: 0
+  consultados_nesta_rodada: 2
   posses_conhecidas: 40
   novas_nesta_rodada: 0
-  recusados: 0
+  recusados: 1
   ja_sairam_segundo_o_pep: 0
   sem_registro: 116
 posses:
@@ -253,7 +253,13 @@ posses:
     orgao_pep: AGENCIA NACIONAL DE TELECOMUNICACOES
     em: '2026-10-14'
 ja_sairam: []
-recusados: []
+recusados:
+- pessoa: br-p-wagner-caetano-alves-de-oliveira
+  nome: Wagner Caetano Alves de Oliveira
+  cargo: br-secretaria-nacional-de-relacoes-politico-sociais-secretario
+  pep_orgao: PRESIDENCIA DA REPUBLICA
+  pep_funcao: SECRETARIO
+  motivo: órgão do PEP não é o órgão do cargo no Atlas
 sem_registro:
   br-p-adriana-pionttkovsky-barcellos: '2026-11-28'
   br-p-aguimar-martins-peixoto: '2026-11-28'
@@ -277,7 +283,7 @@ sem_registro:
   br-p-dou-alessandro-facure-neves-de-salles-soares: '2026-10-14'
   br-p-dou-augusto-cesar-gadelha-vieira: '2026-11-28'
   br-p-dou-deyvesson-gusmao: '2026-11-28'
-  br-p-dou-erick-peixoto-alves: '2026-10-21'
+  br-p-dou-erick-peixoto-alves: '2026-12-05'
   br-p-dou-fernando-marcondes-de-araujo-leao: '2026-11-28'
   br-p-dou-francisco-rondinelli-junior: '2026-11-28'
   br-p-dou-glaucio-araujo-de-oliveira: '2026-11-28'
@@ -363,7 +369,7 @@ sem_registro:
   br-p-victor-barbosa-saraiva: '2026-11-28'
   br-p-vitoria-genuino-de-morais-silva: '2026-10-21'
   br-p-viviane-esse: '2026-11-28'
-  br-p-wagner-caetano-alves-de-oliveira: '2026-10-21'
+  br-p-wagner-caetano-alves-de-oliveira: '2026-12-05'
   br-p-washington-rocha-triani: '2026-11-28'
   br-p-wolnei-wolff-barreiros: '2026-11-28'
   br-p-wp-antonia-pellegrino: '2026-11-28'
