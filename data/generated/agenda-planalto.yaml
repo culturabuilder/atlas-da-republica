@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-05'
+generated_at: '2026-12-06'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-07'
+janela_inicio: '2026-09-08'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,14 +11,14 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 188
-    dias_com_agenda: 52
+    compromissos_90d: 183
+    dias_com_agenda: 51
     por_tipo:
       audiencia: 56
-      evento: 53
-      viagem: 51
+      evento: 50
+      viagem: 50
       reuniao: 22
-      outro: 6
+      outro: 5
     entidades_top:
     - nome: Oswaldo Malatesta (Chefe do Gabinete Pessoal do Presidente da República)
       n: 13
@@ -47,8 +47,6 @@ people:
       n: 29
     - nome: Base Aérea de Brasília
       n: 21
-    - nome: Esplanada dos Ministérios, Brasília
-      n: 5
     - nome: Aeroporto de Congonhas
       n: 4
     - nome: Estrada da Produção – Montes Claros (MG)
@@ -61,6 +59,8 @@ people:
       n: 3
     - nome: Centro de Convenções Internacional das Filipinas
       n: 3
+    - nome: Aeroporto Internacional de Teresina
+      n: 2
     ultimo: '2026-12-04'
     recentes:
     - data: '2026-12-04'
@@ -113,22 +113,6 @@ people:
       participantes: []
     dias_nao_lidos: 0
     dias:
-      presidente/2026-09-07:
-      - hora: 09:00
-        titulo: Chegada à Tribuna Presidencial
-        local: Esplanada dos Ministérios, Brasília
-      - hora: 09:05
-        titulo: Execução do Hino Nacional e do Hino da Independência
-        local: Esplanada dos Ministérios, Brasília
-      - hora: 09:10
-        titulo: Permissão presidencial para o início do Desfile
-        local: Esplanada dos Ministérios, Brasília
-      - hora: 09:15
-        titulo: Desfile Cívico-Militar de 7 de Setembro
-        local: Esplanada dos Ministérios, Brasília
-      - hora: '11:00'
-        titulo: Encerramento do Desfile de 7 de Setembro
-        local: Esplanada dos Ministérios, Brasília
       presidente/2026-09-08:
       - hora: '10:30'
         titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
@@ -785,6 +769,7 @@ people:
         titulo: Chegada a São Paulo
         local: Aeroporto de Congonhas – São Paulo
       presidente/2026-12-05: []
+      presidente/2026-12-06: []
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -792,10 +777,10 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 36
-    dias_com_agenda: 26
+    compromissos_90d: 35
+    dias_com_agenda: 25
     por_tipo:
-      evento: 15
+      evento: 14
       audiencia: 11
       viagem: 4
       reuniao: 4
@@ -820,8 +805,6 @@ people:
       n: 8
     - nome: São Paulo/SP
       n: 2
-    - nome: Esplanada dos Ministérios, Brasília/DF
-      n: 1
     - nome: Registro/SP
       n: 1
     - nome: Esplanada dos Ministérios, Bloco D
@@ -890,11 +873,6 @@ people:
         entidade: Secretário de Relações Internacionais do Governo do Distrito Federal
     dias_nao_lidos: 0
     dias:
-      vice/2026-09-07:
-      - hora: 09:00
-        titulo: Desfile Cívico-Militar de 7 de Setembro
-        local: Esplanada dos Ministérios, Brasília/DF
-      vice/2026-09-07-b1: []
       vice/2026-09-08:
       - hora: '15:00'
         titulo: Cerimônia de demarcação de Unidades de Conservação, em alusão ao Dia da Amazônia
@@ -1180,6 +1158,8 @@ people:
       vice/2026-12-04-b1: []
       vice/2026-12-05: []
       vice/2026-12-05-b1: []
+      vice/2026-12-06: []
+      vice/2026-12-06-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 188 compromissos em 52 dias (0 dias não lidos)'
-- 'br-p-geraldo-alckmin: 36 compromissos em 26 dias (0 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 183 compromissos em 51 dias (0 dias não lidos)'
+- 'br-p-geraldo-alckmin: 35 compromissos em 25 dias (0 dias não lidos)'

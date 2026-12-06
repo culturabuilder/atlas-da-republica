@@ -1,16 +1,16 @@
 # GERADO por etl/falabr.py. Não edite à mão.
-generated_at: '2026-12-05'
+generated_at: '2026-12-06'
 ano: 2026
 fonte: Fala.BR (Lei 12.527/2011), dados abertos da Controladoria-Geral da União
 nota: 'Pedidos de acesso à informação de esfera federal registrados no ano. A taxa de negativa olha só os pedidos que o órgão decidiu sobre informação que
   lhe cabia: ''informação inexistente'' e ''não tem competência'' são contados à parte, porque somá-los inflaria a opacidade de quem apenas recebeu pedido
   endereçado errado. Recurso é atribuído ao órgão reclamado, não a quem julga. Taxa só é calculada com 20 decisões ou mais.'
 resumo:
-  pedidos: 77137
+  pedidos: 77143
   orgaos: 321
   orgaos_casados: 288
-  recursos: 10335
-  decididos: 69344
+  recursos: 10336
+  decididos: 69350
   pct_negado_ou_parcial_geral: 20.0
   orgaos_com_taxa: 278
 mais_negam:
@@ -73,7 +73,7 @@ mais_negam:
   pedidos: 268
   decididos: 247
   pct_negado_ou_parcial: 43.7
-  recursos: 92
+  recursos: 93
 - orgao: INCRA – Instituto Nacional de Colonização e Reforma Agrária
   node: br-incra
   pedidos: 74
@@ -171,28 +171,28 @@ orgaos:
       n: 127
   PETROBRAS – Petróleo Brasileiro S.A.:
     node: br-petrobras
-    pedidos: 3089
-    concedido: 2125
+    pedidos: 3092
+    concedido: 2126
     negado: 725
-    parcial: 130
+    parcial: 132
     inexistente: 26
     sem_competencia: 10
     fora_da_lai: 22
     duplicada: 51
     outra: 0
-    prorrogados: 571
+    prorrogados: 573
     recursos: 337
-    decididos: 2980
+    decididos: 2983
     pct_negado_ou_parcial: 28.7
     pct_prorrogado: 18.5
     motivos_top:
     - motivo: "\0"
-      n: 3088
+      n: 3091
     - motivo: 1) Lei nª 12.527/2011 - LAI art. 31 - impossibilitada por se tratar de
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 2698
+      n: 2701
     - assunto: Cadastros e Documentação
       n: 85
     - assunto: Petróleo, Gás e Biocombustíveis
@@ -1711,8 +1711,8 @@ orgaos:
       n: 7
   IFPB – Instituto Federal de Educação, Ciência e Tecnologia da Paraíba:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-da-paraiba
-    pedidos: 315
-    concedido: 276
+    pedidos: 316
+    concedido: 277
     negado: 12
     parcial: 7
     inexistente: 2
@@ -1720,14 +1720,14 @@ orgaos:
     fora_da_lai: 10
     duplicada: 0
     outra: 0
-    prorrogados: 73
+    prorrogados: 74
     recursos: 50
-    decididos: 295
+    decididos: 296
     pct_negado_ou_parcial: 6.4
-    pct_prorrogado: 23.2
+    pct_prorrogado: 23.4
     motivos_top:
     - motivo: "\0"
-      n: 315
+      n: 316
     assuntos_top:
     - assunto: Gestão de Pessoas
       n: 97
@@ -1959,7 +1959,7 @@ orgaos:
     duplicada: 6
     outra: 0
     prorrogados: 135
-    recursos: 92
+    recursos: 93
     decididos: 247
     pct_negado_ou_parcial: 43.7
     pct_prorrogado: 50.4
@@ -2065,6 +2065,34 @@ orgaos:
       n: 4
     - assunto: Compras públicas
       n: 3
+  UFMA – Fundação Universidade Federal do Maranhão:
+    node: br-fundacao-universidade-federal-do-maranhao
+    pedidos: 244
+    concedido: 233
+    negado: 3
+    parcial: 1
+    inexistente: 1
+    sem_competencia: 0
+    fora_da_lai: 0
+    duplicada: 6
+    outra: 0
+    prorrogados: 74
+    recursos: 27
+    decididos: 237
+    pct_negado_ou_parcial: 1.7
+    pct_prorrogado: 30.3
+    motivos_top:
+    - motivo: "\0"
+      n: 244
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 181
+    - assunto: Concursos e processos seletivos
+      n: 22
+    - assunto: Educação Superior
+      n: 9
+    - assunto: Gestão Pública
+      n: 8
   ANATEL – Agência Nacional de Telecomunicações:
     node: br-anatel
     pedidos: 244
@@ -2125,34 +2153,6 @@ orgaos:
       n: 16
     - assunto: Ações Afirmativas
       n: 14
-  UFMA – Fundação Universidade Federal do Maranhão:
-    node: br-fundacao-universidade-federal-do-maranhao
-    pedidos: 242
-    concedido: 231
-    negado: 3
-    parcial: 1
-    inexistente: 1
-    sem_competencia: 0
-    fora_da_lai: 0
-    duplicada: 6
-    outra: 0
-    prorrogados: 72
-    recursos: 27
-    decididos: 235
-    pct_negado_ou_parcial: 1.7
-    pct_prorrogado: 29.8
-    motivos_top:
-    - motivo: "\0"
-      n: 242
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 179
-    - assunto: Concursos e processos seletivos
-      n: 22
-    - assunto: Educação Superior
-      n: 9
-    - assunto: Gestão Pública
-      n: 8
   UFPE – Universidade Federal de Pernambuco:
     node: br-universidade-federal-de-pernambuco
     pedidos: 242
