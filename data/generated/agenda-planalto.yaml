@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-06'
+generated_at: '2026-12-07'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-08'
+janela_inicio: '2026-09-09'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,12 +11,12 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 183
+    compromissos_90d: 181
     dias_com_agenda: 51
     por_tipo:
-      audiencia: 56
-      evento: 50
+      audiencia: 55
       viagem: 50
+      evento: 49
       reuniao: 22
       outro: 5
     entidades_top:
@@ -28,8 +28,6 @@ people:
       n: 7
     - nome: Sidônio Palmeira (Ministro da Secretaria de Comunicação Social da Presidência da Repúbli)
       n: 5
-    - nome: Dario Durigan (Ministro da Fazenda)
-      n: 1
     - nome: Mauro Vieira (Ministro das Relações Exteriores)
       n: 1
     - nome: José Mucio (Ministro da Defesa)
@@ -40,11 +38,13 @@ people:
       n: 1
     - nome: Senador Cleitinho (Governador eleito de Minas Gerais)
       n: 1
+    - nome: Leonardo Barchini (Ministro da Educação)
+      n: 1
     locais_top:
     - nome: Palácio da Alvorada
-      n: 42
+      n: 44
     - nome: Palácio do Planalto
-      n: 29
+      n: 25
     - nome: Base Aérea de Brasília
       n: 21
     - nome: Aeroporto de Congonhas
@@ -61,8 +61,32 @@ people:
       n: 3
     - nome: Aeroporto Internacional de Teresina
       n: 2
-    ultimo: '2026-12-04'
+    ultimo: '2026-12-07'
     recentes:
+    - data: '2026-12-07'
+      hora: '15:00'
+      titulo: Ministra da Casa Civil, Miriam Belchior
+      tipo: audiencia
+      local: Palácio da Alvorada
+      participantes:
+      - nome: Miriam Belchior
+        entidade: Ministra da Casa Civil
+    - data: '2026-12-07'
+      hora: '14:40'
+      titulo: Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick
+      tipo: audiencia
+      local: Palácio da Alvorada
+      participantes:
+      - nome: Marcelo Weick
+        entidade: Secretário Especial para Assuntos Jurídicos da Casa Civil
+    - data: '2026-12-07'
+      hora: '10:00'
+      titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
+      tipo: audiencia
+      local: Palácio da Alvorada
+      participantes:
+      - nome: Oswaldo Malatesta
+        entidade: Chefe do Gabinete Pessoal do Presidente da República
     - data: '2026-12-04'
       hora: '19:00'
       titulo: Chegada a São Paulo
@@ -93,42 +117,8 @@ people:
       tipo: evento
       local: Salón de los Plenarios
       participantes: []
-    - data: '2026-12-04'
-      hora: '10:00'
-      titulo: Fotografias oficiais dos Presidentes do Mercosul, Países Associados e Convidados Especiais
-      tipo: evento
-      local: Edifício Mercosul
-      participantes: []
-    - data: '2026-12-04'
-      hora: 09:00
-      titulo: Reunião bilateral com o Presidente da República do Paraguai, Pedro Alliana
-      tipo: reuniao
-      local: local de hospedagem
-      participantes: []
-    - data: '2026-12-03'
-      hora: '21:00'
-      titulo: Chegada a Montevidéu
-      tipo: viagem
-      local: Base Aérea nº 1 de Montevidéu, Aeroporto Internacional de Carrasco
-      participantes: []
     dias_nao_lidos: 0
     dias:
-      presidente/2026-09-08:
-      - hora: '10:30'
-        titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
-        local: Palácio da Alvorada
-      - hora: '14:40'
-        titulo: Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick
-        local: Palácio do Planalto
-      - hora: '15:00'
-        titulo: Cerimônia de demarcação de Unidades de Conservação, em alusão ao Dia da Amazônia
-        local: Palácio do Planalto
-      - hora: '16:30'
-        titulo: Ministro da Fazenda, Dario Durigan
-        local: Palácio do Planalto
-      - hora: '17:30'
-        titulo: Ministra da Casa Civil, Miriam Belchior
-        local: Palácio do Planalto
       presidente/2026-09-09:
       - hora: '12:00'
         titulo: Partida para Teresina
@@ -770,6 +760,16 @@ people:
         local: Aeroporto de Congonhas – São Paulo
       presidente/2026-12-05: []
       presidente/2026-12-06: []
+      presidente/2026-12-07:
+      - hora: '10:00'
+        titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
+        local: Palácio da Alvorada
+      - hora: '14:40'
+        titulo: Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick
+        local: Palácio da Alvorada
+      - hora: '15:00'
+        titulo: Ministra da Casa Civil, Miriam Belchior
+        local: Palácio da Alvorada
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -777,17 +777,17 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 35
+    compromissos_90d: 36
     dias_com_agenda: 25
     por_tipo:
-      evento: 14
-      audiencia: 11
+      evento: 13
+      audiencia: 13
       viagem: 4
       reuniao: 4
       outro: 2
     entidades_top:
     - nome: Sidônio Palmeira (Ministro-Chefe da Secretaria de Comunicação Social - SECOM)
-      n: 2
+      n: 3
     - nome: André Passos (Presidente da Associação Brasileira da Indústria Química - Abiquim)
       n: 1
     - nome: Ricardo Alban (Presidente da Confederação Nacional da Indústria - CNI)
@@ -797,10 +797,10 @@ people:
     - nome: Wellington César Lima e Silva (Ministro de Estado da Justiça e Segurança Pública)
       n: 1
     locais_top:
-    - nome: Palácio do Planalto
-      n: 10
     - nome: Palácio do Planalto, Anexo II
-      n: 10
+      n: 12
+    - nome: Palácio do Planalto
+      n: 9
     - nome: Brasília/DF
       n: 8
     - nome: São Paulo/SP
@@ -815,8 +815,22 @@ people:
       n: 1
     - nome: Guaratinguetá/SP
       n: 1
-    ultimo: '2026-12-03'
+    ultimo: '2026-12-07'
     recentes:
+    - data: '2026-12-07'
+      hora: '18:30'
+      titulo: Deputado Federal Eleito Pedro Roussef - PT/MG
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes: []
+    - data: '2026-12-07'
+      hora: '16:30'
+      titulo: Sidônio Palmeira, Ministro de Estado da Secretaria de Comunicação Social da Presidência da República
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: Sidônio Palmeira
+        entidade: Ministro de Estado da Secretaria de Comunicação Social da Presidência da República
     - data: '2026-12-03'
       hora: '12:00'
       titulo: Senador Randolfe Rodrigues – PT/AP
@@ -857,27 +871,8 @@ people:
       tipo: evento
       local: Brasília/DF
       participantes: []
-    - data: '2026-11-25'
-      hora: 09:00
-      titulo: 'Abertura do evento "Cooperar para Exportar: Qualificar, Crescer e Exportar"'
-      tipo: evento
-      local: Brasília/DF
-      participantes: []
-    - data: '2026-11-24'
-      hora: '10:30'
-      titulo: Paco Britto, Secretário de Relações Internacionais do Governo do Distrito Federal
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes:
-      - nome: Paco Britto
-        entidade: Secretário de Relações Internacionais do Governo do Distrito Federal
     dias_nao_lidos: 0
     dias:
-      vice/2026-09-08:
-      - hora: '15:00'
-        titulo: Cerimônia de demarcação de Unidades de Conservação, em alusão ao Dia da Amazônia
-        local: Palácio do Planalto
-      vice/2026-09-08-b1: []
       vice/2026-09-09: []
       vice/2026-09-09-b1: []
       vice/2026-09-10:
@@ -1160,6 +1155,14 @@ people:
       vice/2026-12-05-b1: []
       vice/2026-12-06: []
       vice/2026-12-06-b1: []
+      vice/2026-12-07:
+      - hora: '16:30'
+        titulo: Sidônio Palmeira, Ministro de Estado da Secretaria de Comunicação Social da Presidência da República
+        local: Palácio do Planalto, Anexo II
+      - hora: '18:30'
+        titulo: Deputado Federal Eleito Pedro Roussef - PT/MG
+        local: Palácio do Planalto, Anexo II
+      vice/2026-12-07-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 183 compromissos em 51 dias (0 dias não lidos)'
-- 'br-p-geraldo-alckmin: 35 compromissos em 25 dias (0 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 181 compromissos em 51 dias (0 dias não lidos)'
+- 'br-p-geraldo-alckmin: 36 compromissos em 25 dias (0 dias não lidos)'

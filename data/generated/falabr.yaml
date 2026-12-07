@@ -1,16 +1,16 @@
 # GERADO por etl/falabr.py. Não edite à mão.
-generated_at: '2026-12-06'
+generated_at: '2026-12-07'
 ano: 2026
 fonte: Fala.BR (Lei 12.527/2011), dados abertos da Controladoria-Geral da União
 nota: 'Pedidos de acesso à informação de esfera federal registrados no ano. A taxa de negativa olha só os pedidos que o órgão decidiu sobre informação que
   lhe cabia: ''informação inexistente'' e ''não tem competência'' são contados à parte, porque somá-los inflaria a opacidade de quem apenas recebeu pedido
   endereçado errado. Recurso é atribuído ao órgão reclamado, não a quem julga. Taxa só é calculada com 20 decisões ou mais.'
 resumo:
-  pedidos: 77143
+  pedidos: 77153
   orgaos: 321
   orgaos_casados: 288
-  recursos: 10336
-  decididos: 69350
+  recursos: 10337
+  decididos: 69360
   pct_negado_ou_parcial_geral: 20.0
   orgaos_com_taxa: 278
 mais_negam:
@@ -171,8 +171,8 @@ orgaos:
       n: 127
   PETROBRAS – Petróleo Brasileiro S.A.:
     node: br-petrobras
-    pedidos: 3092
-    concedido: 2126
+    pedidos: 3098
+    concedido: 2132
     negado: 725
     parcial: 132
     inexistente: 26
@@ -182,17 +182,17 @@ orgaos:
     outra: 0
     prorrogados: 573
     recursos: 337
-    decididos: 2983
+    decididos: 2989
     pct_negado_ou_parcial: 28.7
     pct_prorrogado: 18.5
     motivos_top:
     - motivo: "\0"
-      n: 3091
+      n: 3097
     - motivo: 1) Lei nª 12.527/2011 - LAI art. 31 - impossibilitada por se tratar de
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 2701
+      n: 2707
     - assunto: Cadastros e Documentação
       n: 85
     - assunto: Petróleo, Gás e Biocombustíveis
@@ -3641,6 +3641,34 @@ orgaos:
       n: 22
     - assunto: Gestão Pública
       n: 13
+  UFVJM – Universidade Federal dos Vales do Jequitinhonha e Mucuri:
+    node: br-universidade-federal-dos-vales-do-jequitinhonha-e-mucuri
+    pedidos: 144
+    concedido: 118
+    negado: 6
+    parcial: 9
+    inexistente: 8
+    sem_competencia: 0
+    fora_da_lai: 3
+    duplicada: 0
+    outra: 0
+    prorrogados: 47
+    recursos: 35
+    decididos: 133
+    pct_negado_ou_parcial: 11.3
+    pct_prorrogado: 32.6
+    motivos_top:
+    - motivo: "\0"
+      n: 144
+    assuntos_top:
+    - assunto: Atendimento ao público
+      n: 23
+    - assunto: Concursos e processos seletivos
+      n: 21
+    - assunto: Transparência e acesso à informação
+      n: 20
+    - assunto: Gestão de Pessoas
+      n: 13
   UNIVASF – Fundação Universidade Federal do Vale do São Francisco:
     node: br-fundacao-universidade-federal-do-vale-do-sao-francisco
     pedidos: 143
@@ -3725,34 +3753,6 @@ orgaos:
       n: 19
     - assunto: Gestão Pública
       n: 12
-  UFVJM – Universidade Federal dos Vales do Jequitinhonha e Mucuri:
-    node: br-universidade-federal-dos-vales-do-jequitinhonha-e-mucuri
-    pedidos: 142
-    concedido: 116
-    negado: 6
-    parcial: 9
-    inexistente: 8
-    sem_competencia: 0
-    fora_da_lai: 3
-    duplicada: 0
-    outra: 0
-    prorrogados: 47
-    recursos: 34
-    decididos: 131
-    pct_negado_ou_parcial: 11.5
-    pct_prorrogado: 33.1
-    motivos_top:
-    - motivo: "\0"
-      n: 142
-    assuntos_top:
-    - assunto: Atendimento ao público
-      n: 23
-    - assunto: Transparência e acesso à informação
-      n: 20
-    - assunto: Concursos e processos seletivos
-      n: 19
-    - assunto: Gestão de Pessoas
-      n: 13
   CODEVASF – Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba:
     node: br-codevasf
     pedidos: 142
@@ -5306,6 +5306,34 @@ orgaos:
       n: 7
     - assunto: Informações processuais
       n: 5
+  UFNT - Universidade Federal do Norte do Tocantins:
+    node: br-universidade-federal-do-norte-do-tocantins
+    pedidos: 95
+    concedido: 85
+    negado: 0
+    parcial: 4
+    inexistente: 3
+    sem_competencia: 0
+    fora_da_lai: 3
+    duplicada: 0
+    outra: 0
+    prorrogados: 10
+    recursos: 9
+    decididos: 89
+    pct_negado_ou_parcial: 4.5
+    pct_prorrogado: 10.5
+    motivos_top:
+    - motivo: "\0"
+      n: 95
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 20
+    - assunto: Educação Superior
+      n: 14
+    - assunto: Ações Afirmativas
+      n: 12
+    - assunto: Gestão Pública
+      n: 9
   HNSC – Hospital Nossa Senhora da Conceição S.A.:
     node: br-grupo-hospitalar-conceicao-s-a
     pedidos: 94
@@ -5336,34 +5364,6 @@ orgaos:
       n: 17
     - assunto: Transparência e acesso à informação
       n: 7
-  UFNT - Universidade Federal do Norte do Tocantins:
-    node: br-universidade-federal-do-norte-do-tocantins
-    pedidos: 94
-    concedido: 84
-    negado: 0
-    parcial: 4
-    inexistente: 3
-    sem_competencia: 0
-    fora_da_lai: 3
-    duplicada: 0
-    outra: 0
-    prorrogados: 10
-    recursos: 9
-    decididos: 88
-    pct_negado_ou_parcial: 4.5
-    pct_prorrogado: 10.6
-    motivos_top:
-    - motivo: "\0"
-      n: 94
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 20
-    - assunto: Educação Superior
-      n: 14
-    - assunto: Ações Afirmativas
-      n: 12
-    - assunto: Gestão Pública
-      n: 9
   IPEA - Instituto de Pesquisa Econômica Aplicada:
     node: br-ipea
     pedidos: 94
@@ -8038,6 +8038,34 @@ orgaos:
       n: 3
     - assunto: Patrocínio
       n: 2
+  IFG – Instituto Federal de Educação, Ciência e Tecnologia de Goiás:
+    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-goias
+    pedidos: 27
+    concedido: 20
+    negado: 0
+    parcial: 2
+    inexistente: 5
+    sem_competencia: 0
+    fora_da_lai: 0
+    duplicada: 0
+    outra: 0
+    prorrogados: 0
+    recursos: 1
+    decididos: 22
+    pct_negado_ou_parcial: 9.1
+    pct_prorrogado: 0.0
+    motivos_top:
+    - motivo: "\0"
+      n: 27
+    assuntos_top:
+    - assunto: Concursos e processos seletivos
+      n: 5
+    - assunto: Transparência e acesso à informação
+      n: 4
+    - assunto: Gestão de Pessoas
+      n: 4
+    - assunto: Gestão Pública
+      n: 3
   IBRAM – Instituto Brasileiro de Museus:
     node: br-instituto-brasileiro-de-museus
     pedidos: 26
@@ -8093,34 +8121,6 @@ orgaos:
     - assunto: Benefícios e serviços
       n: 3
     - assunto: Atendimento ao público
-      n: 3
-  IFG – Instituto Federal de Educação, Ciência e Tecnologia de Goiás:
-    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-goias
-    pedidos: 26
-    concedido: 20
-    negado: 0
-    parcial: 1
-    inexistente: 5
-    sem_competencia: 0
-    fora_da_lai: 0
-    duplicada: 0
-    outra: 0
-    prorrogados: 0
-    recursos: 1
-    decididos: 21
-    pct_negado_ou_parcial: 4.8
-    pct_prorrogado: 0.0
-    motivos_top:
-    - motivo: "\0"
-      n: 26
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 4
-    - assunto: Concursos e processos seletivos
-      n: 4
-    - assunto: Gestão de Pessoas
-      n: 4
-    - assunto: Gestão Pública
       n: 3
   AEB – Agência Espacial Brasileira:
     node: br-agencia-espacial-brasileira

@@ -1,11 +1,11 @@
 # GERADO por etl/remuneracao.py. Não edite à mão.
-generated_at: '2026-12-06'
+generated_at: '2026-12-07'
 mes: '202609'
 mes_senado: '202611'
 fonte: Portal da Transparência, remuneração de servidores civis (SIAPE)
 fonte_senado: Senado Federal, folha de pagamento mensal (API administrativa de dados abertos)
 resumo:
-  ocupantes_no_grafo: 1211
+  ocupantes_no_grafo: 1210
   com_remuneracao: 496
   por_setor:
     executivo:
@@ -21,11 +21,11 @@ resumo:
       pct_antes: 13.3
       pct_depois: 13.3
     legislativo:
-      ocupantes: 594
+      ocupantes: 593
       antes: 0
       depois: 81
       pct_antes: 0.0
-      pct_depois: 13.6
+      pct_depois: 13.7
     judiciario:
       ocupantes: 109
       antes: 0
@@ -56,7 +56,7 @@ resumo:
       a entidade não aparece como órgão na folha do SIAPE (folha própria): 1
   parlamentares: 'Senado: folha mensal nominal do Senado Federal cobre 81 de 81 senadores (202611). Câmara: sem fonte nominal
     — o relatório consolidado da Câmara é pseudonimizado (''Deputado 11530'') e a consulta nominal só cobre servidores; o
-    subsídio do cargo vem de data/subsidios.yaml (513 deputados sem registro individual).'
+    subsídio do cargo vem de data/subsidios.yaml (512 deputados sem registro individual).'
   judiciario: 'sem fonte nominal aqui: o SIAPE não cobre o Judiciário nem o Ministério Público — cada tribunal e cada ramo
     do MPU publica a própria folha; o subsídio do cargo vem de data/subsidios.yaml'
   criterios:
@@ -16362,7 +16362,7 @@ nao_encontrados:
   cargo: Secretário de Política Econômica do Ministério da Fazenda
   setor: executivo
   motivo: vários servidores compatíveis no órgão (2) sem desempate
-- id: br-p-wp-edegar-pretto
+- id: br-p-wd-q19706370
   nome: Edegar Pretto
   cargo: Presidente da Conab
   setor: executivo
