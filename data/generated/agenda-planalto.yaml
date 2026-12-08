@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-07'
+generated_at: '2026-12-08'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-09'
+janela_inicio: '2026-09-10'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,19 +11,19 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 181
+    compromissos_90d: 176
     dias_com_agenda: 51
     por_tipo:
-      audiencia: 55
-      viagem: 50
-      evento: 49
+      audiencia: 57
+      evento: 46
+      viagem: 46
       reuniao: 22
       outro: 5
     entidades_top:
     - nome: Oswaldo Malatesta (Chefe do Gabinete Pessoal do Presidente da República)
-      n: 13
+      n: 14
     - nome: Miriam Belchior (Ministra da Casa Civil)
-      n: 11
+      n: 12
     - nome: Marcelo Weick (Secretário Especial para Assuntos Jurídicos da Casa Civil)
       n: 7
     - nome: Sidônio Palmeira (Ministro da Secretaria de Comunicação Social da Presidência da Repúbli)
@@ -42,11 +42,11 @@ people:
       n: 1
     locais_top:
     - nome: Palácio da Alvorada
-      n: 44
+      n: 46
     - nome: Palácio do Planalto
       n: 25
     - nome: Base Aérea de Brasília
-      n: 21
+      n: 19
     - nome: Aeroporto de Congonhas
       n: 4
     - nome: Estrada da Produção – Montes Claros (MG)
@@ -59,10 +59,26 @@ people:
       n: 3
     - nome: Centro de Convenções Internacional das Filipinas
       n: 3
-    - nome: Aeroporto Internacional de Teresina
+    - nome: Base Aérea de Canoas
       n: 2
-    ultimo: '2026-12-07'
+    ultimo: '2026-12-08'
     recentes:
+    - data: '2026-12-08'
+      hora: '15:00'
+      titulo: Ministra da Casa Civil, Miriam Belchior
+      tipo: audiencia
+      local: Palácio da Alvorada
+      participantes:
+      - nome: Miriam Belchior
+        entidade: Ministra da Casa Civil
+    - data: '2026-12-08'
+      hora: '10:00'
+      titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
+      tipo: audiencia
+      local: Palácio da Alvorada
+      participantes:
+      - nome: Oswaldo Malatesta
+        entidade: Chefe do Gabinete Pessoal do Presidente da República
     - data: '2026-12-07'
       hora: '15:00'
       titulo: Ministra da Casa Civil, Miriam Belchior
@@ -105,43 +121,8 @@ people:
       tipo: evento
       local: Prefeitura de Montevidéu, Esplanada do Palácio Municipal
       participantes: []
-    - data: '2026-12-04'
-      hora: '13:00'
-      titulo: Reunião com o Presidente da República Oriental do Uruguai, Yamandú Orsi
-      tipo: reuniao
-      local: Edifício Mercosul, Sala de Conferências
-      participantes: []
-    - data: '2026-12-04'
-      hora: '10:10'
-      titulo: Sessão Plenária da 69.ª Cúpula de Presidentes do Mercosul, Países Associados e Convidados Especiais
-      tipo: evento
-      local: Salón de los Plenarios
-      participantes: []
     dias_nao_lidos: 0
     dias:
-      presidente/2026-09-09:
-      - hora: '12:00'
-        titulo: Partida para Teresina
-        local: Base Aérea de Brasília
-      - hora: '13:50'
-        titulo: Chegada em Teresina
-        local: Aeroporto Internacional de Teresina
-      - hora: '14:30'
-        titulo: Visita ao Centro Estadual de Tempo Integral Profª. Júlia Nunes Alves
-        local: R. Gibraltar, s/n – Itararé, Teresina
-      - hora: '16:00'
-        titulo: Visita às obras de revitalização e modernização do VLT de Teresina
-        local: Estação Boa Esperança, Teresina
-      - hora: '17:00'
-        titulo: Intervenções sobre a visita às obras de revitalização e modernização do VLT e sobre as obras do contorno rodoviário
-          de Teresina
-        local: Estação Boa Esperança, Teresina
-      - hora: '21:10'
-        titulo: Partida para Brasília
-        local: Aeroporto Internacional de Teresina
-      - hora: '23:00'
-        titulo: Chegada a Brasília
-        local: Base Aérea de Brasília
       presidente/2026-09-10:
       - hora: '11:00'
         titulo: Sanção do PLV 13/2026, que trata das regras de tributação de remessas postais internacionais (taxa das blusinhas)
@@ -770,6 +751,13 @@ people:
       - hora: '15:00'
         titulo: Ministra da Casa Civil, Miriam Belchior
         local: Palácio da Alvorada
+      presidente/2026-12-08:
+      - hora: '10:00'
+        titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
+        local: Palácio da Alvorada
+      - hora: '15:00'
+        titulo: Ministra da Casa Civil, Miriam Belchior
+        local: Palácio da Alvorada
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -777,11 +765,11 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 36
-    dias_com_agenda: 25
+    compromissos_90d: 40
+    dias_com_agenda: 26
     por_tipo:
-      evento: 13
-      audiencia: 13
+      audiencia: 16
+      evento: 14
       viagem: 4
       reuniao: 4
       outro: 2
@@ -796,13 +784,19 @@ people:
       n: 1
     - nome: Wellington César Lima e Silva (Ministro de Estado da Justiça e Segurança Pública)
       n: 1
+    - nome: Antônio Fernando Souza Oliveira (Diretor-Geral da Polícia Rodoviária Federal)
+      n: 1
+    - nome: Ministro-Chefe do Gabinete de Segurança Institucional da Presidência da República (General Amaro)
+      n: 1
+    - nome: George Santoro (Ministro de Estado dos Transportes)
+      n: 1
     locais_top:
     - nome: Palácio do Planalto, Anexo II
-      n: 12
+      n: 15
     - nome: Palácio do Planalto
       n: 9
     - nome: Brasília/DF
-      n: 8
+      n: 9
     - nome: São Paulo/SP
       n: 2
     - nome: Registro/SP
@@ -815,8 +809,30 @@ people:
       n: 1
     - nome: Guaratinguetá/SP
       n: 1
-    ultimo: '2026-12-07'
+    ultimo: '2026-12-08'
     recentes:
+    - data: '2026-12-08'
+      hora: '16:30'
+      titulo: Cerimônia de Abertura da Entrega do Programa Portal Único de Comércio Exterior
+      tipo: evento
+      local: Brasília/DF
+      participantes: []
+    - data: '2026-12-08'
+      hora: '15:00'
+      titulo: George Santoro, Ministro de Estado dos Transportes
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: George Santoro
+        entidade: Ministro de Estado dos Transportes
+    - data: '2026-12-08'
+      hora: 09:00
+      titulo: General Amaro, Ministro-Chefe do Gabinete de Segurança Institucional da Presidência da República
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: Ministro-Chefe do Gabinete de Segurança Institucional da Presidência da República
+        entidade: General Amaro
     - data: '2026-12-07'
       hora: '18:30'
       titulo: Deputado Federal Eleito Pedro Roussef - PT/MG
@@ -831,6 +847,14 @@ people:
       participantes:
       - nome: Sidônio Palmeira
         entidade: Ministro de Estado da Secretaria de Comunicação Social da Presidência da República
+    - data: '2026-12-07'
+      hora: '14:00'
+      titulo: Antônio Fernando Souza Oliveira, Diretor-Geral da Polícia Rodoviária Federal
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: Antônio Fernando Souza Oliveira
+        entidade: Diretor-Geral da Polícia Rodoviária Federal
     - data: '2026-12-03'
       hora: '12:00'
       titulo: Senador Randolfe Rodrigues – PT/AP
@@ -843,38 +867,8 @@ people:
       tipo: outro
       local: Brasília/DF
       participantes: []
-    - data: '2026-12-02'
-      hora: '11:00'
-      titulo: Wellington César Lima e Silva, Ministro de Estado da Justiça e Segurança Pública
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes:
-      - nome: Wellington César Lima e Silva
-        entidade: Ministro de Estado da Justiça e Segurança Pública
-    - data: '2026-12-01'
-      hora: '11:00'
-      titulo: Sidônio Palmeira, Ministro de Estado da Secretaria de Comunicação Social da Presidência da República
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes:
-      - nome: Sidônio Palmeira
-        entidade: Ministro de Estado da Secretaria de Comunicação Social da Presidência da República
-    - data: '2026-11-30'
-      hora: '15:00'
-      titulo: Ato Brasil pela Igualdade Racial
-      tipo: outro
-      local: Palácio do Planalto
-      participantes: []
-    - data: '2026-11-26'
-      hora: 08:30
-      titulo: Cerimônia do voo inaugural do Embraer E2 da LATAM
-      tipo: evento
-      local: Brasília/DF
-      participantes: []
     dias_nao_lidos: 0
     dias:
-      vice/2026-09-09: []
-      vice/2026-09-09-b1: []
       vice/2026-09-10:
       - hora: '11:00'
         titulo: Sanção do PLV nº 13/2026, que trata das regras de tributação de remessas postais internacionais
@@ -1156,6 +1150,9 @@ people:
       vice/2026-12-06: []
       vice/2026-12-06-b1: []
       vice/2026-12-07:
+      - hora: '14:00'
+        titulo: Antônio Fernando Souza Oliveira, Diretor-Geral da Polícia Rodoviária Federal
+        local: Palácio do Planalto, Anexo II
       - hora: '16:30'
         titulo: Sidônio Palmeira, Ministro de Estado da Secretaria de Comunicação Social da Presidência da República
         local: Palácio do Planalto, Anexo II
@@ -1163,6 +1160,17 @@ people:
         titulo: Deputado Federal Eleito Pedro Roussef - PT/MG
         local: Palácio do Planalto, Anexo II
       vice/2026-12-07-b1: []
+      vice/2026-12-08:
+      - hora: 09:00
+        titulo: General Amaro, Ministro-Chefe do Gabinete de Segurança Institucional da Presidência da República
+        local: Palácio do Planalto, Anexo II
+      - hora: '15:00'
+        titulo: George Santoro, Ministro de Estado dos Transportes
+        local: Palácio do Planalto, Anexo II
+      - hora: '16:30'
+        titulo: Cerimônia de Abertura da Entrega do Programa Portal Único de Comércio Exterior
+        local: Brasília/DF
+      vice/2026-12-08-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 181 compromissos em 51 dias (0 dias não lidos)'
-- 'br-p-geraldo-alckmin: 36 compromissos em 25 dias (0 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 176 compromissos em 51 dias (0 dias não lidos)'
+- 'br-p-geraldo-alckmin: 40 compromissos em 26 dias (0 dias não lidos)'
