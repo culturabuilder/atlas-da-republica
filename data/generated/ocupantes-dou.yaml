@@ -1,12 +1,12 @@
 # GERADO por etl/ocupantes_dou.py. Não edite à mão.
-generated_at: '2026-12-03T11:00:08'
+generated_at: '2026-12-10T00:05:19'
 fonte: Diário Oficial da União — busca pública www.in.gov.br/consulta (todas as seções), consulta pelo nome do cargo
 nota: 'Ocupante achado buscando o CARGO no DOU (o inverso de etl/posses.py, que busca o nome). started_at = dia da PUBLICAÇÃO do ato de nomeação/designação/recondução, não o da posse. Só entra quando o
   cargo citado no ato casa com o cargo do grafo em todos os termos significativos; confiança alta = cargo e órgão casam, média = só o cargo casa (órgão vindo da sigla ou da hierarquia do ato) ou a nomeação
   é interina. Ato de exoneração/dispensa posterior descarta a pessoa. Em reitoria e estatal, ato anterior a quatro anos e meio cai para média: é o mais recente do DOU, mas o mandato já venceu.'
 janela:
   de: '2018-01-01'
-  ate: '2026-12-03'
+  ate: '2026-12-10'
 positions:
   br-autoridade-nacional-de-seguranca-nuclear-diretor-presidente:
   - id: br-p-alessandro-facure-neves-de-salles-soares
@@ -1648,7 +1648,6 @@ nao_encontrados:
 - br-companhia-docas-do-ceara-presidente
 - br-companhia-docas-do-para-presidente
 - br-eletronuclear-s-a-presidente
-- br-embrapa-dirigente
 - br-empresa-brasileira-de-participacoes-em-energia-nuclear-e-binacional-s-a-presidente
 - br-empresa-de-trens-urbanos-de-porto-alegre-s-a-presidente
 - br-empresa-gerencial-de-projetos-navais-presidente
@@ -1777,12 +1776,6 @@ nao_encontrados_detalhe:
   consultas: 4
   atos_lidos: 0
   motivo: nenhum ato de nomeação citando o cargo
-- cargo_id: br-embrapa-dirigente
-  cargo: Presidente da Embrapa
-  tipo: estatal
-  consultas: 4
-  atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-empresa-brasileira-de-participacoes-em-energia-nuclear-e-binacional-s-a-presidente
   cargo: Presidente da Empresa Brasileira de Participações em Energia Nuclear e Binacional S.A.
   tipo: estatal
@@ -1898,15 +1891,15 @@ nao_encontrados_detalhe:
   atos_lidos: 0
   motivo: nenhum ato de nomeação citando o cargo
 resumo:
-  cargos_alvo: 38
+  cargos_alvo: 37
   cargos_alvo_por_tipo:
     autarquia: 2
-    estatal: 25
+    estatal: 24
     fundacao: 2
     reitoria: 5
     secretaria: 4
-  cargos_processados: 38
+  cargos_processados: 37
   resolvidos: 108
   por_confianca: {}
   por_tipo: {}
-  sem_ato: 38
+  sem_ato: 37

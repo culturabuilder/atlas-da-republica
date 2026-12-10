@@ -1,5 +1,5 @@
 # GERADO por etl/recebidos.py. Não edite à mão.
-generated_at: '2026-12-08'
+generated_at: '2026-12-10'
 fonte: https://eagendas.cgu.gov.br (rotas públicas /pesquisa/orgaos, /pesquisa/agentes-publicos-obrigados-por-orgao e /?filtro_servidor=...)
 agenda_lida_em: '2026-12-06'
 janela_dias: 90
@@ -21,14 +21,14 @@ por_classe:
     entidades: 34
     encontros: 87
   nao_classificado:
-    entidades: 1382
-    encontros: 2394
+    entidades: 1385
+    encontros: 2398
   orgao_federal:
-    entidades: 843
-    encontros: 20729
+    entidades: 837
+    encontros: 20722
   publico_outro:
-    entidades: 620
-    encontros: 1356
+    entidades: 623
+    encontros: 1359
   setorial:
     entidades: 381
     encontros: 807
@@ -13138,9 +13138,8 @@ entidades:
     via: sigla
     'no': br-secretaria-nacional-de-fundos-e-instrumentos-financeiros
   SECRETARIA NACIONAL DE POLÍTICAS SOBRE DROGAS E GESTÃO DE ATIVOS:
-    classe: orgao_federal
-    via: nome
-    'no': br-secretaria-nacional-de-politicas-sobre-drogas-e-gestao-de-ativos
+    classe: nao_classificado
+    via: null
   SECRETARIA-GERAL DA PRESIDÊNCIA DA REPÚBLICA- SGPR:
     classe: orgao_federal
     via: forma jurídica
@@ -13243,9 +13242,8 @@ entidades:
     classe: nao_classificado
     via: null
   SENASP:
-    classe: orgao_federal
-    via: nome
-    'no': br-secretaria-nacional-de-seguranca-publica
+    classe: nao_classificado
+    via: null
   SENAT SERVICO NACIONAL DE APRENDIZAGEM DO TRANSPORTE:
     classe: nao_classificado
     via: null
@@ -14120,9 +14118,8 @@ entidades:
     via: contido no nome
     'no': br-secretaria-nacional-de-biodiversidade-florestas-e-direitos-animais
   Secretaria Nacional de Direitos Digitais:
-    classe: orgao_federal
-    via: nome
-    'no': br-secretaria-nacional-de-direitos-digitais
+    classe: publico_outro
+    via: marca
   Secretaria Nacional de Enfrentamento à Violência contra Mulheres - Ministério das Mulheres:
     classe: orgao_federal
     via: contido no nome
@@ -14136,21 +14133,18 @@ entidades:
     via: contido no nome
     'no': br-ministerio-da-pesca-e-aquicultura
   Secretaria Nacional de Políticas sobre Drogas e Gestão de Ativos/MJSP:
-    classe: orgao_federal
-    via: contido no nome
-    'no': br-secretaria-nacional-de-politicas-sobre-drogas-e-gestao-de-ativos
+    classe: nao_classificado
+    via: null
   Secretaria Nacional de Portos:
     classe: orgao_federal
     via: nome
     'no': br-secretaria-nacional-de-portos
   Secretaria Nacional de Segurança Pública:
-    classe: orgao_federal
-    via: nome
-    'no': br-secretaria-nacional-de-seguranca-publica
+    classe: publico_outro
+    via: marca
   Secretaria Nacional de Segurança Pública (SENASP):
-    classe: orgao_federal
-    via: contido no nome
-    'no': br-secretaria-nacional-de-seguranca-publica
+    classe: publico_outro
+    via: marca
   Secretaria Nacional de Transparência e Acesso à Informação/CGU:
     classe: orgao_federal
     via: contido no nome
