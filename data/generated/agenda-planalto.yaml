@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-10'
+generated_at: '2026-12-11'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-12'
+janela_inicio: '2026-09-13'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,12 +11,12 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 168
-    dias_com_agenda: 49
+    compromissos_90d: 169
+    dias_com_agenda: 50
     por_tipo:
       audiencia: 55
+      evento: 44
       viagem: 44
-      evento: 43
       reuniao: 21
       outro: 5
     entidades_top:
@@ -61,8 +61,14 @@ people:
       n: 3
     - nome: Aeroporto Internacional John F. Kennedy
       n: 2
-    ultimo: '2026-12-08'
+    ultimo: '2026-12-10'
     recentes:
+    - data: '2026-12-10'
+      hora: '17:00'
+      titulo: Solenidade de Diplomação dos eleitos para os cargos de Presidente e Vice-Presidente da República
+      tipo: evento
+      local: Plenário do Tribunal Superior Eleitoral
+      participantes: []
     - data: '2026-12-08'
       hora: '15:00'
       titulo: Ministra da Casa Civil, Miriam Belchior
@@ -115,15 +121,8 @@ people:
       tipo: viagem
       local: Base Aérea n.º 1 de Montevidéu, Aeroporto Internacional de Carrasco
       participantes: []
-    - data: '2026-12-04'
-      hora: '14:30'
-      titulo: Ato público popular de entrega do Prêmio Pepe Mujica para Integração e Democracia ao Presidente da República
-      tipo: evento
-      local: Prefeitura de Montevidéu, Esplanada do Palácio Municipal
-      participantes: []
     dias_nao_lidos: 0
     dias:
-      presidente/2026-09-12: []
       presidente/2026-09-13: []
       presidente/2026-09-14:
       - hora: '11:30'
@@ -732,7 +731,11 @@ people:
         titulo: Ministra da Casa Civil, Miriam Belchior
         local: Palácio da Alvorada
       presidente/2026-12-09: []
-      presidente/2026-12-10: []
+      presidente/2026-12-10:
+      - hora: '17:00'
+        titulo: Solenidade de Diplomação dos eleitos para os cargos de Presidente e Vice-Presidente da República
+        local: Plenário do Tribunal Superior Eleitoral
+      presidente/2026-12-11: []
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -740,11 +743,11 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 43
+    compromissos_90d: 44
     dias_com_agenda: 27
     por_tipo:
+      audiencia: 17
       evento: 16
-      audiencia: 16
       reuniao: 5
       viagem: 4
       outro: 2
@@ -765,9 +768,11 @@ people:
       n: 1
     - nome: George Santoro (Ministro de Estado dos Transportes)
       n: 1
+    - nome: Carolina Ricardo (Diretora Executiva do Instituto Sou na Paz)
+      n: 1
     locais_top:
     - nome: Palácio do Planalto, Anexo II
-      n: 15
+      n: 16
     - nome: Brasília/DF
       n: 12
     - nome: Palácio do Planalto
@@ -792,6 +797,14 @@ people:
       tipo: evento
       local: Brasília/DF
       participantes: []
+    - data: '2026-12-10'
+      hora: '15:00'
+      titulo: Carolina Ricardo, Diretora Executiva do Instituto Sou na Paz
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: Carolina Ricardo
+        entidade: Diretora Executiva do Instituto Sou na Paz
     - data: '2026-12-10'
       hora: '10:00'
       titulo: 8ª Reunião Plenária do Conselho de Desenvolvimento Econômico Social Sustentável - CDESS
@@ -833,16 +846,8 @@ people:
       participantes:
       - nome: Ministro-Chefe do Gabinete de Segurança Institucional da Presidência da República
         entidade: General Amaro
-    - data: '2026-12-07'
-      hora: '18:30'
-      titulo: Deputado Federal Eleito Pedro Roussef - PT/MG
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes: []
     dias_nao_lidos: 0
     dias:
-      vice/2026-09-12: []
-      vice/2026-09-12-b1: []
       vice/2026-09-13: []
       vice/2026-09-13-b1: []
       vice/2026-09-14:
@@ -1149,10 +1154,15 @@ people:
       - hora: '10:00'
         titulo: 8ª Reunião Plenária do Conselho de Desenvolvimento Econômico Social Sustentável - CDESS
         local: Brasília/DF
+      - hora: '15:00'
+        titulo: Carolina Ricardo, Diretora Executiva do Instituto Sou na Paz
+        local: Palácio do Planalto, Anexo II
       - hora: '17:00'
         titulo: Solenidade de Diplomação do Presidente e do Vice-Presidente da República
         local: Brasília/DF
       vice/2026-12-10-b1: []
+      vice/2026-12-11: []
+      vice/2026-12-11-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 168 compromissos em 49 dias (0 dias não lidos)'
-- 'br-p-geraldo-alckmin: 43 compromissos em 27 dias (0 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 169 compromissos em 50 dias (0 dias não lidos)'
+- 'br-p-geraldo-alckmin: 44 compromissos em 27 dias (0 dias não lidos)'
