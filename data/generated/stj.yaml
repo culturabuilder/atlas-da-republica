@@ -1,5 +1,5 @@
 # GERADO por etl/stj.py. Não edite à mão.
-generated_at: '2026-12-11'
+generated_at: '2026-12-12'
 node: br-superior-tribunal-de-justica
 fonte: Superior Tribunal de Justiça, portal de dados abertos (CKAN)
 fonte_url: https://dadosabertos.web.stj.jus.br
@@ -7,15 +7,24 @@ nota: 'O que o próprio tribunal publica em formato aberto. Não inclui processo
   MB por dia, e a folha de pagamento devolve erro na fonte.'
 falhas: []
 penalidades:
-  total: 535
-  empresas: 295
+  total: 536
+  empresas: 296
   vigentes_hoje: 2
   por_tipo:
-    multa: 460
+    multa: 461
     advertência: 39
     suspensão ou impedimento de licitar: 35
     declaração de inidoneidade: 1
   ultimas:
+  - empresa: MORALLI LTDA
+    cnpj: '34845808000191'
+    tipo: multa
+    penalizacao: Multa de Mora - Inciso II do Art. 156 da Lei n. 14.133/2021
+    motivo: 15 dias de atraso na execução do objeto contratado, com fundamento nos arts. 156, inciso II, e 162 da Lei n. 14.133/2021,
+      na Instrução Normativa STJ/GDG n. 10/2023??????, e no item 17.2, alínea “b”, do Contrato STJ n. 13
+    ato: '7342417'
+    data: '2026-12-09'
+    fim: null
   - empresa: BRASFORT ADMINISTRAÇÃO E SERVIÇOS LTDA.
     cnpj: '36770857000138'
     tipo: advertência
@@ -114,17 +123,8 @@ penalidades:
     ato: Despacho GDG 6996886
     data: '2026-05-22'
     fim: '2027-04-10'
-  - empresa: 41.840.518 NASCELIO BARBOSA ALVES
-    cnpj: '41840518000110'
-    tipo: multa
-    penalizacao: Multa de Mora - Inciso II do Art. 156 da Lei n. 14.133/2021
-    motivo: Atraso de 32 (trinta e dois) dias na entrega de material da sequencial 1 Nota de Empenho n. 924/2025, retificada
-      pela NE n. 966/2025, na qual a multa de mora calculada se limitou a 30 dias de atraso, nos termos do item "
-    ato: '6994264'
-    data: '2026-05-21'
-    fim: null
   desde: '1998-01-29'
-  arquivo_de: '2026-12-10'
+  arquivo_de: '2026-12-11'
   fonte: STJ, dados abertos — Penalidades a fornecedores
   fonte_url: https://dadosabertos.web.stj.jus.br/dataset/penalidades-fornecedores
 viagens:

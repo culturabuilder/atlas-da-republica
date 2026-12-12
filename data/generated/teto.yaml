@@ -1,46 +1,62 @@
 # GERADO por etl/teto.py. Não edite à mão.
-generated_at: '2026-12-11'
+generated_at: '2026-12-12'
 mes: '202611'
 teto: 46366.19
 teto_fonte: Lei 14.520/2023 (subsídio de ministro do STF, 4ª parcela a partir de fev/2025)
 servidores: 516327
-com_abate_teto: 9439
-valor_abatido_mes: 16029383.78
-indenizatorias_mes: 698939449.06
-acima_do_teto_com_indenizatorias: 2651
+com_abate_teto: 9437
+valor_abatido_mes: 16029226.17
+indenizatorias_mes: 698927826.62
+acima_do_teto_com_indenizatorias: 2650
 orgaos:
 - orgao: ADVOCACIA-GERAL DA UNIAO
   orgao_superior: Sem informação
   node: br-advocacia-geral-da-uniao
-  servidores: 6881
+  servidores: 6882
   com_abate_teto: 3823
-  pct_com_abate: 55.56
+  pct_com_abate: 55.55
   valor_abatido: 3921473.31
-  indenizatorias: 9321727.08
-  acima_do_teto_com_indenizatorias: 50
+  indenizatorias: 9322085.99
+  acima_do_teto_com_indenizatorias: 51
   cargos_mais_comuns:
   - cargo: PROCURADOR FEDERAL
-    n: 2404
+    n: 2367
   - cargo: ADVOGADO DA UNIAO
-    n: 1161
+    n: 1130
   - cargo: Sem informação
-    n: 230
+    n: 296
 - orgao: MINISTERIO DA FAZENDA
   orgao_superior: Sem informação
   node: br-ministerio-da-fazenda
-  servidores: 19479
+  servidores: 19475
   com_abate_teto: 3512
   pct_com_abate: 18.03
-  valor_abatido: 4503100.18
-  indenizatorias: 27886053.1
+  valor_abatido: 4503233.02
+  indenizatorias: 27882171.19
   acima_do_teto_com_indenizatorias: 1248
   cargos_mais_comuns:
   - cargo: PROCURADOR DA FAZENDA
-    n: 1712
+    n: 1655
   - cargo: AUDITOR-FISCAL DA RECEITA FEDERAL BRASIL
-    n: 1248
+    n: 1202
   - cargo: Sem informação
-    n: 529
+    n: 627
+- orgao: MINISTERIO DA PREVIDENCIA SOCIAL
+  orgao_superior: Sem informação
+  node: br-ministerio-da-previdencia-social
+  servidores: 4543
+  com_abate_teto: 102
+  pct_com_abate: 2.25
+  valor_abatido: 146811.54
+  indenizatorias: 5510521.85
+  acima_do_teto_com_indenizatorias: 27
+  cargos_mais_comuns:
+  - cargo: PERITO MEDICO FEDERAL
+    n: 75
+  - cargo: Sem informação
+    n: 18
+  - cargo: AUDITOR-FISCAL DA RECEITA FEDERAL BRASIL
+    n: 2
 - orgao: Presidência da República
   orgao_superior: Sem informação
   node: br-presidencia-da-republica
@@ -52,59 +68,43 @@ orgaos:
   acima_do_teto_com_indenizatorias: 56
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 65
-  - cargo: ANALISTA DE PLANEJAMENTO E ORCAMENTO
-    n: 7
-  - cargo: ADVOGADO DA UNIAO
+    n: 66
+  - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
+    n: 6
+  - cargo: Inválido
     n: 5
-- orgao: MINISTERIO DA PREVIDENCIA SOCIAL
-  orgao_superior: Sem informação
-  node: br-ministerio-da-previdencia-social
-  servidores: 4539
-  com_abate_teto: 98
-  pct_com_abate: 2.16
-  valor_abatido: 146811.54
-  indenizatorias: 5506918.46
-  acima_do_teto_com_indenizatorias: 26
-  cargos_mais_comuns:
-  - cargo: PERITO MEDICO FEDERAL
-    n: 75
-  - cargo: Sem informação
-    n: 16
-  - cargo: PROCURADOR FEDERAL
-    n: 1
 - orgao: MINISTERIO DO TRABALHO E EMPREGO
   orgao_superior: Sem informação
   node: br-ministerio-do-trabalho-e-emprego
-  servidores: 5434
-  com_abate_teto: 85
-  pct_com_abate: 1.56
+  servidores: 5436
+  com_abate_teto: 86
+  pct_com_abate: 1.58
   valor_abatido: 420103.28
-  indenizatorias: 8633338.98
-  acima_do_teto_com_indenizatorias: 190
+  indenizatorias: 8634652.56
+  acima_do_teto_com_indenizatorias: 191
   cargos_mais_comuns:
   - cargo: AUDITOR FISCAL DO TRABALHO
-    n: 44
+    n: 41
   - cargo: Sem informação
-    n: 36
+    n: 39
   - cargo: ADVOGADO DA UNIAO
     n: 3
 - orgao: Instituto Nacional do Seguro Social
   orgao_superior: MINISTERIO DA PREVIDENCIA SOCIAL
   node: br-inss
-  servidores: 17665
+  servidores: 17666
   com_abate_teto: 69
   pct_com_abate: 0.39
   valor_abatido: 209849.92
-  indenizatorias: 27428635.62
+  indenizatorias: 27429651.1
   acima_do_teto_com_indenizatorias: 2
   cargos_mais_comuns:
-  - cargo: PROCURADOR FEDERAL
-    n: 32
   - cargo: Sem informação
-    n: 30
+    n: 41
+  - cargo: PROCURADOR FEDERAL
+    n: 25
   - cargo: Inválido
-    n: 7
+    n: 3
 - orgao: Ministério das Relações Exteriores
   orgao_superior: Sem informação
   node: br-ministerio-das-relacoes-exteriores
@@ -116,23 +116,23 @@ orgaos:
   acima_do_teto_com_indenizatorias: 31
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 29
+    n: 39
   - cargo: MINISTRO DE PRIMEIRA CLASSE
-    n: 21
+    n: 17
   - cargo: MINISTRO DE SEGUNDA CLASSE
-    n: 9
+    n: 6
 - orgao: MIN GESTAO E INOV EM SERV PUBLICOS
   orgao_superior: Sem informação
   node: null
-  servidores: 5701
+  servidores: 5699
   com_abate_teto: 64
   pct_com_abate: 1.12
   valor_abatido: 275552.05
-  indenizatorias: 7742902.94
+  indenizatorias: 7741373.67
   acima_do_teto_com_indenizatorias: 69
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 26
+    n: 32
   - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
     n: 14
   - cargo: ADVOGADO DA UNIAO
@@ -140,19 +140,19 @@ orgaos:
 - orgao: Instituto Nacional de Colonização e Reforma Agrária
   orgao_superior: MIN DO DESENV AGR E AGRIC FAMILIAR
   node: br-incra
-  servidores: 3071
+  servidores: 3070
   com_abate_teto: 60
   pct_com_abate: 1.95
   valor_abatido: 154143.41
   indenizatorias: 4462087.38
   acima_do_teto_com_indenizatorias: 1
   cargos_mais_comuns:
-  - cargo: PROCURADOR FEDERAL
-    n: 23
   - cargo: Sem informação
+    n: 30
+  - cargo: PROCURADOR FEDERAL
     n: 22
   - cargo: Inválido
-    n: 14
+    n: 7
 - orgao: Instituto Brasileiro do Meio Ambiente e Recursos Naturais Renováveis
   orgao_superior: MINISTERIO DO MEIO AMBIENTE
   node: null
@@ -164,23 +164,23 @@ orgaos:
   acima_do_teto_com_indenizatorias: 2
   cargos_mais_comuns:
   - cargo: PROCURADOR FEDERAL
-    n: 26
-  - cargo: Inválido
-    n: 16
+    n: 22
   - cargo: Sem informação
-    n: 10
+    n: 17
+  - cargo: Inválido
+    n: 13
 - orgao: Empresa Brasileira de Serviços Hospitalares
   orgao_superior: Ministério da Educação
   node: br-ebserh
-  servidores: 1700
-  com_abate_teto: 43
-  pct_com_abate: 2.53
-  valor_abatido: 121715.65
-  indenizatorias: 2063717.27
-  acima_do_teto_com_indenizatorias: 5
+  servidores: 1688
+  com_abate_teto: 44
+  pct_com_abate: 2.61
+  valor_abatido: 130916.6
+  indenizatorias: 2053758.72
+  acima_do_teto_com_indenizatorias: 6
   cargos_mais_comuns:
   - cargo: MEDICO - PCCTAE
-    n: 17
+    n: 19
   - cargo: Sem informação
     n: 12
   - cargo: PROFESSOR DO MAGISTERIO SUPERIOR
@@ -199,8 +199,8 @@ orgaos:
     n: 23
   - cargo: ANALISTA DE COMERCIO EXTERIOR
     n: 7
-  - cargo: ADVOGADO DA UNIAO
-    n: 7
+  - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
+    n: 5
 - orgao: Controladoria-Geral da União
   orgao_superior: Sem informação
   node: br-controladoria-geral-da-uniao
@@ -212,139 +212,139 @@ orgaos:
   acima_do_teto_com_indenizatorias: 99
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 19
+    n: 26
   - cargo: AUDITOR FEDERAL DE FINANCAS E CONTROLE
-    n: 17
-  - cargo: ADVOGADO DA UNIAO
-    n: 2
+    n: 11
+  - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
+    n: 1
 - orgao: Departamento Nacional de Infraestrutura de Transportes
   orgao_superior: MINISTERIO DOS TRANSPORTES
   node: br-dnit
-  servidores: 2040
+  servidores: 2042
   com_abate_teto: 40
   pct_com_abate: 1.96
   valor_abatido: 46038.17
-  indenizatorias: 3057043.27
+  indenizatorias: 3061510.78
   acima_do_teto_com_indenizatorias: 1
   cargos_mais_comuns:
-  - cargo: Sem informação
-    n: 16
-  - cargo: Inválido
-    n: 13
   - cargo: PROCURADOR FEDERAL
-    n: 11
+    n: 18
+  - cargo: Sem informação
+    n: 15
+  - cargo: Inválido
+    n: 7
 - orgao: MINISTERIO DA DEFESA
   orgao_superior: Sem informação
   node: br-ministerio-da-defesa
-  servidores: 2747
+  servidores: 2751
   com_abate_teto: 36
   pct_com_abate: 1.31
   valor_abatido: 179499.71
-  indenizatorias: 3170287.77
+  indenizatorias: 3176455.62
   acima_do_teto_com_indenizatorias: 11
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 14
+    n: 21
   - cargo: ADVOGADO DA UNIAO
-    n: 10
+    n: 11
   - cargo: Inválido
-    n: 3
+    n: 2
 - orgao: MINISTERIO DO PLANEJAMENTO E ORCAMENTO
   orgao_superior: Sem informação
   node: br-ministerio-do-planejamento-e-orcamento
-  servidores: 716
+  servidores: 715
   com_abate_teto: 36
   pct_com_abate: 5.03
   valor_abatido: 151316.38
-  indenizatorias: 1028310.36
+  indenizatorias: 1026752.94
   acima_do_teto_com_indenizatorias: 48
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 22
+    n: 24
   - cargo: ANALISTA DE PLANEJAMENTO E ORCAMENTO
-    n: 7
-  - cargo: PROCURADOR DA FAZENDA
+    n: 6
+  - cargo: ADVOGADO DA UNIAO
     n: 2
+- orgao: Universidade Federal do Rio de Janeiro
+  orgao_superior: Ministério da Educação
+  node: br-universidade-federal-do-rio-de-janeiro
+  servidores: 12419
+  com_abate_teto: 35
+  pct_com_abate: 0.28
+  valor_abatido: 77435.0
+  indenizatorias: 20311532.94
+  acima_do_teto_com_indenizatorias: 38
+  cargos_mais_comuns:
+  - cargo: MEDICO - PCCTAE
+    n: 18
+  - cargo: Sem informação
+    n: 7
+  - cargo: PROFESSOR DO MAGISTERIO SUPERIOR
+    n: 5
 - orgao: Ministério da Saúde
   orgao_superior: Sem informação
   node: br-ministerio-da-saude
-  servidores: 40731
+  servidores: 40753
   com_abate_teto: 34
   pct_com_abate: 0.08
   valor_abatido: 131542.11
-  indenizatorias: 20783776.16
-  acima_do_teto_com_indenizatorias: 11
+  indenizatorias: 20811183.5
+  acima_do_teto_com_indenizatorias: 12
   cargos_mais_comuns:
   - cargo: Sem informação
     n: 10
   - cargo: TECNOLOGISTA
-    n: 7
-  - cargo: ADVOGADO DA UNIAO
+    n: 8
+  - cargo: MEDICO PROGRAMA MAIS MEDICO
     n: 4
-- orgao: Universidade Federal do Rio de Janeiro
-  orgao_superior: Ministério da Educação
-  node: br-universidade-federal-do-rio-de-janeiro
-  servidores: 12435
-  com_abate_teto: 33
-  pct_com_abate: 0.27
-  valor_abatido: 86635.95
-  indenizatorias: 20349569.97
-  acima_do_teto_com_indenizatorias: 40
-  cargos_mais_comuns:
-  - cargo: MEDICO - PCCTAE
-    n: 15
-  - cargo: PROFESSOR DO MAGISTERIO SUPERIOR
-    n: 6
-  - cargo: Sem informação
-    n: 5
 - orgao: Ministério da Justiça e Segurança Pública
   orgao_superior: Sem informação
   node: br-ministerio-da-justica-e-seguranca-publica
-  servidores: 1050
+  servidores: 1049
   com_abate_teto: 28
   pct_com_abate: 2.67
   valor_abatido: 129107.67
-  indenizatorias: 1242249.66
+  indenizatorias: 1243441.66
   acima_do_teto_com_indenizatorias: 4
   cargos_mais_comuns:
-  - cargo: ADVOGADO DA UNIAO
-    n: 12
   - cargo: Sem informação
-    n: 9
+    n: 12
+  - cargo: ADVOGADO DA UNIAO
+    n: 8
   - cargo: Inválido
-    n: 5
+    n: 7
 - orgao: Agência Nacional de Mineração
   orgao_superior: Ministério de Minas e Energia
   node: br-anm
-  servidores: 1096
+  servidores: 1095
   com_abate_teto: 28
-  pct_com_abate: 2.55
+  pct_com_abate: 2.56
   valor_abatido: 60917.57
-  indenizatorias: 1398459.8
+  indenizatorias: 1396158.16
   acima_do_teto_com_indenizatorias: 0
   cargos_mais_comuns:
   - cargo: PROCURADOR FEDERAL
-    n: 14
+    n: 16
   - cargo: Sem informação
-    n: 7
+    n: 8
   - cargo: Inválido
-    n: 7
+    n: 2
 - orgao: Fundação Nacional do Índio
   orgao_superior: MINISTERIO DOS POVOS INDIGENAS
   node: null
-  servidores: 2642
+  servidores: 2641
   com_abate_teto: 27
   pct_com_abate: 1.02
   valor_abatido: 22038.1
-  indenizatorias: 2779342.09
+  indenizatorias: 2777965.92
   acima_do_teto_com_indenizatorias: 2
   cargos_mais_comuns:
+  - cargo: PROCURADOR FEDERAL
+    n: 13
   - cargo: Inválido
     n: 13
-  - cargo: PROCURADOR FEDERAL
-    n: 12
   - cargo: Sem informação
-    n: 2
+    n: 1
 - orgao: MIN DESENV ASSIS SOCI FAMIL COMBATE FOME
   orgao_superior: Sem informação
   node: null
@@ -355,60 +355,44 @@ orgaos:
   indenizatorias: 1163883.24
   acima_do_teto_com_indenizatorias: 21
   cargos_mais_comuns:
-  - cargo: ADVOGADO DA UNIAO
-    n: 9
   - cargo: Sem informação
-    n: 6
-  - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
+    n: 11
+  - cargo: ADVOGADO DA UNIAO
+    n: 7
+  - cargo: Inválido
     n: 4
 - orgao: Superintendência Nacional de Previdência Complementar
   orgao_superior: MINISTERIO DA PREVIDENCIA SOCIAL
   node: br-previc
-  servidores: 237
+  servidores: 239
   com_abate_teto: 25
-  pct_com_abate: 10.55
+  pct_com_abate: 10.46
   valor_abatido: 144703.36
   indenizatorias: 344090.04
   acima_do_teto_com_indenizatorias: 14
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 11
+    n: 15
   - cargo: AUDITOR-FISCAL DA RECEITA FEDERAL BRASIL
     n: 8
   - cargo: PROCURADOR FEDERAL
-    n: 6
-- orgao: MINISTERIO DA AGRICULTURA E PECUARIA
-  orgao_superior: Sem informação
-  node: br-ministerio-da-agricultura-e-pecuaria
-  servidores: 5963
-  com_abate_teto: 24
-  pct_com_abate: 0.4
-  valor_abatido: 81438.8
-  indenizatorias: 8258939.49
-  acima_do_teto_com_indenizatorias: 12
-  cargos_mais_comuns:
-  - cargo: Sem informação
-    n: 9
-  - cargo: Inválido
-    n: 7
-  - cargo: ADVOGADO DA UNIAO
-    n: 4
+    n: 2
 - orgao: Ministério de Minas e Energia
   orgao_superior: Sem informação
   node: br-ministerio-de-minas-e-energia
-  servidores: 575
+  servidores: 574
   com_abate_teto: 24
-  pct_com_abate: 4.17
+  pct_com_abate: 4.18
   valor_abatido: 105779.34
-  indenizatorias: 746256.24
+  indenizatorias: 744919.53
   acima_do_teto_com_indenizatorias: 22
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 9
-  - cargo: ADVOGADO DA UNIAO
-    n: 5
+    n: 12
   - cargo: Inválido
     n: 5
+  - cargo: ADVOGADO DA UNIAO
+    n: 4
 - orgao: Instituto Chico Mendes de Conservação da Biodiversidade
   orgao_superior: MINISTERIO DO MEIO AMBIENTE
   node: br-icmbio
@@ -419,44 +403,60 @@ orgaos:
   indenizatorias: 3240666.97
   acima_do_teto_com_indenizatorias: 4
   cargos_mais_comuns:
-  - cargo: PROCURADOR FEDERAL
-    n: 13
   - cargo: Sem informação
-    n: 7
+    n: 13
+  - cargo: PROCURADOR FEDERAL
+    n: 6
   - cargo: Inválido
-    n: 4
+    n: 5
 - orgao: Ministério da Educação
   orgao_superior: Sem informação
   node: br-ministerio-da-educacao
-  servidores: 1735
-  com_abate_teto: 23
-  pct_com_abate: 1.33
+  servidores: 1734
+  com_abate_teto: 24
+  pct_com_abate: 1.38
   valor_abatido: 122298.49
-  indenizatorias: 2564671.6
-  acima_do_teto_com_indenizatorias: 17
+  indenizatorias: 2563009.57
+  acima_do_teto_com_indenizatorias: 18
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 10
+    n: 14
   - cargo: ADVOGADO DA UNIAO
-    n: 4
+    n: 5
   - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
+    n: 2
+- orgao: MINISTERIO DA AGRICULTURA E PECUARIA
+  orgao_superior: Sem informação
+  node: br-ministerio-da-agricultura-e-pecuaria
+  servidores: 5959
+  com_abate_teto: 23
+  pct_com_abate: 0.39
+  valor_abatido: 81427.28
+  indenizatorias: 8254605.57
+  acima_do_teto_com_indenizatorias: 12
+  cargos_mais_comuns:
+  - cargo: Sem informação
+    n: 9
+  - cargo: ADVOGADO DA UNIAO
+    n: 7
+  - cargo: Inválido
     n: 3
 - orgao: Agência Nacional de Vigilância Sanitária
   orgao_superior: Ministério da Saúde
   node: br-anvisa
-  servidores: 1477
+  servidores: 1478
   com_abate_teto: 22
   pct_com_abate: 1.49
   valor_abatido: 68229.44
-  indenizatorias: 2168217.58
+  indenizatorias: 2169936.22
   acima_do_teto_com_indenizatorias: 8
   cargos_mais_comuns:
-  - cargo: Sem informação
-    n: 10
   - cargo: PROCURADOR FEDERAL
-    n: 5
+    n: 11
+  - cargo: Sem informação
+    n: 8
   - cargo: Inválido
-    n: 5
+    n: 2
 - orgao: Comissão de Valores Mobiliários
   orgao_superior: MINISTERIO DA FAZENDA
   node: br-comissao-de-valores-mobiliarios
@@ -467,10 +467,10 @@ orgaos:
   indenizatorias: 773219.79
   acima_do_teto_com_indenizatorias: 17
   cargos_mais_comuns:
-  - cargo: PROCURADOR FEDERAL
-    n: 11
   - cargo: Inválido
-    n: 7
+    n: 10
+  - cargo: PROCURADOR FEDERAL
+    n: 8
   - cargo: Sem informação
     n: 2
 - orgao: Agência Nacional de Saúde Suplementar
@@ -488,7 +488,7 @@ orgaos:
   - cargo: PROCURADOR FEDERAL
     n: 6
   - cargo: Inválido
-    n: 5
+    n: 3
 - orgao: Fundação Nacional de Saúde
   orgao_superior: Ministério da Saúde
   node: br-funasa
@@ -500,11 +500,11 @@ orgaos:
   acima_do_teto_com_indenizatorias: 1
   cargos_mais_comuns:
   - cargo: PROCURADOR FEDERAL
-    n: 10
+    n: 11
   - cargo: Sem informação
-    n: 6
+    n: 8
   - cargo: Inválido
-    n: 3
+    n: 1
 - orgao: Agência Nacional de Telecomunicações
   orgao_superior: Ministério da Ciência, Tecnologia, Inovações e Comunicações
   node: br-anatel
@@ -515,10 +515,10 @@ orgaos:
   indenizatorias: 1894329.41
   acima_do_teto_com_indenizatorias: 9
   cargos_mais_comuns:
-  - cargo: PROCURADOR FEDERAL
-    n: 8
   - cargo: Sem informação
-    n: 8
+    n: 9
+  - cargo: PROCURADOR FEDERAL
+    n: 7
   - cargo: Inválido
     n: 3
 - orgao: Agência Nacional de Transportes Terrestres
@@ -531,10 +531,10 @@ orgaos:
   indenizatorias: 1457758.48
   acima_do_teto_com_indenizatorias: 4
   cargos_mais_comuns:
-  - cargo: PROCURADOR FEDERAL
-    n: 11
   - cargo: Sem informação
-    n: 8
+    n: 14
+  - cargo: PROCURADOR FEDERAL
+    n: 5
 - orgao: Agência Nacional de Energia Elétrica
   orgao_superior: Ministério de Minas e Energia
   node: br-aneel
@@ -545,44 +545,28 @@ orgaos:
   indenizatorias: 887361.3
   acima_do_teto_com_indenizatorias: 8
   cargos_mais_comuns:
-  - cargo: PROCURADOR FEDERAL
-    n: 11
   - cargo: Sem informação
+    n: 8
+  - cargo: PROCURADOR FEDERAL
+    n: 5
+  - cargo: Inválido
     n: 4
-  - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
-    n: 1
 - orgao: Instituto do Patrimônio Histórico e Artístico Nacional
   orgao_superior: MINISTERIO DA CULTURA
   node: br-iphan
-  servidores: 1025
+  servidores: 1026
   com_abate_teto: 19
   pct_com_abate: 1.85
   valor_abatido: 36827.59
-  indenizatorias: 1428735.46
+  indenizatorias: 1430358.64
   acima_do_teto_com_indenizatorias: 2
   cargos_mais_comuns:
   - cargo: PROCURADOR FEDERAL
     n: 8
   - cargo: Inválido
-    n: 7
-  - cargo: ADVOGADO DA UNIAO
-    n: 2
-- orgao: Universidade Federal do Ceará
-  orgao_superior: Ministério da Educação
-  node: br-universidade-federal-do-ceara
-  servidores: 5563
-  com_abate_teto: 18
-  pct_com_abate: 0.32
-  valor_abatido: 58121.01
-  indenizatorias: 7862446.29
-  acima_do_teto_com_indenizatorias: 5
-  cargos_mais_comuns:
-  - cargo: PROFESSOR DO MAGISTERIO SUPERIOR
     n: 6
-  - cargo: MEDICO - PCCTAE
-    n: 6
-  - cargo: PROCURADOR FEDERAL
-    n: 5
+  - cargo: Sem informação
+    n: 4
 - orgao: Agência Nacional do Petróleo, Gás Natural e Biocombustíveis
   orgao_superior: Ministério de Minas e Energia
   node: br-anp
@@ -594,10 +578,26 @@ orgaos:
   acima_do_teto_com_indenizatorias: 12
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 8
+    n: 11
   - cargo: PROCURADOR FEDERAL
     n: 6
   - cargo: Inválido
+    n: 1
+- orgao: Universidade Federal do Ceará
+  orgao_superior: Ministério da Educação
+  node: br-universidade-federal-do-ceara
+  servidores: 5556
+  com_abate_teto: 17
+  pct_com_abate: 0.31
+  valor_abatido: 57842.08
+  indenizatorias: 7855029.93
+  acima_do_teto_com_indenizatorias: 4
+  cargos_mais_comuns:
+  - cargo: MEDICO - PCCTAE
+    n: 6
+  - cargo: PROFESSOR DO MAGISTERIO SUPERIOR
+    n: 5
+  - cargo: Sem informação
     n: 3
 - orgao: Agência Nacional de Aviação Civil
   orgao_superior: MINISTERIO DE PORTOS E AEROPORTOS
@@ -609,43 +609,43 @@ orgaos:
   indenizatorias: 1948248.24
   acima_do_teto_com_indenizatorias: 16
   cargos_mais_comuns:
-  - cargo: PROCURADOR FEDERAL
-    n: 5
   - cargo: Sem informação
-    n: 5
+    n: 9
+  - cargo: PROCURADOR FEDERAL
+    n: 4
   - cargo: Inválido
     n: 3
 - orgao: MINISTERIO DO MEIO AMBIENTE
   orgao_superior: Sem informação
   node: null
-  servidores: 794
+  servidores: 793
   com_abate_teto: 16
   pct_com_abate: 2.02
   valor_abatido: 60653.07
-  indenizatorias: 1156163.65
+  indenizatorias: 1154971.65
   acima_do_teto_com_indenizatorias: 6
   cargos_mais_comuns:
-  - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
-    n: 4
   - cargo: Sem informação
-    n: 4
-  - cargo: ADVOGADO DA UNIAO
-    n: 4
+    n: 6
+  - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
+    n: 3
+  - cargo: PROCURADOR FEDERAL
+    n: 2
 - orgao: MINISTERIO DAS CIDADES
   orgao_superior: Sem informação
   node: br-ministerio-das-cidades
-  servidores: 576
+  servidores: 575
   com_abate_teto: 16
   pct_com_abate: 2.78
   valor_abatido: 76149.65
-  indenizatorias: 826311.55
+  indenizatorias: 823819.19
   acima_do_teto_com_indenizatorias: 8
   cargos_mais_comuns:
   - cargo: Sem informação
-    n: 8
-  - cargo: PROCURADOR FEDERAL
-    n: 2
+    n: 5
   - cargo: ADVOGADO DA UNIAO
+    n: 2
+  - cargo: ESP POL PUBL GESTAO GOVERNAMENTAL
     n: 2
 nota: Abrange servidores civis do Poder Executivo federal no SIAPE (não inclui militares, Judiciário, Legislativo, MPU nem
   estatais). 'Abate-teto' é o corte aplicado para respeitar o teto; verbas indenizatórias ficam fora do teto por lei.
