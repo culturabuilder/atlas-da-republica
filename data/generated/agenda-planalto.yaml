@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-14'
+generated_at: '2026-12-15'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-16'
+janela_inicio: '2026-09-17'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,13 +11,13 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 164
+    compromissos_90d: 165
     dias_com_agenda: 49
     por_tipo:
       audiencia: 51
       viagem: 45
-      evento: 42
-      reuniao: 21
+      evento: 44
+      reuniao: 20
       outro: 5
     entidades_top:
     - nome: Oswaldo Malatesta (Chefe do Gabinete Pessoal do Presidente da República)
@@ -43,10 +43,10 @@ people:
     locais_top:
     - nome: Palácio da Alvorada
       n: 42
-    - nome: Palácio do Planalto
-      n: 20
     - nome: Base Aérea de Brasília
       n: 19
+    - nome: Palácio do Planalto
+      n: 18
     - nome: Aeroporto de Congonhas
       n: 4
     - nome: Estrada da Produção – Montes Claros (MG)
@@ -61,8 +61,26 @@ people:
       n: 3
     - nome: Aeroporto Internacional John F. Kennedy
       n: 2
-    ultimo: '2026-12-13'
+    ultimo: '2026-12-14'
     recentes:
+    - data: '2026-12-14'
+      hora: '10:30'
+      titulo: 'Sessão I: “Crescimento e Desregulamentação”'
+      tipo: evento
+      local: Sala Plenária -  Trump National Doral, Miami (EUA)
+      participantes: []
+    - data: '2026-12-14'
+      hora: '10:15'
+      titulo: Fotografia de família
+      tipo: evento
+      local: Trump National Doral, Miami (EUA)
+      participantes: []
+    - data: '2026-12-14'
+      hora: '10:00'
+      titulo: Cerimônia oficial de chegada dos Líderes do G-20
+      tipo: evento
+      local: Trump National Doral, Miami (EUA)
+      participantes: []
     - data: '2026-12-13'
       hora: '10:30'
       titulo: Partida para Miami, Estados Unidos da América
@@ -99,37 +117,8 @@ people:
       participantes:
       - nome: Miriam Belchior
         entidade: Ministra da Casa Civil
-    - data: '2026-12-07'
-      hora: '14:40'
-      titulo: Secretário Especial para Assuntos Jurídicos da Casa Civil, Marcelo Weick
-      tipo: audiencia
-      local: Palácio da Alvorada
-      participantes:
-      - nome: Marcelo Weick
-        entidade: Secretário Especial para Assuntos Jurídicos da Casa Civil
-    - data: '2026-12-07'
-      hora: '10:00'
-      titulo: Chefe do Gabinete Pessoal do Presidente da República, Oswaldo Malatesta
-      tipo: audiencia
-      local: Palácio da Alvorada
-      participantes:
-      - nome: Oswaldo Malatesta
-        entidade: Chefe do Gabinete Pessoal do Presidente da República
-    - data: '2026-12-04'
-      hora: '19:00'
-      titulo: Chegada a São Paulo
-      tipo: viagem
-      local: Aeroporto de Congonhas – São Paulo
-      participantes: []
     dias_nao_lidos: 0
     dias:
-      presidente/2026-09-16:
-      - hora: '11:00'
-        titulo: Encontro com pastores dos EUA e com pastores brasileiros da Frente de Evangélicos pelo Estado de Direito
-        local: Palácio do Planalto
-      - hora: '16:00'
-        titulo: Sanção do PL nº 2.780/2024, que institui a Política Nacional de Minerais Críticos, Estratégicos e Terras Raras
-        local: Palácio do Planalto
       presidente/2026-09-17:
       - hora: 09:00
         titulo: Ministra da Casa Civil, Miriam Belchior
@@ -718,7 +707,17 @@ people:
       - hora: '10:30'
         titulo: Partida para Miami, Estados Unidos da América
         local: Base Aérea de Brasília
-      presidente/2026-12-14: []
+      presidente/2026-12-14:
+      - hora: '10:00'
+        titulo: Cerimônia oficial de chegada dos Líderes do G-20
+        local: Trump National Doral, Miami (EUA)
+      - hora: '10:15'
+        titulo: Fotografia de família
+        local: Trump National Doral, Miami (EUA)
+      - hora: '10:30'
+        titulo: 'Sessão I: “Crescimento e Desregulamentação”'
+        local: Sala Plenária -  Trump National Doral, Miami (EUA)
+      presidente/2026-12-15: []
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -726,11 +725,11 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 41
-    dias_com_agenda: 25
+    compromissos_90d: 40
+    dias_com_agenda: 24
     por_tipo:
       audiencia: 17
-      evento: 14
+      evento: 13
       reuniao: 5
       viagem: 3
       outro: 2
@@ -759,7 +758,7 @@ people:
     - nome: Brasília/DF
       n: 12
     - nome: Palácio do Planalto
-      n: 7
+      n: 6
     - nome: Registro/SP
       n: 1
     - nome: Esplanada dos Ministérios, Bloco D
@@ -831,11 +830,6 @@ people:
         entidade: General Amaro
     dias_nao_lidos: 0
     dias:
-      vice/2026-09-16:
-      - hora: '16:00'
-        titulo: Sanção do PL nº 2.780/2024, que institui a Política Nacional de Minerais Críticos, Estratégicos e Terras Raras
-        local: Palácio do Planalto
-      vice/2026-09-16-b1: []
       vice/2026-09-17: []
       vice/2026-09-17-b1: []
       vice/2026-09-18:
@@ -1136,6 +1130,8 @@ people:
       vice/2026-12-13-b1: []
       vice/2026-12-14: []
       vice/2026-12-14-b1: []
+      vice/2026-12-15: []
+      vice/2026-12-15-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 164 compromissos em 49 dias (0 dias não lidos)'
-- 'br-p-geraldo-alckmin: 41 compromissos em 25 dias (0 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 165 compromissos em 49 dias (0 dias não lidos)'
+- 'br-p-geraldo-alckmin: 40 compromissos em 24 dias (0 dias não lidos)'
