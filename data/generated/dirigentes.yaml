@@ -10,10 +10,10 @@ resumo:
   cargos_criados_total: 195
   com_ocupante:
     tribunais: 12
-    estatais: 10
-    ensino: 47
-  com_ocupante_total: 69
-  sem_ocupante: 126
+    estatais: 9
+    ensino: 46
+  com_ocupante_total: 67
+  sem_ocupante: 128
   orgaos_fora_do_escopo:
   - 'no': br-presidencia-da-republica
     motivo: subtype orgao_presidencia fora do escopo dos três blocos
@@ -122,19 +122,16 @@ resumo:
     paginas:
     - https://www.trt16.jus.br
     - https://www.trt16.jus.br/presidencia
-    - https://www.trt16.jus.br/noticias/presidente-e-corregedor-do-trt-16-recebe-homenagem-da-fundacao-antonio-dino
     - https://www.trt16.jus.br/trt16/institucional/presidencia
+    - https://www.trt16.jus.br/trt16/institucional/composicao
   - orgao: br-tribunal-regional-do-trabalho-da-17a-regiao-es
     motivo: 'https://www.trt17.jus.br: http 403'
     paginas:
     - https://www.trt17.jus.br
   - orgao: br-tribunal-regional-do-trabalho-da-18a-regiao-go
-    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
+    motivo: 'https://www.trt18.jus.br: http 403'
     paginas:
     - https://www.trt18.jus.br
-    - https://www.trt18.jus.br/trt18/institucional/presidencia
-    - https://www.trt18.jus.br/trt18/institucional/composicao
-    - https://www.trt18.jus.br/institucional/presidencia
   - orgao: br-tribunal-regional-do-trabalho-da-19a-regiao-al
     motivo: 'https://www.trt19.jus.br: http 403'
     paginas:
@@ -215,9 +212,9 @@ resumo:
     motivo: 10 página(s) lida(s) sem casamento de cargo e nome
     paginas:
     - https://www.trf1.jus.br
-    - https://trf1.jus.br/trf1/presidencia/presidente
-    - https://trf1.jus.br/trf1/presidencia/gabinete
-    - https://trf1.jus.br/trf1/presidencia/galeria-de-presidentes
+    - https://d1o99t6u5d6aeq.cloudfront.net/trf1/presidencia/presidente
+    - https://d1o99t6u5d6aeq.cloudfront.net/trf1/presidencia/gabinete
+    - https://d1o99t6u5d6aeq.cloudfront.net/trf1/presidencia/galeria-de-presidentes
   - orgao: br-tribunal-regional-federal-da-3a-regiao
     motivo: 'https://www.trf3.jus.br: erro TimeoutError'
     paginas:
@@ -311,12 +308,12 @@ resumo:
     paginas:
     - https://www.ceitec-sa.com
   - orgao: br-companhia-brasileira-de-trens-urbanos
-    motivo: 'https://www.gov.br/cbtu/pt-br: rede ([Errno 101] Network is unreachable)'
+    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
     paginas:
     - https://www.gov.br/cbtu/pt-br
-    - https://www.cbtu.gov.br
     - https://www.gov.br/cbtu/pt-br/acesso-a-informacao/agenda-do-diretor-presidente
     - https://www.gov.br/cbtu/pt-br/canais_atendimento/agenda-do-diretor-presidente-1
+    - https://www.gov.br/cbtu/pt-br/transparencia-e-prestacao-de-contas/carta-anual-de-governanca-corporativa
   - orgao: br-companhia-das-docas-do-estado-da-bahia
     motivo: 10 página(s) lida(s) sem casamento de cargo e nome
     paginas:
@@ -354,19 +351,16 @@ resumo:
     paginas:
     - https://www.gov.br/eletronuclear/pt-br
   - orgao: br-empresa-brasileira-de-hemoderivados-e-biotecnologia
-    motivo: 'https://www.gov.br/hemobras/pt-br: http 404'
+    motivo: 'https://www.gov.br/hemobras/pt-br: rede ([Errno 101] Network is unreachable); https://www.saude.gov.br: rede
+      ([Errno 101] Network is unreachable)'
     paginas:
     - https://www.gov.br/hemobras/pt-br
     - https://www.saude.gov.br
-    - https://www.gov.br/saude/pt-br/composicao
-    - https://www.gov.br/saude/pt-br/composicao/quem-e-quem
   - orgao: br-empresa-brasileira-de-participacoes-em-energia-nuclear-e-binacional-s-a
-    motivo: 'https://www.gov.br/enbpar/pt-br: http 404'
+    motivo: 'https://www.gov.br/enbpar/pt-br: http 404; https://www.mme.gov.br: rede ([Errno 101] Network is unreachable)'
     paginas:
     - https://www.gov.br/enbpar/pt-br
     - https://www.mme.gov.br
-    - https://www.gov.br/mme/pt-br/assuntos/ee/quem-e-quem
-    - https://www.gov.br/mme/pt-br/acesso-a-informacao/institucional/quem-e-quem
   - orgao: br-empresa-de-trens-urbanos-de-porto-alegre-s-a
     motivo: 'https://www.trensurb.gov.br: rede (timed out)'
     paginas:
@@ -390,16 +384,17 @@ resumo:
     - https://www.gov.br/casaruibarbosa/pt-br/composicao/quem-e-quem
     - https://www.gov.br/casaruibarbosa/pt-br/institucional/quem-e-quem
   - orgao: br-fundacao-habitacional-do-exercito
-    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
+    motivo: 'https://www.fhe.org.br: rede (_ssl.c:994: The handshake operation time); https://www.fhe.com.br: http 404'
     paginas:
     - https://www.fhe.org.br
-    - https://www.fhe.org.br/acesso-a-informacao/institucional/quem-e-quem
-    - https://www.fhe.org.br/composicao/quem-e-quem
-    - https://www.fhe.org.br/institucional/quem-e-quem
+    - https://www.fhe.com.br
   - orgao: br-fundacao-jorge-duprat-figueiredo-de-seguranca-e-medicina-do-trabalho
-    motivo: 'https://www.gov.br/fundacentro/pt-br: rede ([Errno 101] Network is unreachable)'
+    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
     paginas:
     - https://www.gov.br/fundacentro/pt-br
+    - https://www.gov.br/fundacentro/pt-br/composicao-1/presidencia-1
+    - https://www.gov.br/fundacentro/pt-br/composicao-1
+    - https://www.gov.br/fundacentro/pt-br/composicao-1/diretoria-de-administracao-e-financas
   - orgao: br-fundacao-osorio
     motivo: 'https://www.fosorio.com.br: rede ([Errno -2] Name or service not known)'
     paginas:
@@ -412,8 +407,8 @@ resumo:
     - https://www.ghc.com.br/default.asp?idMenu=institucional&amp;idSubMenu=2
     - https://www.ghc.com.br/default.asp?idMenu=transparencia&idSubMenu=28752
   - orgao: br-industria-de-material-belico-do-brasil
-    motivo: 'https://www.gov.br/imbel/pt-br: erro RemoteDisconnected; https://www.imbel.com.br: rede ([Errno -2] Name or service
-      not known)'
+    motivo: 'https://www.gov.br/imbel/pt-br: rede ([Errno 101] Network is unreachable); https://www.imbel.com.br: rede ([Errno
+      -2] Name or service not known)'
     paginas:
     - https://www.gov.br/imbel/pt-br
     - https://www.imbel.com.br
@@ -425,23 +420,25 @@ resumo:
     - https://www.inb.gov.br/acesso-a-informacao/institucional/quem-e-quem
     - https://www.inb.gov.br/composicao/quem-e-quem
   - orgao: br-instituto-brasileiro-de-museus
-    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
+    motivo: 'https://www.gov.br/museus/pt-br: rede ([Errno 101] Network is unreachable); https://www.museus.gov.br: rede ([Errno
+      101] Network is unreachable)'
     paginas:
     - https://www.gov.br/museus/pt-br
-    - https://www.gov.br/museus/pt-br/composicao/presidencia
-    - https://www.gov.br/museus/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    - https://www.gov.br/museus/pt-br/composicao
+    - https://www.museus.gov.br
   - orgao: br-instituto-de-pesquisas-jardim-botanico-do-rio-de-janeiro
-    motivo: 'https://www.gov.br/jbrj/pt-br: rede ([Errno 101] Network is unreachable)'
+    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
     paginas:
     - https://www.gov.br/jbrj/pt-br
-    - https://www.jbrj.gov.br
     - https://www.gov.br/jbrj/pt-br/composicao-1
     - https://www.gov.br/jbrj/pt-br/composicao-1/quem-e-quem
+    - https://www.gov.br/jbrj/pt-br/acesso-a-informacao/institucional/quem-e-quem
   - orgao: br-superintendencia-da-zona-franca-de-manaus
-    motivo: 'https://www.gov.br/suframa/pt-br: rede ([Errno 101] Network is unreachable)'
+    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
     paginas:
     - https://www.gov.br/suframa/pt-br
+    - https://www.gov.br/suframa/pt-br/acesso-a-informacao/institucional/quem-e-quem
+    - https://www.gov.br/suframa/pt-br/composicao
+    - https://www.gov.br/suframa/pt-br/composicao/superintendencia
   - orgao: br-veiculo-de-desestatizacao-mg-investimentos-s-a
     motivo: sem site oficial conhecido
   - orgao: br-colegio-pedro-ii
@@ -795,8 +792,8 @@ resumo:
     - https://www.uffs.edu.br/reitoria
     - https://www.uffs.edu.br/reitoria/reitor
   - orgao: br-universidade-federal-de-alfenas
-    motivo: 'https://www.unifal.br: rede ([Errno -2] Name or service not known); https://www.unifal.edu.br: rede ([Errno -3]
-      Temporary failure in name res)…'
+    motivo: 'https://www.unifal.br: rede ([Errno -2] Name or service not known); https://www.unifal.edu.br: rede (timed out);
+      https://unifal.edu.br: rede (timed out)…'
     paginas:
     - https://www.unifal.br
     - https://www.unifal.edu.br
@@ -867,12 +864,13 @@ resumo:
     - https://www.ufr.br
     - https://ufr.edu.br
   - orgao: br-universidade-federal-de-santa-catarina
-    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
+    motivo: 'https://ufsc.br: rede ([Errno 101] Network is unreachable); https://www.ufsc.br: rede ([Errno 101] Network is
+      unreachable); https://www.ufsc.edu.br: rede ([Errno 101] Network is un…'
     paginas:
     - https://ufsc.br
-    - https://reitoria.ufsc.br/
-    - http://reitoria.paginas.ufsc.br/pro-reitorias-e-secretarias/
-    - https://ufsc.br/reitoria
+    - https://www.ufsc.br
+    - https://www.ufsc.edu.br
+    - https://ufsc.edu.br
   - orgao: br-universidade-federal-de-sao-paulo
     motivo: 'https://www.unifesp.br: http 403; https://www.unifesp.edu.br: rede ([Errno -5] No address associated with ho);
       https://unifesp.edu.br: rede ([Errno -5] No address associated with h…'
@@ -884,9 +882,9 @@ resumo:
     motivo: 10 página(s) lida(s) sem casamento de cargo e nome
     paginas:
     - https://www.ufu.br
+    - https://comunica.ufu.br/noticias/2026/12/reitoria-nao-tera-expediente-na-tarde-desta-quarta-feira-1612
     - https://proae.ufu.br/institucional
     - https://proexc.ufu.br/institucional
-    - https://progep.ufu.br/institucional
   - orgao: br-universidade-federal-do-delta-do-parnaiba
     motivo: 'https://www.ufpi.br/ufdpar: rede (timed out); https://www.ufdpar.br: rede ([Errno -2] Name or service not known);
       https://www.ufdpar.edu.br: rede (timed out)…'
@@ -932,13 +930,20 @@ resumo:
     - https://www.ufpa.br
     - https://www.ufpa.edu.br
     - https://ufpa.edu.br
+  - orgao: br-universidade-federal-do-parana
+    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
+    paginas:
+    - https://www.ufpr.br
+    - https://ufpr.br/palavras-do-reitor/
+    - https://ufpr.br/gabinete-do-reitor/
+    - https://ufpr.br/galeria-de-reitores/
   - orgao: br-universidade-federal-do-reconcavo-da-bahia
-    motivo: 'https://ufrb.edu.br: rede ([Errno 101] Network is unreachable); https://www.ufrb.br: rede ([Errno -2] Name or
-      service not known); https://www.ufrb.edu.br: rede (timed out)'
+    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
     paginas:
     - https://ufrb.edu.br
-    - https://www.ufrb.br
-    - https://www.ufrb.edu.br
+    - https://ufrb.edu.br/reitoria
+    - https://ufrb.edu.br/proad
+    - https://ufrb.edu.br/proexc
   - orgao: br-universidade-federal-do-rio-grande-do-sul
     motivo: 'https://www.ufrgs.br: rede ([Errno 101] Network is unreachable); https://www.ufrgs.edu.br: rede ([Errno -2] Name
       or service not known); https://ufrgs.edu.br: rede ([Errno -2] Name…'
@@ -947,12 +952,12 @@ resumo:
     - https://www.ufrgs.edu.br
     - https://ufrgs.edu.br
   - orgao: br-universidade-federal-do-sul-da-bahia
-    motivo: 'https://www.ufsb.edu.br: erro TimeoutError; https://www.ufsb.br: rede ([Errno -2] Name or service not known);
-      https://ufsb.edu.br: erro TimeoutError'
+    motivo: 10 página(s) lida(s) sem casamento de cargo e nome
     paginas:
     - https://www.ufsb.edu.br
-    - https://www.ufsb.br
-    - https://ufsb.edu.br
+    - https://www.ufsb.edu.br/a-ufsb/reitoria
+    - https://www.ufsb.edu.br/a-ufsb/pro-reitorias
+    - https://www.ufsb.edu.br/tag-reitoria
   - orgao: br-universidade-federal-do-sul-e-sudeste-do-para
     motivo: 'https://www.unifesspa.edu.br: rede (timed out); https://www.unifesspa.br: rede ([Errno -2] Name or service not
       known); https://unifesspa.edu.br: rede ([Errno 101] Network is unreac…'
@@ -982,6 +987,13 @@ resumo:
     - https://www.ufra.edu.br/index.php/diretores-e-reitores
     - https://stic.ufra.edu.br/
     - https://www.ufra.edu.br/reitoria
+  - orgao: br-universidade-federal-rural-de-pernambuco
+    motivo: 'https://www.ufrpe.br: rede (timed out); https://www.ufrpe.edu.br: rede ([Errno -2] Name or service not known);
+      https://ufrpe.edu.br: rede ([Errno -2] Name or service not known)'
+    paginas:
+    - https://www.ufrpe.br
+    - https://www.ufrpe.edu.br
+    - https://ufrpe.edu.br
   - orgao: br-universidade-federal-rural-do-rio-de-janeiro
     motivo: 'https://www.ufrrj.br: rede (timed out); https://www.ufrrj.edu.br: rede ([Errno -2] Name or service not known);
       https://ufrrj.edu.br: rede ([Errno -2] Name or service not known)'
@@ -996,9 +1008,9 @@ resumo:
     - http://prograd.ufersa.edu.br
     - http://proppg.ufersa.edu.br
     - https://proec.ufersa.edu.br
-  requisicoes_http: 1037
+  requisicoes_http: 1033
   cache_hits: 3
-  duracao_s: 2996
+  duracao_s: 3154
 nodes: []
 positions:
 - id: br-tribunal-de-justica-do-distrito-federal-e-dos-territorios-presidente
@@ -1055,15 +1067,15 @@ positions:
   official_url: https://portal.trt11.jus.br
   verified: false
   people:
-  - id: br-p-jorge-alvaro-marques-guedes
-    name: Jorge Alvaro Marques Guedes
+  - id: br-p-ruth-barbosa-sampaio
+    name: Ruth Barbosa Sampaio
     started_at: null
     entry_mode: eleito_pares
     source: oficial
     source_url: https://portal.trt11.jus.br/index.php/home/presidencia
     checked_at: '2026-12-16'
     verified: false
-    note: 'página oficial do órgão; cargo na página: "Presidente"; trecho: Desembargador JORGE ALVARO MARQUES GUEDES - Presidente'
+    note: 'página oficial do órgão; cargo na página: "Presidente"; trecho: Desembargadora RUTH BARBOSA SAMPAIO - Presidente'
 - id: br-tribunal-regional-do-trabalho-da-12a-regiao-sc-presidente
   type: dept_head
   head_of: br-tribunal-regional-do-trabalho-da-12a-regiao-sc
@@ -1103,8 +1115,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-tribunal-regional-do-trabalho-da-14a-regiao-ro-e-ac-presidente
   type: dept_head
   head_of: br-tribunal-regional-do-trabalho-da-14a-regiao-ro-e-ac
@@ -1174,8 +1186,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-tribunal-regional-do-trabalho-da-18a-regiao-go-presidente
   type: dept_head
   head_of: br-tribunal-regional-do-trabalho-da-18a-regiao-go
@@ -1230,8 +1242,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-tribunal-regional-do-trabalho-da-20a-regiao-se-presidente
   type: dept_head
   head_of: br-tribunal-regional-do-trabalho-da-20a-regiao-se
@@ -1301,8 +1313,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-tribunal-regional-do-trabalho-da-24a-regiao-ms-presidente
   type: dept_head
   head_of: br-tribunal-regional-do-trabalho-da-24a-regiao-ms
@@ -1406,8 +1418,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-tribunal-regional-do-trabalho-da-6a-regiao-pe-presidente
   type: dept_head
   head_of: br-tribunal-regional-do-trabalho-da-6a-regiao-pe
@@ -1432,8 +1444,8 @@ positions:
     checked_at: '2026-10-21'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-tribunal-regional-do-trabalho-da-7a-regiao-ce-presidente
   type: dept_head
   head_of: br-tribunal-regional-do-trabalho-da-7a-regiao-ce
@@ -1457,10 +1469,9 @@ positions:
     source_url: https://www.trt7.jus.br/index.php/institucional/composicao/presidencia
     checked_at: '2026-11-11'
     verified: false
-    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18; página oficial do órgão; cargo na página:
-      "Presidente"…'
+    note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-tribunal-regional-do-trabalho-da-8a-regiao-pa-e-ap-presidente
   type: dept_head
   head_of: br-tribunal-regional-do-trabalho-da-8a-regiao-pa-e-ap
@@ -2271,16 +2282,15 @@ positions:
   official_url: https://www.gov.br
   verified: false
   people:
-  - id: br-p-marcia-angela-da-silva-aguiar
-    name: Marcia Angela da Silva Aguiar
+  - id: br-p-marcia-angela
+    name: Marcia Angela
     started_at: null
     entry_mode: nomeado
     source: oficial
-    source_url: https://www.gov.br/fundaj/pt-br/acesso-a-informacao/institucional/quem-e-quem-2023
+    source_url: https://www.gov.br/fundaj/pt-br/composicao/presidencia-1
     checked_at: '2026-12-16'
     verified: false
-    note: 'página oficial do órgão; cargo na página: "PRESIDENTA"; trecho: PRESIDENTA DA FUNDAÇÃO JOAQUIM NABUCO | MARCIA
-      ANGELA DA SILVA AGUIAR'
+    note: 'página oficial do órgão; cargo na página: "Presidente"; trecho: Agenda da Presidente MARCIA ANGELA DA SILVA AGUIAR'
 - id: br-fundacao-jorge-duprat-figueiredo-de-seguranca-e-medicina-do-trabalho-presidente
   type: dept_head
   head_of: br-fundacao-jorge-duprat-figueiredo-de-seguranca-e-medicina-do-trabalho
@@ -2490,21 +2500,9 @@ positions:
     Desenvolvimento, Indústria, Comércio e Serviços. Cargo de direção superior de livre nomeação e exoneração, que representa
     a SUFRAMA e responde por sua finalidade legal: promover o desenvolvimento socioeconômico, de forma sustentável, na sua
     área de atuação, mediante geração, atração e consolidação de investimentos, com vistas à inserção internacional compet…'
-  official_url: https://www.gov.br
+  official_url: https://www.gov.br/suframa/pt-br
   verified: false
-  people:
-  - id: br-p-leopoldo-augusto-melo-montenegro-junior
-    name: Leopoldo Augusto Melo Montenegro Júnior
-    started_at: null
-    entry_mode: nomeado
-    source: oficial
-    source_url: https://www.gov.br/suframa/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-11-11'
-    verified: false
-    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18; página oficial do órgão; cargo na página:
-      "SUPERINTENDENTE"…'
+  people: []
 - id: br-veiculo-de-desestatizacao-mg-investimentos-s-a-presidente
   type: dept_head
   head_of: br-veiculo-de-desestatizacao-mg-investimentos-s-a
@@ -2658,8 +2656,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-fundacao-universidade-federal-de-mato-grosso-do-sul-reitor
   type: dept_head
   head_of: br-fundacao-universidade-federal-de-mato-grosso-do-sul
@@ -3291,8 +3289,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-sergipe-reitor
   type: dept_head
   head_of: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-sergipe
@@ -3448,8 +3446,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-para-reitor
   type: dept_head
   head_of: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-para
@@ -3475,8 +3473,8 @@ positions:
     checked_at: '2026-10-21'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana-reitor
   type: dept_head
   head_of: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana
@@ -3518,8 +3516,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-de-janeiro-reitor
   type: dept_head
   head_of: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-de-janeiro
@@ -3545,10 +3543,9 @@ positions:
     source_url: https://ifrj.edu.br/reitoria/reitor
     checked_at: '2026-11-11'
     verified: false
-    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18; página oficial do órgão; cargo na página:
-      "Reitor"; trecho: Reitor | Prof.…'
+    note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-grande-do-norte-reitor
   type: dept_head
   head_of: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-grande-do-norte
@@ -3741,8 +3738,9 @@ positions:
     checked_at: '2026-11-18'
     verified: false
     note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      página oficial do órgão; cargo na página: "Reitor"; trecho: Reitor | Prof. Victor Barbosa Saraiva'
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25; página oficial do órgão; cargo na página:
+      "Reitor"; trecho: Reitor | Prof.…'
 - id: br-instituto-federal-de-educacao-ciencia-e-tecnologia-goiano-reitor
   type: dept_head
   head_of: br-instituto-federal-de-educacao-ciencia-e-tecnologia-goiano
@@ -4175,8 +4173,8 @@ positions:
     checked_at: '2026-11-25'
     verified: false
     note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; página oficial do órgão; cargo na página: "Reitor"; trecho: Reitor | Alfredo
-      Macedo Gomes'
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      página oficial do órgão; cargo na página: "Reitor"; trecho: Reitor | Alfredo Macedo Gomes'
 - id: br-universidade-federal-de-rondonopolis-reitor
   type: dept_head
   head_of: br-universidade-federal-de-rondonopolis
@@ -4264,8 +4262,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-universidade-federal-de-uberlandia-reitor
   type: dept_head
   head_of: br-universidade-federal-de-uberlandia
@@ -4522,8 +4520,8 @@ positions:
     checked_at: '2026-09-22'
     verified: false
     note: mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque
-      a página oficial não respondeu em 2026-12-02; mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25;
-      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-18…
+      a página oficial não respondeu em 2026-12-16; mantido da leitura anterior porque a página oficial não respondeu em 2026-12-02;
+      mantido da leitura anterior porque a página oficial não respondeu em 2026-11-25…
 - id: br-universidade-federal-do-parana-reitor
   type: dept_head
   head_of: br-universidade-federal-do-parana
@@ -4538,18 +4536,9 @@ positions:
     a educação, o ensino e o desenvolvimento tecnológico e a cultura filosófica, científica, literária e artística II - Formar
     profissi… Representa a universidade, preside o conselho universitário, provê os cargos do quadro e responde pela gestão
     acadêmica, orçamentária e de pessoal, escolhido em lista tríplice do colegiado máximo.
-  official_url: https://ufpr.br
+  official_url: https://www.ufpr.br
   verified: false
-  people:
-  - id: br-p-marcos-sfair-sunye
-    name: Marcos Sfair Sunye
-    started_at: null
-    entry_mode: nomeado
-    source: oficial
-    source_url: https://ufpr.br/gabinete-do-reitor/
-    checked_at: '2026-12-16'
-    verified: false
-    note: 'página oficial do órgão; cargo na página: "Reitor"; trecho: Reitor | Prof. Dr. Marcos Sfair Sunye'
+  people: []
 - id: br-universidade-federal-do-reconcavo-da-bahia-reitor
   type: dept_head
   head_of: br-universidade-federal-do-reconcavo-da-bahia
@@ -4799,7 +4788,8 @@ positions:
     source_url: https://ufrpe.br/reitoria/
     checked_at: '2026-12-16'
     verified: false
-    note: 'página oficial do órgão; cargo na página: "Reitora"; trecho: Reitora: | Professora Maria José de Sena'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-16; página oficial do órgão; cargo
+      na página: "Reitora"; trecho: Reitora: | Professora Maria José de Sena'
 - id: br-universidade-federal-rural-do-rio-de-janeiro-reitor
   type: dept_head
   head_of: br-universidade-federal-rural-do-rio-de-janeiro

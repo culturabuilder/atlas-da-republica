@@ -16,11 +16,11 @@ entre eles (quem elege, nomeia, sabatina, supervisiona, fiscaliza). Réplica, ad
 | O que o grafo tem hoje | |
 |---|---|
 | Nós e relações | **1351** nós · **1980** relações, cada uma com citação legal |
-| Pessoas | **1208** ocupando **1224** de **1298** cadeiras |
-| Cargos de chefia | **475** de **537** com ocupante (62 vazios) |
+| Pessoas | **1206** ocupando **1221** de **1298** cadeiras |
+| Cargos de chefia | **472** de **537** com ocupante (65 vazios) |
 | Órgãos sem cargo de chefia mapeado | **29** (tribunais regionais, estatais, universidades) |
 | Colegiados sem composição registrada | **220** de **270** |
-| Nomeações sem data de posse | **93** de **609** |
+| Nomeações sem data de posse | **93** de **606** |
 
 Atualizado em 2026-12-16.
 <!-- /ATLAS:NUMEROS -->
