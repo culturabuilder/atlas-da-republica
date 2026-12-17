@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-16'
+generated_at: '2026-12-17'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-18'
+janela_inicio: '2026-09-19'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,12 +11,12 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 166
-    dias_com_agenda: 49
+    compromissos_90d: 162
+    dias_com_agenda: 48
     por_tipo:
       audiencia: 50
-      evento: 44
-      viagem: 44
+      viagem: 42
+      evento: 42
       reuniao: 23
       outro: 5
     entidades_top:
@@ -49,8 +49,6 @@ people:
       n: 17
     - nome: Aeroporto de Congonhas
       n: 4
-    - nome: Aeroporto de Congonhas – São Paulo
-      n: 3
     - nome: Residência Oficial, Nova York (EUA)
       n: 3
     - nome: Plenária Anadolu, Centro de Exposições de Antália
@@ -60,6 +58,8 @@ people:
     - nome: Sala Plenária
       n: 3
     - nome: Aeroporto Internacional John F. Kennedy
+      n: 2
+    - nome: Cidade Tiradentes, São Paulo
       n: 2
     ultimo: '2026-12-15'
     recentes:
@@ -113,21 +113,8 @@ people:
       tipo: evento
       local: Sala Plenária -  Trump National Doral, Miami (EUA)
       participantes: []
-    dias_nao_lidos: 0
+    dias_nao_lidos: 2
     dias:
-      presidente/2026-09-18:
-      - hora: '10:30'
-        titulo: Apresentação das forças de segurança que atuam no Estado do Rio de Janeiro
-        local: Pátio do Complexo da Polícia Rodoviária Federal, BR-116, Km 163, Vigário Geral – Rio de Janeiro
-      - hora: '11:30'
-        titulo: Intervenções no contexto das ações integradas de Segurança Pública no Estado do Rio de Janeiro
-        local: BR-116, Km 163, Vigário Geral – Rio de Janeiro
-      - hora: '14:15'
-        titulo: Partida para São Paulo
-        local: III COMAR – Rio de Janeiro
-      - hora: '15:15'
-        titulo: Chegada a São Paulo
-        local: Aeroporto de Congonhas – São Paulo
       presidente/2026-09-19: []
       presidente/2026-09-20:
       - hora: '10:30'
@@ -718,7 +705,6 @@ people:
       - hora: '20:20'
         titulo: Partida para Brasília
         local: Aeroporto de Miami Homestead
-      presidente/2026-12-16: []
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -726,12 +712,12 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 44
-    dias_com_agenda: 25
+    compromissos_90d: 39
+    dias_com_agenda: 23
     por_tipo:
-      audiencia: 20
-      evento: 14
-      reuniao: 5
+      audiencia: 17
+      evento: 13
+      reuniao: 4
       viagem: 3
       outro: 2
     entidades_top:
@@ -753,17 +739,13 @@ people:
       n: 1
     - nome: Carolina Ricardo (Diretora Executiva do Instituto Sou na Paz)
       n: 1
-    - nome: Luis Felipe Salomão (Ministro do Superior Tribunal de Justiça - STJ)
-      n: 1
     locais_top:
     - nome: Palácio do Planalto, Anexo II
-      n: 19
+      n: 16
     - nome: Brasília/DF
-      n: 13
+      n: 12
     - nome: Palácio do Planalto
       n: 6
-    - nome: Registro/SP
-      n: 1
     - nome: Esplanada dos Ministérios, Bloco D
       n: 1
     - nome: São Paulo/SP
@@ -774,36 +756,8 @@ people:
       n: 1
     - nome: Guaratinguetá/SP
       n: 1
-    ultimo: '2026-12-16'
+    ultimo: '2026-12-10'
     recentes:
-    - data: '2026-12-16'
-      hora: '16:00'
-      titulo: Frederico Siqueira, Ministro de Estado das Comunicações
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes:
-      - nome: Frederico Siqueira
-        entidade: Ministro de Estado das Comunicações
-    - data: '2026-12-16'
-      hora: '15:00'
-      titulo: Embaixadora Maria Laura Secretária-Geral do Ministério das Relações Exteriores
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes: []
-    - data: '2026-12-16'
-      hora: '11:00'
-      titulo: Luis Felipe Salomão, Ministro do Superior Tribunal de Justiça - STJ
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes:
-      - nome: Luis Felipe Salomão
-        entidade: Ministro do Superior Tribunal de Justiça - STJ
-    - data: '2026-12-16'
-      hora: 09:00
-      titulo: Entrega de Viaturas para Polícias Municipais
-      tipo: evento
-      local: Brasília/DF
-      participantes: []
     - data: '2026-12-10'
       hora: '17:00'
       titulo: Solenidade de Diplomação do Presidente e do Vice-Presidente da República
@@ -831,13 +785,36 @@ people:
       tipo: evento
       local: Brasília/DF
       participantes: []
-    dias_nao_lidos: 0
+    - data: '2026-12-09'
+      hora: 09:00
+      titulo: Cerimônia dos 300 Dias do Pacto Brasil entre os Três Poderes para o Enfrentamento do Feminicídio
+      tipo: evento
+      local: Palácio do Planalto
+      participantes: []
+    - data: '2026-12-08'
+      hora: '16:30'
+      titulo: Cerimônia de Abertura da Entrega do Programa Portal Único de Comércio Exterior
+      tipo: evento
+      local: Brasília/DF
+      participantes: []
+    - data: '2026-12-08'
+      hora: '15:00'
+      titulo: George Santoro, Ministro de Estado dos Transportes
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: George Santoro
+        entidade: Ministro de Estado dos Transportes
+    - data: '2026-12-08'
+      hora: 09:00
+      titulo: General Amaro, Ministro-Chefe do Gabinete de Segurança Institucional da Presidência da República
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: Ministro-Chefe do Gabinete de Segurança Institucional da Presidência da República
+        entidade: General Amaro
+    dias_nao_lidos: 4
     dias:
-      vice/2026-09-18:
-      - hora: 09:00
-        titulo: Reunião com prefeitos de municípios atingidos pelas chuvas no Vale do Ribeira
-        local: Registro/SP
-      vice/2026-09-18-b1: []
       vice/2026-09-19: []
       vice/2026-09-19-b1: []
       vice/2026-09-20: []
@@ -1133,20 +1110,6 @@ people:
       vice/2026-12-14-b1: []
       vice/2026-12-15: []
       vice/2026-12-15-b1: []
-      vice/2026-12-16:
-      - hora: 09:00
-        titulo: Entrega de Viaturas para Polícias Municipais
-        local: Brasília/DF
-      - hora: '11:00'
-        titulo: Luis Felipe Salomão, Ministro do Superior Tribunal de Justiça - STJ
-        local: Palácio do Planalto, Anexo II
-      - hora: '15:00'
-        titulo: Embaixadora Maria Laura Secretária-Geral do Ministério das Relações Exteriores
-        local: Palácio do Planalto, Anexo II
-      - hora: '16:00'
-        titulo: Frederico Siqueira, Ministro de Estado das Comunicações
-        local: Palácio do Planalto, Anexo II
-      vice/2026-12-16-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 166 compromissos em 49 dias (0 dias não lidos)'
-- 'br-p-geraldo-alckmin: 44 compromissos em 25 dias (0 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 162 compromissos em 48 dias (2 dias não lidos)'
+- 'br-p-geraldo-alckmin: 39 compromissos em 23 dias (4 dias não lidos)'
