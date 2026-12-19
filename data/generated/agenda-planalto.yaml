@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-18'
+generated_at: '2026-12-19'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-20'
+janela_inicio: '2026-09-21'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,12 +11,12 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 171
-    dias_com_agenda: 51
+    compromissos_90d: 165
+    dias_com_agenda: 49
     por_tipo:
       audiencia: 50
-      evento: 47
-      viagem: 45
+      evento: 43
+      viagem: 43
       reuniao: 24
       outro: 5
     entidades_top:
@@ -44,7 +44,7 @@ people:
     - nome: Palácio da Alvorada
       n: 42
     - nome: Base Aérea de Brasília
-      n: 20
+      n: 19
     - nome: Palácio do Planalto
       n: 18
     - nome: Aeroporto de Congonhas
@@ -57,38 +57,12 @@ people:
       n: 3
     - nome: Sala Plenária
       n: 3
-    - nome: Aeroporto Internacional John F. Kennedy
-      n: 2
     - nome: Cidade Tiradentes, São Paulo
       n: 2
-    ultimo: '2026-12-18'
+    - nome: Rua Boaventura da Silva – Umarizal, Belém
+      n: 2
+    ultimo: '2026-12-17'
     recentes:
-    - data: '2026-12-18'
-      hora: '18:00'
-      titulo: Cerimônia de filiação do Ministro Guilherme Boulos ao Partido dos Trabalhadores
-      tipo: evento
-      local: Sindicato dos Metalúrgicos do ABC – São Bernardo do Campo (SP)
-      participantes: []
-    - data: '2026-12-18'
-      hora: '16:00'
-      titulo: Cerimônia de entrega de unidades habitacionais do Conjunto Habitacional Silvina Audi e entregas simultâneas
-        do “Minha Casa, Minha Vida”
-      tipo: evento
-      local: Rua Padre Léo Comissari, s/nº – Ferrazópolis, em frente ao Conjunto Habitacional Silvina Audi, São Bernardo do
-        Campo (SP)
-      participantes: []
-    - data: '2026-12-18'
-      hora: '11:30'
-      titulo: Cerimônia alusiva à ExpoCatadores 2026 e ao Natal dos Catadores e Catadoras
-      tipo: evento
-      local: Expo Center Norte, Vila Guilherme – São Paulo
-      participantes: []
-    - data: '2026-12-18'
-      hora: '10:30'
-      titulo: Visita a estandes da ExpoCatadores
-      tipo: evento
-      local: Expo Center Norte, Vila Guilherme – São Paulo
-      participantes: []
     - data: '2026-12-17'
       hora: '18:00'
       titulo: Chegada a São Paulo
@@ -113,15 +87,33 @@ people:
       tipo: evento
       local: Palácio do Planalto
       participantes: []
-    dias_nao_lidos: 0
+    - data: '2026-12-16'
+      hora: 06:30
+      titulo: Chegada a Brasília
+      tipo: viagem
+      local: Base Aérea de Brasília
+      participantes: []
+    - data: '2026-12-15'
+      hora: '20:20'
+      titulo: Partida para Brasília
+      tipo: viagem
+      local: Aeroporto de Miami Homestead
+      participantes: []
+    - data: '2026-12-15'
+      hora: '16:30'
+      titulo: Reunião com representantes sindicais da Federação Estadunidense do Trabalho e Congresso das Organizações Industriais
+        (AFL-CIO)
+      tipo: reuniao
+      local: local de hospedagem
+      participantes: []
+    - data: '2026-12-15'
+      hora: '15:20'
+      titulo: Cerimônia de transmissão da presidência do G-20 para o Reino Unido
+      tipo: evento
+      local: Sala Plenária
+      participantes: []
+    dias_nao_lidos: 2
     dias:
-      presidente/2026-09-20:
-      - hora: '10:30'
-        titulo: Partida para Nova York, Estados Unidos da América
-        local: Base Aérea de Brasília
-      - hora: '18:15'
-        titulo: Chegada a Nova York
-        local: Aeroporto Internacional John F. Kennedy
       presidente/2026-09-21:
       - hora: '10:30'
         titulo: Reunião com o Presidente da República Oriental do Uruguai, Yamandú Orsi
@@ -721,21 +713,6 @@ people:
       - hora: '18:00'
         titulo: Chegada a São Paulo
         local: Aeroporto de Congonhas
-      presidente/2026-12-18:
-      - hora: '10:30'
-        titulo: Visita a estandes da ExpoCatadores
-        local: Expo Center Norte, Vila Guilherme – São Paulo
-      - hora: '11:30'
-        titulo: Cerimônia alusiva à ExpoCatadores 2026 e ao Natal dos Catadores e Catadoras
-        local: Expo Center Norte, Vila Guilherme – São Paulo
-      - hora: '16:00'
-        titulo: Cerimônia de entrega de unidades habitacionais do Conjunto Habitacional Silvina Audi e entregas simultâneas
-          do “Minha Casa, Minha Vida”
-        local: Rua Padre Léo Comissari, s/nº – Ferrazópolis, em frente ao Conjunto Habitacional Silvina Audi, São Bernardo
-          do Campo (SP)
-      - hora: '18:00'
-        titulo: Cerimônia de filiação do Ministro Guilherme Boulos ao Partido dos Trabalhadores
-        local: Sindicato dos Metalúrgicos do ABC – São Bernardo do Campo (SP)
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -743,11 +720,11 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 49
-    dias_com_agenda: 26
+    compromissos_90d: 47
+    dias_com_agenda: 25
     por_tipo:
-      audiencia: 22
-      evento: 17
+      audiencia: 21
+      evento: 16
       reuniao: 5
       viagem: 3
       outro: 2
@@ -774,9 +751,9 @@ people:
       n: 1
     locais_top:
     - nome: Palácio do Planalto, Anexo II
-      n: 21
+      n: 20
     - nome: Brasília/DF
-      n: 17
+      n: 16
     - nome: Palácio do Planalto
       n: 6
     - nome: Esplanada dos Ministérios, Bloco D
@@ -789,22 +766,8 @@ people:
       n: 1
     - nome: Guaratinguetá/SP
       n: 1
-    ultimo: '2026-12-18'
+    ultimo: '2026-12-17'
     recentes:
-    - data: '2026-12-18'
-      hora: '15:00'
-      titulo: Rachel Barros de Oliveira, Ministra da Igualdade Racial
-      tipo: audiencia
-      local: Palácio do Planalto, Anexo II
-      participantes:
-      - nome: Rachel Barros de Oliveira
-        entidade: Ministra da Igualdade Racial
-    - data: '2026-12-18'
-      hora: '10:00'
-      titulo: Solenidade de Formatura de Encerramento do Curso de Formação Profissional no Cargo de Agente de Polícia Federal
-      tipo: evento
-      local: Brasília/DF
-      participantes: []
     - data: '2026-12-17'
       hora: '19:00'
       titulo: Wellington Dias, Ministro de Estado Desenvolvimento e Assistência Social, Família e Combate à Fome
@@ -843,10 +806,22 @@ people:
       tipo: audiencia
       local: Palácio do Planalto, Anexo II
       participantes: []
-    dias_nao_lidos: 0
+    - data: '2026-12-16'
+      hora: '11:00'
+      titulo: Luis Felipe Salomão, Ministro do Superior Tribunal de Justiça - STJ
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: Luis Felipe Salomão
+        entidade: Ministro do Superior Tribunal de Justiça - STJ
+    - data: '2026-12-16'
+      hora: 09:00
+      titulo: Entrega de Viaturas para Polícias Municipais
+      tipo: evento
+      local: Brasília/DF
+      participantes: []
+    dias_nao_lidos: 4
     dias:
-      vice/2026-09-20: []
-      vice/2026-09-20-b1: []
       vice/2026-09-21: []
       vice/2026-09-21-b1: []
       vice/2026-09-22: []
@@ -1166,14 +1141,6 @@ people:
         titulo: Wellington Dias, Ministro de Estado Desenvolvimento e Assistência Social, Família e Combate à Fome
         local: Palácio do Planalto, Anexo II
       vice/2026-12-17-b1: []
-      vice/2026-12-18:
-      - hora: '10:00'
-        titulo: Solenidade de Formatura de Encerramento do Curso de Formação Profissional no Cargo de Agente de Polícia Federal
-        local: Brasília/DF
-      - hora: '15:00'
-        titulo: Rachel Barros de Oliveira, Ministra da Igualdade Racial
-        local: Palácio do Planalto, Anexo II
-      vice/2026-12-18-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 171 compromissos em 51 dias (0 dias não lidos)'
-- 'br-p-geraldo-alckmin: 49 compromissos em 26 dias (0 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 165 compromissos em 49 dias (2 dias não lidos)'
+- 'br-p-geraldo-alckmin: 47 compromissos em 25 dias (4 dias não lidos)'
