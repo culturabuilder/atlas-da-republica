@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-19'
+generated_at: '2026-12-20'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-21'
+janela_inicio: '2026-09-22'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,13 +11,13 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 165
-    dias_com_agenda: 49
+    compromissos_90d: 162
+    dias_com_agenda: 48
     por_tipo:
-      audiencia: 50
+      audiencia: 48
       evento: 43
       viagem: 43
-      reuniao: 24
+      reuniao: 23
       outro: 5
     entidades_top:
     - nome: Oswaldo Malatesta (Chefe do Gabinete Pessoal do Presidente da República)
@@ -49,8 +49,6 @@ people:
       n: 18
     - nome: Aeroporto de Congonhas
       n: 5
-    - nome: Residência Oficial, Nova York (EUA)
-      n: 3
     - nome: Plenária Anadolu, Centro de Exposições de Antália
       n: 3
     - nome: Centro de Convenções Internacional das Filipinas
@@ -60,6 +58,8 @@ people:
     - nome: Cidade Tiradentes, São Paulo
       n: 2
     - nome: Rua Boaventura da Silva – Umarizal, Belém
+      n: 2
+    - nome: Plenário do Senado Federal
       n: 2
     ultimo: '2026-12-17'
     recentes:
@@ -112,18 +112,8 @@ people:
       tipo: evento
       local: Sala Plenária
       participantes: []
-    dias_nao_lidos: 2
+    dias_nao_lidos: 3
     dias:
-      presidente/2026-09-21:
-      - hora: '10:30'
-        titulo: Reunião com o Presidente da República Oriental do Uruguai, Yamandú Orsi
-        local: Residência Oficial, Nova York (EUA)
-      - hora: '11:30'
-        titulo: Audiência ao Prefeito da Cidade de Nova York, Zohran Mamdani
-        local: Residência Oficial, Nova York (EUA)
-      - hora: '18:00'
-        titulo: Audiência ao Senador Bernie Sanders
-        local: Residência Oficial, Nova York (EUA)
       presidente/2026-09-22:
       - hora: 08:40
         titulo: Encontro com o Secretário-Geral das Nações Unidas, António Guterres
@@ -820,10 +810,8 @@ people:
       tipo: evento
       local: Brasília/DF
       participantes: []
-    dias_nao_lidos: 4
+    dias_nao_lidos: 6
     dias:
-      vice/2026-09-21: []
-      vice/2026-09-21-b1: []
       vice/2026-09-22: []
       vice/2026-09-22-b1: []
       vice/2026-09-23:
@@ -1142,5 +1130,5 @@ people:
         local: Palácio do Planalto, Anexo II
       vice/2026-12-17-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 165 compromissos em 49 dias (2 dias não lidos)'
-- 'br-p-geraldo-alckmin: 47 compromissos em 25 dias (4 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 162 compromissos em 48 dias (3 dias não lidos)'
+- 'br-p-geraldo-alckmin: 47 compromissos em 25 dias (6 dias não lidos)'
