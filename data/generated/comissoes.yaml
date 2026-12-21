@@ -1,6 +1,6 @@
 # GERADO por etl/comissoes.py. Não edite à mão.
 generated_from: legis.senado.leg.br/dadosabertos + dadosabertos.camara.leg.br
-generated_at: '2026-12-18'
+generated_at: '2026-12-21'
 pessoas_reaproveitadas: 66
 ids_corrigidos:
   br-p-cd-353: br-p-cd-73788 (Ricardo Barros)
@@ -69,7 +69,6 @@ ids_corrigidos:
   br-p-cd-6592: br-p-cd-220713 (Saullo Vianna)
   br-p-cd-6597: br-p-cd-221338 (Professora Luciene Cavalcante)
 pessoas_novas:
-  - Ciro Nogueira (?/sf)
   - Leila Barros (?/sf)
   - Rodrigo Pacheco (?/sf)
 nodes:
@@ -750,11 +749,11 @@ nodes:
       - Comissão de Relações Exteriores e de Defesa Nacional
     description: 'Comissão permanente da Câmara dos Deputados (CREDN). Discute e vota as proposições da sua área
       temática, podendo aprová-las em caráter conclusivo sem passar pelo Plenário, e fiscaliza os atos do Executivo
-      no seu campo. Composição atual: 32 titulares.'
+      no seu campo. Composição atual: 33 titulares.'
     cite: CF/88 art. 58; RICD arts. 22 e 32
     cite_url: https://www.camara.leg.br/internet/legislacao/regimento_interno/RIpdf/RegInterno.pdf
     official_url: https://www.camara.leg.br/comissoes/credn
-    seats_count: 32
+    seats_count: 33
     verified: true
   - id: br-comissao-de-saude-da-camara
     type: commission
@@ -1172,12 +1171,13 @@ positions:
       image_url: http://www.senado.leg.br/senadores/img/fotos-oficiais/senador5977.jpg
     - id: br-p-sf-739
       name: Ciro Nogueira
-      party: null
-      uf: null
+      party: PP
+      uf: PI
       role: Titular
       entry_mode: eleito
       source: senado
       source_url: https://legis.senado.leg.br/comissoes/comissao?codcol=38
+      image_url: http://www.senado.leg.br/senadores/img/fotos-oficiais/senador739.jpg
     - id: br-p-sf-6341
       name: Hamilton Mourão
       party: REPUBLICANOS
@@ -8390,7 +8390,7 @@ positions:
       source_url: https://dadosabertos.camara.leg.br/api/v2/deputados/220602
     - id: br-p-cd-220604
       name: Marcos Tavares
-      party: PDT
+      party: PODE
       uf: RJ
       image_url: https://www.camara.leg.br/internet/deputado/bandep/220604.jpg
       role: Titular
@@ -11728,7 +11728,7 @@ positions:
       source_url: https://dadosabertos.camara.leg.br/api/v2/deputados/204410
     - id: br-p-cd-220604
       name: Marcos Tavares
-      party: PDT
+      party: PODE
       uf: RJ
       image_url: https://www.camara.leg.br/internet/deputado/bandep/220604.jpg
       role: Suplente
@@ -12610,7 +12610,7 @@ positions:
       source_url: https://dadosabertos.camara.leg.br/api/v2/deputados/220599
     - id: br-p-cd-220604
       name: Marcos Tavares
-      party: PDT
+      party: PODE
       uf: RJ
       image_url: https://www.camara.leg.br/internet/deputado/bandep/220604.jpg
       role: Suplente
@@ -16599,6 +16599,16 @@ positions:
       entry_mode: eleito
       source: camara
       source_url: https://dadosabertos.camara.leg.br/api/v2/deputados/220642
+    - id: br-p-cd-160604
+      name: Pedro Uczai
+      party: PT
+      uf: SC
+      image_url: https://www.camara.leg.br/internet/deputado/bandep/160604.jpg
+      role: Titular
+      started_at: '2026-12-21'
+      entry_mode: eleito
+      source: camara
+      source_url: https://dadosabertos.camara.leg.br/api/v2/deputados/160604
     - id: br-p-cd-220590
       name: Coronel Ulysses
       party: UNIÃO

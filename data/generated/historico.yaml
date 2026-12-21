@@ -1,22 +1,22 @@
 # GERADO por etl/historico.py. Não edite à mão.
-generated_at: '2026-12-20T16:07:36Z'
+generated_at: '2026-12-21T18:54:55Z'
 fonte: wikidata.org — P39 (cargo ocupado) com qualificadores P580/P582/P585/P1365/P1366/P2868 via busca haswbstatement; ou
   P488/P169/P1037 no item do órgão (rota org_item); desde 1985
 resumo:
-  cargos_com_historico: 65
+  cargos_com_historico: 64
   cargos_por_rota:
     busca: 8
-    mapa: 42
+    mapa: 41
     org_item: 7
     override: 8
   cargos_sem_qid: 80
-  cargos_vazios_no_wikidata: 6
+  cargos_vazios_no_wikidata: 7
   qids_invalidos: {}
-  mandatos: 571
-  mandatos_com_inicio_e_fim: 491
-  mandatos_sem_data: 202
-  mediana_geral_dias: 546
-  atualizados: 21
+  mandatos: 559
+  mandatos_com_inicio_e_fim: 482
+  mandatos_sem_data: 200
+  mediana_geral_dias: 553
+  atualizados: 19
   sem_qid:
     - br-ana-diretor
     - br-ana-dirigente
@@ -99,8 +99,9 @@ resumo:
     - br-telebras-dirigente
     - br-tribunal-superior-do-trabalho-presidente
   vazios:
-    - br-fiocruz-dirigente
+    - br-ibama-dirigente
     - br-ipea-dirigente
+    - br-presidente-da-camara-dos-deputados
     - br-agencia-espacial-brasileira-dirigente
     - br-anp-dirigente
     - br-procurador-geral-da-uniao
@@ -494,10 +495,10 @@ cargos:
       Fernando Henrique Cardoso: 1
       Lula: 2
       Michel Temer: 1
-    ocupante_atual: Aloizio Mercadante
+    ocupante_atual: null
     wikidata_mais_recente: Aloizio Mercadante
-    wikidata_atualizado: true
-    ocupante_atual_no_wikidata: true
+    wikidata_atualizado: false
+    ocupante_atual_no_wikidata: false
     sem_data_n: 0
     sem_data: []
   br-caixa-economica-federal-dirigente:
@@ -1086,6 +1087,47 @@ cargos:
     ocupante_atual_no_wikidata: false
     sem_data_n: 0
     sem_data: []
+  br-fiocruz-dirigente:
+    qid: Q116456463
+    rota: mapa
+    nome: Presidente da Fiocruz
+    ocupantes: 2
+    mandatos_n: 2
+    mediana_dias: 2556
+    mandatos:
+      - qid: Q92645474
+        nome: Paulo M Buss
+        inicio: '2000'
+        fim: '2008'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: null
+        morte: null
+        dias: 2922
+        presidente: Fernando Henrique Cardoso
+        papel: null
+      - qid: Q96741667
+        nome: Nísia Trindade Lima
+        inicio: '2017'
+        fim: '2023'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1958-01-17'
+        morte: null
+        dias: 2191
+        presidente: Michel Temer
+        papel: null
+    por_presidente:
+      Fernando Henrique Cardoso: 1
+      Michel Temer: 1
+    ocupante_atual: Mario Santos Moreira
+    wikidata_mais_recente: Nísia Trindade Lima
+    wikidata_atualizado: false
+    ocupante_atual_no_wikidata: false
+    sem_data_n: 0
+    sem_data: []
   br-funai-dirigente:
     qid: Q121223689
     rota: mapa
@@ -1260,147 +1302,6 @@ cargos:
       Jair Bolsonaro: 1
     ocupante_atual: Lucia Alberta Andrade Baré
     wikidata_mais_recente: Joênia Wapichana
-    wikidata_atualizado: false
-    ocupante_atual_no_wikidata: false
-    sem_data_n: 0
-    sem_data: []
-  br-ibama-dirigente:
-    qid: Q104064343
-    rota: mapa
-    nome: Presidente do Ibama
-    ocupantes: 10
-    mandatos_n: 10
-    mediana_dias: 366
-    mandatos:
-      - qid: Q104099660
-        nome: Fernando César Mesquita
-        inicio: '1989-01-25'
-        fim: '1990-03-15'
-        interino: false
-        substituiu: null
-        substituido_por: null
-        nascimento: '1938-12-11'
-        morte: null
-        dias: 414
-        presidente: José Sarney
-        papel: null
-      - qid: Q10309083
-        nome: José Carlos Carvalho
-        inicio: '1990-09-04'
-        fim: '1990-11-05'
-        interino: false
-        substituiu: null
-        substituido_por: null
-        nascimento: '1952-09-05'
-        morte: null
-        dias: 62
-        presidente: Fernando Collor
-        papel: null
-      - qid: Q21531352
-        nome: Maria Tereza Jorge Pádua
-        inicio: '1992-03-23'
-        fim: '1992-07-17'
-        interino: false
-        substituiu: null
-        substituido_por: Q10283087
-        nascimento: '1943-05-08'
-        morte: null
-        dias: 116
-        presidente: Fernando Collor
-        papel: null
-      - qid: Q10283087
-        nome: Flávio Miragaia Perri
-        inicio: '1992-07-17'
-        fim: '1992-10-07'
-        interino: false
-        substituiu: Q21531352
-        substituido_por: null
-        nascimento: '1940-12-01'
-        morte: null
-        dias: 82
-        presidente: Fernando Collor
-        papel: null
-      - qid: Q10357609
-        nome: Raul Jungmann
-        inicio: '1995-02-21'
-        fim: '1996-04-29'
-        interino: false
-        substituiu: null
-        substituido_por: null
-        nascimento: '1952-04-03'
-        morte: '2026-01-18'
-        dias: 433
-        presidente: Fernando Henrique Cardoso
-        papel: null
-      - qid: Q104102369
-        nome: Bazileu Alves Margarido Neto
-        inicio: '2007-02-05'
-        fim: '2008-02-06'
-        interino: false
-        substituiu: null
-        substituido_por: Q10363391
-        nascimento: '1961-02-04'
-        morte: null
-        dias: 366
-        presidente: Lula
-        papel: null
-      - qid: Q10363391
-        nome: Roberto Messias Franco
-        inicio: '2008-02-06'
-        fim: '2010-05-04'
-        interino: false
-        substituiu: Q104102369
-        substituido_por: null
-        nascimento: '1946-12-30'
-        morte: null
-        dias: 818
-        presidente: Lula
-        papel: null
-      - qid: Q21490937
-        nome: Marilene Ramos
-        inicio: '2015-05-05'
-        fim: '2016-02-06'
-        interino: false
-        substituiu: null
-        substituido_por: Q104078453
-        nascimento: '1960-06-23'
-        morte: null
-        dias: 277
-        presidente: Dilma Rousseff
-        papel: null
-      - qid: Q104078453
-        nome: Suely Araújo
-        inicio: '2016-02-06'
-        fim: '2019-01-07'
-        interino: false
-        substituiu: Q21490937
-        substituido_por: Q104106746
-        nascimento: null
-        morte: null
-        dias: 1066
-        presidente: Dilma Rousseff
-        papel: null
-      - qid: Q104106746
-        nome: Eduardo Fortunato Bim
-        inicio: '2019-01-08'
-        fim: null
-        interino: false
-        substituiu: Q104078453
-        substituido_por: null
-        nascimento: '1979'
-        morte: null
-        dias: null
-        presidente: Jair Bolsonaro
-        papel: null
-    por_presidente:
-      José Sarney: 1
-      Fernando Collor: 3
-      Fernando Henrique Cardoso: 1
-      Lula: 2
-      Dilma Rousseff: 2
-      Jair Bolsonaro: 1
-    ocupante_atual: Jair Schmitt
-    wikidata_mais_recente: Eduardo Fortunato Bim
     wikidata_atualizado: false
     ocupante_atual_no_wikidata: false
     sem_data_n: 0
@@ -2995,14 +2896,14 @@ cargos:
         nome: Maílson da Nóbrega
       - qid: Q3069477
         nome: Fernando José de Portugal e Castro
+      - qid: Q9594135
+        nome: Alberto Andrade de Queirós
       - qid: Q10341519
         nome: Orlando Bandeira Vilela
       - qid: Q10340898
         nome: Onaldo Brancante Machado
       - qid: Q10324189
         nome: Manuel Guilherme da Silveira Filho
-      - qid: Q9594135
-        nome: Alberto Andrade de Queirós
       - qid: Q10346895
         nome: Paulo de Lira Tavares
       - qid: Q10270754
@@ -6280,69 +6181,6 @@ cargos:
         nome: José Eduardo Dutra
       - qid: Q21290049
         nome: Arthur Duarte Candal da Fonseca
-  br-presidente-da-camara-dos-deputados:
-    qid: Q20060698
-    rota: mapa
-    nome: Presidente da Câmara dos Deputados
-    ocupantes: 4
-    mandatos_n: 4
-    mediana_dias: 1198
-    mandatos:
-      - qid: Q12734620
-        nome: Luís Eduardo Magalhães
-        inicio: '1995-02-02'
-        fim: '1997-02-05'
-        interino: false
-        substituiu: null
-        substituido_por: null
-        nascimento: '1955-03-16'
-        morte: '1998-04-21'
-        dias: 734
-        papel: null
-      - qid: Q10293167
-        nome: Rodrigo Maia
-        inicio: '2016-07-14'
-        fim: '2021-02-01'
-        interino: false
-        substituiu: Q10392958
-        substituido_por: Q23904977
-        nascimento: '1970-06-12'
-        morte: null
-        dias: 1663
-        papel: null
-      - qid: Q23904977
-        nome: Arthur Lira
-        inicio: '2021-02-01'
-        fim: null
-        interino: false
-        substituiu: Q10293167
-        substituido_por: null
-        nascimento: '1969-06-25'
-        morte: null
-        dias: null
-        papel: null
-      - qid: Q10298778
-        nome: Hugo Motta
-        inicio: '2025-02-01'
-        fim: null
-        interino: false
-        substituiu: Q23904977
-        substituido_por: null
-        nascimento: '1989-09-11'
-        morte: null
-        dias: null
-        papel: null
-    por_presidente: {}
-    ocupante_atual: Hugo Motta
-    wikidata_mais_recente: Hugo Motta
-    wikidata_atualizado: true
-    ocupante_atual_no_wikidata: true
-    sem_data_n: 2
-    sem_data:
-      - qid: Q518766
-        nome: Aldo Rebelo
-      - qid: Q10270994
-        nome: Efraim Morais
   br-presidente-da-republica:
     qid: Q5176750
     rota: override

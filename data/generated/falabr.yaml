@@ -1,16 +1,16 @@
 # GERADO por etl/falabr.py. Não edite à mão.
-generated_at: '2026-12-20'
+generated_at: '2026-12-21'
 ano: 2026
 fonte: Fala.BR (Lei 12.527/2011), dados abertos da Controladoria-Geral da União
 nota: 'Pedidos de acesso à informação de esfera federal registrados no ano. A taxa de negativa olha só os pedidos que o órgão decidiu sobre informação que
   lhe cabia: ''informação inexistente'' e ''não tem competência'' são contados à parte, porque somá-los inflaria a opacidade de quem apenas recebeu pedido
   endereçado errado. Recurso é atribuído ao órgão reclamado, não a quem julga. Taxa só é calculada com 20 decisões ou mais.'
 resumo:
-  pedidos: 82242
+  pedidos: 82254
   orgaos: 322
   orgaos_casados: 286
-  recursos: 11525
-  decididos: 73819
+  recursos: 11530
+  decididos: 73829
   pct_negado_ou_parcial_geral: 20.6
   orgaos_com_taxa: 281
 mais_negam:
@@ -2273,8 +2273,8 @@ orgaos:
       n: 38
   UFMA – Fundação Universidade Federal do Maranhão:
     node: br-fundacao-universidade-federal-do-maranhao
-    pedidos: 251
-    concedido: 239
+    pedidos: 252
+    concedido: 240
     negado: 3
     parcial: 1
     inexistente: 1
@@ -2284,15 +2284,15 @@ orgaos:
     outra: 0
     prorrogados: 75
     recursos: 29
-    decididos: 243
+    decididos: 244
     pct_negado_ou_parcial: 1.6
-    pct_prorrogado: 29.9
+    pct_prorrogado: 29.8
     motivos_top:
     - motivo: "\0"
-      n: 251
+      n: 252
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 188
+      n: 189
     - assunto: Concursos e processos seletivos
       n: 22
     - assunto: Educação Superior
@@ -3243,6 +3243,30 @@ orgaos:
       n: 6
     - assunto: Proteção e Benefícios ao Trabalhador
       n: 5
+  ECT – Empresa Brasileira de Correios e Telégrafos:
+    node: br-correios
+    pedidos: 169
+    concedido: 104
+    negado: 19
+    parcial: 30
+    inexistente: 11
+    sem_competencia: 1
+    fora_da_lai: 2
+    duplicada: 2
+    outra: 0
+    prorrogados: 15
+    recursos: 29
+    decididos: 153
+    pct_negado_ou_parcial: 32.0
+    pct_prorrogado: 8.9
+    motivos_top:
+    - motivo: "\0"
+      n: 168
+    - motivo: Trata-se de documentos pessoais de empregados
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 169
   UFOB - Universidade Federal do Oeste da Bahia:
     node: br-universidade-federal-do-oeste-da-bahia
     pedidos: 168
@@ -3337,30 +3361,6 @@ orgaos:
       n: 1
     - assunto: Compras públicas
       n: 1
-  ECT – Empresa Brasileira de Correios e Telégrafos:
-    node: br-correios
-    pedidos: 165
-    concedido: 102
-    negado: 18
-    parcial: 30
-    inexistente: 10
-    sem_competencia: 1
-    fora_da_lai: 2
-    duplicada: 2
-    outra: 0
-    prorrogados: 15
-    recursos: 29
-    decididos: 150
-    pct_negado_ou_parcial: 32.0
-    pct_prorrogado: 9.1
-    motivos_top:
-    - motivo: "\0"
-      n: 164
-    - motivo: Trata-se de documentos pessoais de empregados
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 165
   UFRR – Fundação Universidade Federal de Roraima:
     node: br-fundacao-universidade-federal-de-roraima
     pedidos: 165
@@ -3967,6 +3967,38 @@ orgaos:
       n: 19
     - assunto: Gestão Pública
       n: 12
+  UNIFESP – Universidade Federal de São Paulo:
+    node: br-universidade-federal-de-sao-paulo
+    pedidos: 146
+    concedido: 138
+    negado: 2
+    parcial: 3
+    inexistente: 0
+    sem_competencia: 0
+    fora_da_lai: 2
+    duplicada: 1
+    outra: 0
+    prorrogados: 43
+    recursos: 17
+    decididos: 143
+    pct_negado_ou_parcial: 3.5
+    pct_prorrogado: 29.5
+    motivos_top:
+    - motivo: "\0"
+      n: 144
+    - motivo: Visa o cumprimento da Lei Geral de Proteção de Dados (LGPD), essa medi
+      n: 1
+    - motivo: Motivação da solicitação.
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 23
+    - assunto: Estudos e Pesquisas
+      n: 23
+    - assunto: Educação Superior
+      n: 21
+    - assunto: Ações Afirmativas
+      n: 14
   IFSULDEMINAS – Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-sul-de-minas-gerais
     pedidos: 146
@@ -3997,38 +4029,6 @@ orgaos:
       n: 14
     - assunto: Compras públicas
       n: 13
-  UNIFESP – Universidade Federal de São Paulo:
-    node: br-universidade-federal-de-sao-paulo
-    pedidos: 145
-    concedido: 137
-    negado: 2
-    parcial: 3
-    inexistente: 0
-    sem_competencia: 0
-    fora_da_lai: 2
-    duplicada: 1
-    outra: 0
-    prorrogados: 43
-    recursos: 17
-    decididos: 142
-    pct_negado_ou_parcial: 3.5
-    pct_prorrogado: 29.7
-    motivos_top:
-    - motivo: "\0"
-      n: 143
-    - motivo: Visa o cumprimento da Lei Geral de Proteção de Dados (LGPD), essa medi
-      n: 1
-    - motivo: Motivação da solicitação.
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 23
-    - assunto: Estudos e Pesquisas
-      n: 23
-    - assunto: Educação Superior
-      n: 21
-    - assunto: Ações Afirmativas
-      n: 14
   UTFPR – Universidade Tecnológica Federal do Paraná:
     node: br-universidade-tecnologica-federal-do-parana
     pedidos: 142
@@ -4289,6 +4289,36 @@ orgaos:
       n: 14
     - assunto: Gestão de Pessoas
       n: 13
+  UFCAT - Universidade Federal de Catalão:
+    node: br-universidade-federal-de-catalao
+    pedidos: 134
+    concedido: 59
+    negado: 8
+    parcial: 8
+    inexistente: 14
+    sem_competencia: 9
+    fora_da_lai: 34
+    duplicada: 2
+    outra: 0
+    prorrogados: 10
+    recursos: 28
+    decididos: 75
+    pct_negado_ou_parcial: 21.3
+    pct_prorrogado: 7.5
+    motivos_top:
+    - motivo: "\0"
+      n: 133
+    - motivo: Em atenção a manifestação apresentada mediante NUP 23546.114146/2026-1
+      n: 1
+    assuntos_top:
+    - assunto: Estudos e Pesquisas
+      n: 71
+    - assunto: Concursos e processos seletivos
+      n: 18
+    - assunto: Transparência e acesso à informação
+      n: 7
+    - assunto: Educação Superior
+      n: 7
   IFMT – Instituto Federal de Educação, Ciência e Tecnologia de Mato Grosso:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-mato-grosso
     pedidos: 134
@@ -4379,36 +4409,6 @@ orgaos:
       n: 14
     - assunto: Concursos e processos seletivos
       n: 11
-  UFCAT - Universidade Federal de Catalão:
-    node: br-universidade-federal-de-catalao
-    pedidos: 129
-    concedido: 58
-    negado: 7
-    parcial: 6
-    inexistente: 14
-    sem_competencia: 8
-    fora_da_lai: 34
-    duplicada: 2
-    outra: 0
-    prorrogados: 10
-    recursos: 27
-    decididos: 71
-    pct_negado_ou_parcial: 18.3
-    pct_prorrogado: 7.8
-    motivos_top:
-    - motivo: "\0"
-      n: 128
-    - motivo: Em atenção a manifestação apresentada mediante NUP 23546.114146/2026-1
-      n: 1
-    assuntos_top:
-    - assunto: Estudos e Pesquisas
-      n: 67
-    - assunto: Concursos e processos seletivos
-      n: 17
-    - assunto: Transparência e acesso à informação
-      n: 7
-    - assunto: Educação Superior
-      n: 7
   UNILA – Universidade Federal da Integração Latino-Americana:
     node: br-universidade-federal-da-integracao-latino-americana
     pedidos: 128
@@ -5287,6 +5287,34 @@ orgaos:
       n: 17
     - assunto: Educação Superior
       n: 14
+  UFSCar – Fundação Universidade Federal de São Carlos:
+    node: br-fundacao-universidade-federal-de-sao-carlos
+    pedidos: 104
+    concedido: 87
+    negado: 4
+    parcial: 3
+    inexistente: 0
+    sem_competencia: 4
+    fora_da_lai: 2
+    duplicada: 4
+    outra: 0
+    prorrogados: 12
+    recursos: 21
+    decididos: 94
+    pct_negado_ou_parcial: 7.4
+    pct_prorrogado: 11.5
+    motivos_top:
+    - motivo: "\0"
+      n: 104
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 38
+    - assunto: Gestão de Pessoas
+      n: 16
+    - assunto: Gestão Pública
+      n: 10
+    - assunto: Concursos e processos seletivos
+      n: 9
   IFRS – Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Sul:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-grande-do-sul
     pedidos: 104
@@ -5460,34 +5488,6 @@ orgaos:
       n: 17
     - assunto: Defesa da concorrência e do consumidor, defesa
       n: 12
-  UFSCar – Fundação Universidade Federal de São Carlos:
-    node: br-fundacao-universidade-federal-de-sao-carlos
-    pedidos: 103
-    concedido: 86
-    negado: 4
-    parcial: 3
-    inexistente: 0
-    sem_competencia: 4
-    fora_da_lai: 2
-    duplicada: 4
-    outra: 0
-    prorrogados: 12
-    recursos: 17
-    decididos: 93
-    pct_negado_ou_parcial: 7.5
-    pct_prorrogado: 11.7
-    motivos_top:
-    - motivo: "\0"
-      n: 103
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 38
-    - assunto: Gestão de Pessoas
-      n: 15
-    - assunto: Gestão Pública
-      n: 10
-    - assunto: Concursos e processos seletivos
-      n: 9
   IPEA - Instituto de Pesquisa Econômica Aplicada:
     node: br-ipea
     pedidos: 100
