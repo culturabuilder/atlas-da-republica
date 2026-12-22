@@ -1,15 +1,15 @@
 # GERADO por etl/proposicoes.py. Não edite à mão.
-generated_at: '2026-12-21'
+generated_at: '2026-12-22'
 since: '2026-02-02'
-duracao_s: 311
+duracao_s: 300
 resumo:
   camara:
     pessoas: 513
     com_proposicao: 512
-    proposicoes_distintas: 32326
+    proposicoes_distintas: 32601
     virou_norma: 10
-    designacoes_relator: 5758
-    designacoes_casadas: 5746
+    designacoes_relator: 5752
+    designacoes_casadas: 5740
     mediana_apresentadas: 42
     mediana_projetos: 11
     mediana_requerimentos: 18
@@ -18,15 +18,15 @@ resumo:
     relatorias_fonte: eventos "Designação de Relator(a)" nas tramitações do ano, casados por nome parlamentar (proposições
       de qualquer ano)
   senado:
-    pessoas: 84
+    pessoas: 83
     erros: 0
-    com_proposicao: 84
-    proposicoes_distintas: 2817
+    com_proposicao: 83
+    proposicoes_distintas: 2845
     virou_norma: 43
-    mediana_apresentadas: 44.5
-    mediana_projetos: 13.0
-    mediana_requerimentos: 29.0
-    mediana_relatorias: 18.0
+    mediana_apresentadas: 45
+    mediana_projetos: 13
+    mediana_requerimentos: 30
+    mediana_relatorias: 19
     fonte: legis.senado.leg.br/dadosabertos/processo (por autor) e /processo/relatoria (por relator)
     relatorias_fonte: relatorias designadas no ano legislativo (inclui requerimentos relatados na Comissão Diretora)
 people:
@@ -230,7 +230,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Defesa e Segurança
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -587,7 +587,7 @@ people:
         relativos a imóveis no Sistema de Registro…
       situacao: Aguardando Deliberação
       orgao: PLEN
-      data: '2026-12-17'
+      data: '2026-12-21'
       apresentada: '2026-06-10'
       url: https://www.camara.leg.br/propostas-legislativas/2631311
     - id: 2655181
@@ -723,14 +723,17 @@ people:
     requerimentos: 8
     emendas: 8
     outros: 0
-    pareceres_como_relator: 15
+    pareceres_como_relator: 18
     por_tipo:
       EMC: 8
       RDF: 7
       PRL: 6
       REQ: 6
       PEC: 2
+      ERD: 1
       PL: 1
+      PRLE: 1
+      PRLP: 1
       RCP: 1
       RPD: 1
       SBR: 1
@@ -794,10 +797,11 @@ people:
       data: '2026-10-01'
       apresentada: '2026-10-01'
       url: https://www.camara.leg.br/propostas-legislativas/2651561
-    relatorias: 18
-    relatorias_projetos: 18
+    relatorias: 19
+    relatorias_projetos: 19
     relatorias_por_orgao:
       CCJC: 18
+      PLEN: 1
     virou_norma: 0
   br-p-cd-209787:
     house: camara
@@ -985,10 +989,10 @@ people:
   br-p-cd-204572:
     house: camara
     window: ano
-    apresentadas: 650
+    apresentadas: 654
     como_primeiro_autor: 631
     projetos: 22
-    requerimentos: 527
+    requerimentos: 531
     emendas: 22
     outros: 79
     pareceres_como_relator: 34
@@ -997,8 +1001,8 @@ people:
       INC: 78
       REQ: 56
       PRL: 25
+      RPD: 18
       PL: 14
-      RPD: 14
       EMC: 11
       EMP: 8
       RDF: 5
@@ -2055,16 +2059,16 @@ people:
   br-p-cd-220543:
     house: camara
     window: ano
-    apresentadas: 232
-    como_primeiro_autor: 184
+    apresentadas: 238
+    como_primeiro_autor: 190
     projetos: 35
-    requerimentos: 155
+    requerimentos: 161
     emendas: 3
     outros: 39
     pareceres_como_relator: 223
     por_tipo:
       PRL: 113
-      REQ: 72
+      REQ: 78
       RPD: 45
       INC: 39
       RIC: 38
@@ -2236,15 +2240,15 @@ people:
   br-p-cd-74041:
     house: camara
     window: ano
-    apresentadas: 122
+    apresentadas: 123
     como_primeiro_autor: 44
     projetos: 35
-    requerimentos: 64
+    requerimentos: 65
     emendas: 14
     outros: 9
     pareceres_como_relator: 32
     por_tipo:
-      REQ: 36
+      REQ: 37
       PL: 29
       RPD: 26
       PRL: 15
@@ -2261,8 +2265,8 @@ people:
       RIC: 1
       SBT: 1
     temas:
-    - Finanças Públicas e Orçamento
     - Direitos Humanos e Minorias
+    - Finanças Públicas e Orçamento
     - Administração Pública
     ultimas:
     - id: 2667176
@@ -2354,7 +2358,7 @@ people:
     temas:
     - Direitos Humanos e Minorias
     - Finanças Públicas e Orçamento
-    - Defesa e Segurança
+    - Administração Pública
     ultimas:
     - id: 2667627
       sigla: PL
@@ -2608,16 +2612,16 @@ people:
     requerimentos: 122
     emendas: 1
     outros: 4
-    pareceres_como_relator: 67
+    pareceres_como_relator: 70
     por_tipo:
       PL: 175
       RPD: 106
       PRL: 33
       REQ: 16
+      RDF: 10
       PLP: 9
       SBT: 9
       EMR: 7
-      RDF: 7
       REC: 4
       PEC: 3
       PRLE: 3
@@ -2659,8 +2663,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 14.129, de 29 de março de 2021, para estabelecer obrigações de aviso prévio, atendimento presencial
         assistido e via alternativa para menores de…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-17'
       apresentada: '2026-12-17'
       url: https://www.camara.leg.br/propostas-legislativas/2667104
@@ -3249,11 +3253,11 @@ people:
   br-p-cd-220558:
     house: camara
     window: ano
-    apresentadas: 223
-    como_primeiro_autor: 186
+    apresentadas: 224
+    como_primeiro_autor: 187
     projetos: 20
     requerimentos: 162
-    emendas: 31
+    emendas: 32
     outros: 10
     pareceres_como_relator: 61
     por_tipo:
@@ -3261,7 +3265,7 @@ people:
       PRL: 39
       REQ: 19
       EMC: 17
-      EMP: 13
+      EMP: 14
       PL: 12
       RIC: 11
       SBT: 10
@@ -4126,8 +4130,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.483, de 21 de setembro de 2017, para instituir redutores de taxas de juros e estabelecer
         regras de transparência.
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-15'
       apresentada: '2026-12-15'
       url: https://www.camara.leg.br/propostas-legislativas/2665676
@@ -5036,16 +5040,16 @@ people:
   br-p-cd-220637:
     house: camara
     window: ano
-    apresentadas: 11
-    como_primeiro_autor: 6
-    projetos: 4
+    apresentadas: 14
+    como_primeiro_autor: 9
+    projetos: 7
     requerimentos: 4
     emendas: 3
     outros: 0
     pareceres_como_relator: 1
     por_tipo:
+      PL: 5
       EMP: 3
-      PL: 2
       REQ: 2
       RPD: 2
       PEC: 1
@@ -5056,6 +5060,38 @@ people:
     - Esporte e Lazer
     - Processo Legislativo e Atuação Parlamentar
     ultimas:
+    - id: 2667649
+      sigla: PL
+      numero: 6483
+      ano: 2026
+      ementa: Institui o Dia Nacional dos Povos e Comunidades Tradicionais.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667649
+    - id: 2667648
+      sigla: PL
+      numero: 6482
+      ano: 2026
+      ementa: Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação
+        social, debate e formulação de propostas para o a…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667648
+    - id: 2667647
+      sigla: PL
+      numero: 6481
+      ano: 2026
+      ementa: Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação
+        e a qualificação de pessoas envolvidas na navegaç…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667647
     - id: 2667627
       sigla: PL
       numero: 6479
@@ -5078,38 +5114,6 @@ people:
       data: '2026-12-02'
       apresentada: '2026-12-02'
       url: https://www.camara.leg.br/propostas-legislativas/2661427
-    - id: 2631190
-      sigla: PEC
-      numero: 13
-      ano: 2026
-      ementa: Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos
-        do Imposto sobre Bens e Serviços através de…
-      situacao: Publicação de Proposição
-      orgao: null
-      data: '2026-12-08'
-      apresentada: '2026-06-10'
-      url: https://www.camara.leg.br/propostas-legislativas/2631190
-    - id: 2625893
-      sigla: PL
-      numero: 2478
-      ano: 2026
-      ementa: Altera a Lei nº 14.790, de 29 de dezembro de 2023, para dispor sobre a proteção da saúde mental, do consumidor
-        e da economia familiar no ambiente de apostas de…
-      situacao: Notificações
-      orgao: null
-      data: '2026-10-27'
-      apresentada: '2026-05-19'
-      url: https://www.camara.leg.br/propostas-legislativas/2625893
-    - id: 2666176
-      sigla: RPD
-      numero: 2
-      ano: 0
-      ementa: Requerimento de Inclusão de Matéria na Ordem do Dia para Apreciação Imediata - PL 1466/2026
-      situacao: Apresentação de Proposição
-      orgao: null
-      data: '2026-12-16'
-      apresentada: '2026-12-16'
-      url: https://www.camara.leg.br/propostas-legislativas/2666176
     relatorias: 7
     relatorias_projetos: 6
     relatorias_por_orgao:
@@ -5615,8 +5619,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.756, de 12 de dezembro de 2018, para autorizar a destinação de recursos do Fundo Nacional
         de Segurança Pública (FNSP) ao custeio de assistên…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-14'
       apresentada: '2026-12-14'
       url: https://www.camara.leg.br/propostas-legislativas/2664961
@@ -5753,7 +5757,7 @@ people:
     requerimentos: 83
     emendas: 24
     outros: 4
-    pareceres_como_relator: 32
+    pareceres_como_relator: 33
     por_tipo:
       REQ: 57
       RPD: 14
@@ -5765,9 +5769,9 @@ people:
       SBT: 8
       PES: 4
       PEC: 3
+      PRLP: 3
       RDF: 3
       INC: 2
-      PRLP: 2
       RCP: 2
       REC: 2
       SBR: 2
@@ -5925,9 +5929,9 @@ people:
   br-p-cd-72442:
     house: camara
     window: ano
-    apresentadas: 67
-    como_primeiro_autor: 63
-    projetos: 9
+    apresentadas: 68
+    como_primeiro_autor: 64
+    projetos: 10
     requerimentos: 46
     emendas: 10
     outros: 2
@@ -5940,8 +5944,8 @@ people:
       RPD: 6
       PRL: 5
       PL: 4
+      PLP: 4
       EMR: 3
-      PLP: 3
       RPDR: 3
       EMP: 2
       INC: 2
@@ -5956,9 +5960,20 @@ people:
       SBT: 1
     temas:
     - Finanças Públicas e Orçamento
-    - Arte, Cultura e Religião
-    - Homenagens e Datas Comemorativas
+    - Saúde
+    - Esporte e Lazer
     ultimas:
+    - id: 2667780
+      sigla: PLP
+      numero: 363
+      ano: 2026
+      ementa: Altera o art. 130 e o Anexo III da Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir os serviços
+        de avaliação, prescrição e orientação de exercíc…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667780
     - id: 2638030
       sigla: PL
       numero: 3547
@@ -6002,16 +6017,6 @@ people:
       data: '2026-12-08'
       apresentada: '2026-06-10'
       url: https://www.camara.leg.br/propostas-legislativas/2631190
-    - id: 2630671
-      sigla: PL
-      numero: 2956
-      ano: 2026
-      ementa: Concede ao município de Cachoeirinha, o título de Capital Nacional dos Arreios de Couro e Aço.
-      situacao: Aguardando Designação de Relator(a)
-      orgao: CAPADR
-      data: '2026-07-27'
-      apresentada: '2026-06-09'
-      url: https://www.camara.leg.br/propostas-legislativas/2630671
     relatorias: 18
     relatorias_projetos: 18
     relatorias_por_orgao:
@@ -6398,9 +6403,9 @@ people:
       RCP: 2
       PEC: 1
     temas:
-    - Saúde
     - Administração Pública
-    - Finanças Públicas e Orçamento
+    - Saúde
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -6550,10 +6555,10 @@ people:
       data: '2026-12-09'
       apresentada: '2026-12-09'
       url: https://www.camara.leg.br/propostas-legislativas/2663705
-    relatorias: 9
-    relatorias_projetos: 9
+    relatorias: 8
+    relatorias_projetos: 8
     relatorias_por_orgao:
-      CMULHER: 7
+      CMULHER: 6
       CCJC: 2
     virou_norma: 0
   br-p-cd-220583:
@@ -7089,13 +7094,13 @@ people:
   br-p-cd-74856:
     house: camara
     window: ano
-    apresentadas: 804
+    apresentadas: 809
     como_primeiro_autor: 490
     projetos: 142
     requerimentos: 574
-    emendas: 65
+    emendas: 70
     outros: 23
-    pareceres_como_relator: 483
+    pareceres_como_relator: 485
     por_tipo:
       REQ: 405
       PRL: 237
@@ -7103,9 +7108,9 @@ people:
       PL: 131
       SBT: 68
       SBR: 66
-      EMP: 57
+      EMP: 62
       EMR: 57
-      RDF: 44
+      RDF: 46
       RIC: 29
       INC: 13
       DTQ: 8
@@ -7714,8 +7719,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.756, de 12 de dezembro de 2018, para autorizar a destinação de recursos do Fundo Nacional
         de Segurança Pública (FNSP) ao custeio de assistên…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-14'
       apresentada: '2026-12-14'
       url: https://www.camara.leg.br/propostas-legislativas/2664961
@@ -7935,8 +7940,8 @@ people:
       ano: 2026
       ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para recrudescer o tratamento legal
         e inserir a forma qualificada do crime de tráfico d…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-15'
       apresentada: '2026-12-15'
       url: https://www.camara.leg.br/propostas-legislativas/2665438
@@ -8082,7 +8087,7 @@ people:
     temas:
     - Administração Pública
     - Finanças Públicas e Orçamento
-    - Trabalho e Emprego
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -8476,8 +8481,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.895, de 30 de outubro de 2019, que institui a Política Nacional de Prevenção do Diabetes
         e de Assistência Integral à Pessoa Diabética, para…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-16'
       apresentada: '2026-12-16'
       url: https://www.camara.leg.br/propostas-legislativas/2666734
@@ -8649,7 +8654,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Defesa e Segurança
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -8752,8 +8757,8 @@ people:
       ano: 2026
       ementa: Altera o art. 59 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), e o art. 42 da Lei nº 11.343,
         de 23 de agosto de 2006, para fixar a fração d…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-14'
       apresentada: '2026-12-14'
       url: https://www.camara.leg.br/propostas-legislativas/2664854
@@ -9021,8 +9026,8 @@ people:
       ano: 2026
       ementa: Concede ao Município de Santa Cruz do Rio Pardo, no Estado de São Paulo, o título de Capital Nacional do Beneficiamento
         de Arroz.
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-14'
       apresentada: '2026-12-14'
       url: https://www.camara.leg.br/propostas-legislativas/2664912
@@ -9274,7 +9279,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Energia, Recursos Hídricos e Minerais
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -9438,22 +9443,22 @@ people:
   br-p-cd-220559:
     house: camara
     window: ano
-    apresentadas: 562
-    como_primeiro_autor: 531
-    projetos: 47
-    requerimentos: 441
+    apresentadas: 568
+    como_primeiro_autor: 533
+    projetos: 49
+    requerimentos: 445
     emendas: 49
     outros: 25
     pareceres_como_relator: 77
     por_tipo:
-      RPD: 318
+      RPD: 322
       RIC: 67
       REQ: 54
       EMC: 36
       PRL: 35
-      PL: 25
+      PL: 26
       INC: 18
-      PDL: 16
+      PDL: 17
       RDF: 15
       EMP: 11
       SBT: 9
@@ -9470,10 +9475,32 @@ people:
       RCP: 1
       RPDR: 1
     temas:
+    - Finanças Públicas e Orçamento
     - Direitos Humanos e Minorias
     - Administração Pública
-    - Finanças Públicas e Orçamento
     ultimas:
+    - id: 2667634
+      sigla: PL
+      numero: 6480
+      ano: 2026
+      ementa: Altera a Lei nº 12.865, de 9 de outubro de 2013, para vedar a imposição de restrições gerais e compulsórias
+        à utilização de recursos financeiros próprios em ra…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-19'
+      apresentada: '2026-12-19'
+      url: https://www.camara.leg.br/propostas-legislativas/2667634
+    - id: 2667633
+      sigla: PDL
+      numero: 1371
+      ano: 2026
+      ementa: Susta os efeitos da Resolução BCB nº 639, de 18 de dezembro de 2026, do Banco Central do Brasil, na parte em
+        que estabelece limites gerais à utilização de recu…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-19'
+      apresentada: '2026-12-19'
+      url: https://www.camara.leg.br/propostas-legislativas/2667633
     - id: 2665442
       sigla: PEC
       numero: 28
@@ -9507,28 +9534,6 @@ people:
       data: '2026-12-03'
       apresentada: '2026-12-03'
       url: https://www.camara.leg.br/propostas-legislativas/2661875
-    - id: 2659680
-      sigla: PDL
-      numero: 1251
-      ano: 2026
-      ementa: Susta, nos termos do art. 49, inciso V, da Constituição Federal, dispositivos do Decreto nº 13.173, de 19 de
-        novembro de 2026, que dispõe sobre a duração norma…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)
-      orgao: SECAP(SGM)
-      data: '2026-11-25'
-      apresentada: '2026-11-25'
-      url: https://www.camara.leg.br/propostas-legislativas/2659680
-    - id: 2654303
-      sigla: PL
-      numero: 5867
-      ano: 2026
-      ementa: Reconhece a Schützenfest – Festa dos Atiradores, realizada no Município de Jaraguá do Sul, no Estado de Santa
-        Catarina, como manifestação da cultura nacional
-      situacao: Aguardando Designação de Relator(a)
-      orgao: CCULT
-      data: '2026-12-04'
-      apresentada: '2026-11-16'
-      url: https://www.camara.leg.br/propostas-legislativas/2654303
     relatorias: 22
     relatorias_projetos: 22
     relatorias_por_orgao:
@@ -9540,15 +9545,15 @@ people:
   br-p-cd-74161:
     house: camara
     window: ano
-    apresentadas: 42
-    como_primeiro_autor: 15
-    projetos: 25
+    apresentadas: 43
+    como_primeiro_autor: 16
+    projetos: 26
     requerimentos: 14
     emendas: 3
     outros: 0
     pareceres_como_relator: 6
     por_tipo:
-      PL: 15
+      PL: 16
       REQ: 13
       PLP: 6
       RDF: 4
@@ -9563,6 +9568,17 @@ people:
     - Administração Pública
     - Indústria, Comércio e Serviços
     ultimas:
+    - id: 2667771
+      sigla: PL
+      numero: 6494
+      ano: 2026
+      ementa: Altera a Lei nº 12.527, de 18 de novembro de 2011, para dispor sobre a transparência dos presentes presidenciais;
+        estabelece critérios para sua classificação p…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667771
     - id: 2667176
       sigla: PLP
       numero: 360
@@ -9607,17 +9623,6 @@ people:
       data: '2026-12-15'
       apresentada: '2026-12-15'
       url: https://www.camara.leg.br/propostas-legislativas/2665588
-    - id: 2665442
-      sigla: PEC
-      numero: 28
-      ano: 2026
-      ementa: Altera os artigos 206, 208 e 214 da Constituição Federal, para tornar obrigatória a formação técnica integrada
-        ao ensino médio.
-      situacao: Relatório de Conferência de Assinaturas
-      orgao: null
-      data: '2026-12-15'
-      apresentada: '2026-12-15'
-      url: https://www.camara.leg.br/propostas-legislativas/2665442
     relatorias: 13
     relatorias_projetos: 13
     relatorias_por_orgao:
@@ -9714,10 +9719,10 @@ people:
   br-p-cd-204369:
     house: camara
     window: ano
-    apresentadas: 111
+    apresentadas: 117
     como_primeiro_autor: 93
     projetos: 26
-    requerimentos: 68
+    requerimentos: 74
     emendas: 10
     outros: 7
     pareceres_como_relator: 41
@@ -9726,9 +9731,9 @@ people:
       PRL: 32
       PL: 13
       REQ: 13
+      RPD: 12
       PDL: 8
       RDF: 8
-      RPD: 6
       EMC: 5
       EMP: 5
       INC: 4
@@ -10631,19 +10636,19 @@ people:
   br-p-cd-178929:
     house: camara
     window: ano
-    apresentadas: 149
+    apresentadas: 150
     como_primeiro_autor: 110
     projetos: 27
-    requerimentos: 95
+    requerimentos: 96
     emendas: 21
     outros: 6
-    pareceres_como_relator: 117
+    pareceres_como_relator: 118
     por_tipo:
       PRL: 39
       RPD: 39
+      RDF: 30
       REQ: 30
-      RDF: 29
-      RIC: 24
+      RIC: 25
       EMC: 18
       EMR: 16
       SBR: 15
@@ -11395,11 +11400,11 @@ people:
     requerimentos: 17
     emendas: 2
     outros: 0
-    pareceres_como_relator: 22
+    pareceres_como_relator: 23
     por_tipo:
       REQ: 16
       PRL: 8
-      SBT: 5
+      SBT: 6
       PRLP: 4
       PL: 3
       EMC: 2
@@ -11420,9 +11425,9 @@ people:
       ano: 2026
       ementa: Dispõe sobre medidas de prevenção e segurança para a prática de atividades físicas em academias de ginástica,
         centros de treinamento físico e estabelecimentos…
-      situacao: Aguardando Deliberação
+      situacao: Aguardando Envio ao Senado Federal
       orgao: PLEN
-      data: '2026-12-16'
+      data: '2026-12-21'
       apresentada: '2026-12-02'
       url: https://www.camara.leg.br/propostas-legislativas/2661182
     - id: 2633488
@@ -11479,11 +11484,11 @@ people:
   br-p-cd-220668:
     house: camara
     window: ano
-    apresentadas: 57
+    apresentadas: 58
     como_primeiro_autor: 31
     projetos: 13
     requerimentos: 42
-    emendas: 0
+    emendas: 1
     outros: 2
     pareceres_como_relator: 44
     por_tipo:
@@ -11497,6 +11502,7 @@ people:
       SBR: 2
       SBT: 2
       DOC: 1
+      EMP: 1
       EMR: 1
       INC: 1
       PEC: 1
@@ -11834,9 +11840,9 @@ people:
   br-p-cd-204464:
     house: camara
     window: ano
-    apresentadas: 170
+    apresentadas: 172
     como_primeiro_autor: 84
-    projetos: 28
+    projetos: 30
     requerimentos: 112
     emendas: 20
     outros: 10
@@ -11844,7 +11850,7 @@ people:
     por_tipo:
       RPD: 55
       REQ: 53
-      PL: 21
+      PL: 23
       EMP: 20
       DOC: 12
       PRL: 11
@@ -11868,6 +11874,28 @@ people:
     - Finanças Públicas e Orçamento
     - Defesa e Segurança
     ultimas:
+    - id: 2667648
+      sigla: PL
+      numero: 6482
+      ano: 2026
+      ementa: Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação
+        social, debate e formulação de propostas para o a…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667648
+    - id: 2667647
+      sigla: PL
+      numero: 6481
+      ano: 2026
+      ementa: Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação
+        e a qualificação de pessoas envolvidas na navegaç…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667647
     - id: 2667468
       sigla: PL
       numero: 6468
@@ -11884,8 +11912,8 @@ people:
       numero: 6326
       ano: 2026
       ementa: Institui o Dia Nacional da Escrevivência.
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-16'
       apresentada: '2026-12-16'
       url: https://www.camara.leg.br/propostas-legislativas/2666537
@@ -11900,28 +11928,6 @@ people:
       data: '2026-12-02'
       apresentada: '2026-12-02'
       url: https://www.camara.leg.br/propostas-legislativas/2661427
-    - id: 2657784
-      sigla: PLP
-      numero: 316
-      ano: 2026
-      ementa: Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e a Lei Complementar nº 101, de 4 de maio de 2000,
-        para excluir as despesas das Universidades Públic…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)
-      orgao: SECAP(SGM)
-      data: '2026-11-23'
-      apresentada: '2026-11-23'
-      url: https://www.camara.leg.br/propostas-legislativas/2657784
-    - id: 2654838
-      sigla: PL
-      numero: 5889
-      ano: 2026
-      ementa: Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos
-        por pessoas jurídicas, altera as Leis nº 9.249, d…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Análise)
-      orgao: SECAP(SGM)
-      data: '2026-11-19'
-      apresentada: '2026-11-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2654838
     relatorias: 16
     relatorias_projetos: 16
     relatorias_por_orgao:
@@ -12531,7 +12537,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Defesa e Segurança
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -12896,8 +12902,8 @@ people:
       ano: 2026
       ementa: Dispõe sobre o ensino da felicidade e da fraternidade, de forma transversal e interdisciplinar, no ensino fundamental
         e no ensino médio.
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-15'
       apresentada: '2026-12-15'
       url: https://www.camara.leg.br/propostas-legislativas/2665769
@@ -13290,8 +13296,8 @@ people:
       VTS: 1
     temas:
     - Finanças Públicas e Orçamento
-    - Indústria, Comércio e Serviços
     - Administração Pública
+    - Indústria, Comércio e Serviços
     ultimas:
     - id: 2667362
       sigla: PL
@@ -13533,7 +13539,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Defesa e Segurança
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -13742,9 +13748,9 @@ people:
       numero: 1607
       ano: 2026
       ementa: Institui o Dia Nacional do Técnico em Saúde Bucal (TSB) e do Auxiliar em Saúde Bucal (ASB).
-      situacao: Aprovação do Parecer
+      situacao: Publicação de Proposição
       orgao: null
-      data: '2026-12-15'
+      data: '2026-12-21'
       apresentada: '2026-04-06'
       url: https://www.camara.leg.br/propostas-legislativas/2613499
     - id: 2667192
@@ -14047,15 +14053,15 @@ people:
   br-p-cd-204536:
     house: camara
     window: ano
-    apresentadas: 299
-    como_primeiro_autor: 271
-    projetos: 80
-    requerimentos: 184
+    apresentadas: 305
+    como_primeiro_autor: 277
+    projetos: 82
+    requerimentos: 188
     emendas: 29
     outros: 6
     pareceres_como_relator: 59
     por_tipo:
-      RPD: 134
+      RPD: 138
       PL: 70
       REQ: 30
       PRL: 28
@@ -14065,6 +14071,7 @@ people:
       EMP: 9
       PRLP: 5
       PEC: 4
+      PLP: 4
       REC: 4
       SBR: 4
       PDL: 3
@@ -14073,7 +14080,6 @@ people:
       EMR: 2
       INC: 2
       PEP: 2
-      PLP: 2
       PPP: 2
       RCP: 2
       SSP: 2
@@ -14083,14 +14089,36 @@ people:
     - Defesa e Segurança
     - Direitos Humanos e Minorias
     ultimas:
+    - id: 2667787
+      sigla: PLP
+      numero: 365
+      ano: 2026
+      ementa: Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para incluir a água mineral natural na Cesta Básica
+        Nacional de Alimentos e reduzir a zero as alíqu…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667787
+    - id: 2667781
+      sigla: PLP
+      numero: 364
+      ano: 2026
+      ementa: Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para vedar a aplicação do recolhimento na liquidação
+        financeira da operação (split payment) às tran…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667781
     - id: 2664908
       sigla: PL
       numero: 6260
       ano: 2026
       ementa: Altera a Lei nº 9.296, de 24 de julho de 1996, para dispor sobre a possibilidade de utilizar captação ambiental
         por um dos interlocutores, sem o consentimento…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-14'
       apresentada: '2026-12-14'
       url: https://www.camara.leg.br/propostas-legislativas/2664908
@@ -14100,8 +14128,8 @@ people:
       ano: 2026
       ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro 1940 (Código Penal), para dispor sobre a imprescritibilidade
         do saldo remanescente da pena do condenado que se…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-14'
       apresentada: '2026-12-14'
       url: https://www.camara.leg.br/propostas-legislativas/2664906
@@ -14116,28 +14144,6 @@ people:
       data: '2026-12-07'
       apresentada: '2026-12-07'
       url: https://www.camara.leg.br/propostas-legislativas/2662619
-    - id: 2662618
-      sigla: PL
-      numero: 6152
-      ano: 2026
-      ementa: Altera a Lei nº 12.850, de 2 de agosto de 2013, para dispor sobre o enquadramento de crime único como associação
-        criminosa.
-      situacao: Aguardando Autorização do Despacho
-      orgao: SECAP(SGM)
-      data: '2026-12-07'
-      apresentada: '2026-12-07'
-      url: https://www.camara.leg.br/propostas-legislativas/2662618
-    - id: 2662617
-      sigla: PL
-      numero: 6151
-      ano: 2026
-      ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para aumentar o prazo prescricional
-        de crimes graves, como os hediondos, relacionados à…
-      situacao: Aguardando Autorização do Despacho
-      orgao: SECAP(SGM)
-      data: '2026-12-07'
-      apresentada: '2026-12-07'
-      url: https://www.camara.leg.br/propostas-legislativas/2662617
     relatorias: 14
     relatorias_projetos: 14
     relatorias_por_orgao:
@@ -14525,8 +14531,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 12.340, de 1º de dezembro de 2010, para aperfeiçoar os mecanismos de transferência, planejamento,
         gestão, distribuição, aplicação e controle do…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-16'
       apresentada: '2026-12-16'
       url: https://www.camara.leg.br/propostas-legislativas/2667021
@@ -15453,9 +15459,9 @@ people:
   br-p-cd-104552:
     house: camara
     window: ano
-    apresentadas: 84
+    apresentadas: 86
     como_primeiro_autor: 57
-    projetos: 25
+    projetos: 27
     requerimentos: 43
     emendas: 11
     outros: 5
@@ -15464,7 +15470,7 @@ people:
       PRL: 47
       SBT: 34
       REQ: 31
-      PL: 22
+      PL: 24
       RPD: 7
       EMC: 6
       EMR: 6
@@ -15482,6 +15488,27 @@ people:
     - Educação
     - Saúde
     ultimas:
+    - id: 2667649
+      sigla: PL
+      numero: 6483
+      ano: 2026
+      ementa: Institui o Dia Nacional dos Povos e Comunidades Tradicionais.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667649
+    - id: 2667648
+      sigla: PL
+      numero: 6482
+      ano: 2026
+      ementa: Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação
+        social, debate e formulação de propostas para o a…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667648
     - id: 2661427
       sigla: PRC
       numero: 57
@@ -15515,28 +15542,6 @@ people:
       data: '2026-11-24'
       apresentada: '2026-06-10'
       url: https://www.camara.leg.br/propostas-legislativas/2631653
-    - id: 2631190
-      sigla: PEC
-      numero: 13
-      ano: 2026
-      ementa: Altera o art. 9º da Emenda Constitucional nº 132, de 20 de dezembro de 2023, para permitir a concessão de créditos
-        do Imposto sobre Bens e Serviços através de…
-      situacao: Publicação de Proposição
-      orgao: null
-      data: '2026-12-08'
-      apresentada: '2026-06-10'
-      url: https://www.camara.leg.br/propostas-legislativas/2631190
-    - id: 2629531
-      sigla: PL
-      numero: 2774
-      ano: 2026
-      ementa: Altera a Lei nº 11.738, de 16 de julho de 2008, para estabelecer diretriz nacional de valorização do magistério
-        público da educação básica mediante interstício…
-      situacao: Aguardando Parecer
-      orgao: CE
-      data: '2026-11-18'
-      apresentada: '2026-06-01'
-      url: https://www.camara.leg.br/propostas-legislativas/2629531
     relatorias: 21
     relatorias_projetos: 21
     relatorias_por_orgao:
@@ -16095,9 +16100,9 @@ people:
   br-p-cd-220640:
     house: camara
     window: ano
-    apresentadas: 148
+    apresentadas: 151
     como_primeiro_autor: 89
-    projetos: 41
+    projetos: 44
     requerimentos: 94
     emendas: 0
     outros: 13
@@ -16106,7 +16111,7 @@ people:
       RPD: 48
       PRL: 45
       REQ: 45
-      PL: 35
+      PL: 38
       SBT: 17
       EMR: 7
       SBR: 6
@@ -16124,6 +16129,38 @@ people:
     - Finanças Públicas e Orçamento
     - Defesa e Segurança
     ultimas:
+    - id: 2667649
+      sigla: PL
+      numero: 6483
+      ano: 2026
+      ementa: Institui o Dia Nacional dos Povos e Comunidades Tradicionais.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667649
+    - id: 2667648
+      sigla: PL
+      numero: 6482
+      ano: 2026
+      ementa: Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação
+        social, debate e formulação de propostas para o a…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667648
+    - id: 2667647
+      sigla: PL
+      numero: 6481
+      ano: 2026
+      ementa: Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação
+        e a qualificação de pessoas envolvidas na navegaç…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667647
     - id: 2667627
       sigla: PL
       numero: 6479
@@ -16146,38 +16183,6 @@ people:
       data: '2026-12-17'
       apresentada: '2026-12-17'
       url: https://www.camara.leg.br/propostas-legislativas/2667176
-    - id: 2667175
-      sigla: PL
-      numero: 6384
-      ano: 2026
-      ementa: Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e
-        a ele adicionar novas competências, e a Lei nº 9.0…
-      situacao: Apresentação de Proposição
-      orgao: null
-      data: '2026-12-17'
-      apresentada: '2026-12-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2667175
-    - id: 2667174
-      sigla: PL
-      numero: 6383
-      ano: 2026
-      ementa: Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular
-        e articulação territorial nos Estados e no Distri…
-      situacao: Apresentação de Proposição
-      orgao: null
-      data: '2026-12-17'
-      apresentada: '2026-12-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2667174
-    - id: 2666987
-      sigla: PRC
-      numero: 61
-      ano: 2026
-      ementa: Institui o Prêmio Raoni Metuktire, a ser concedido anualmente pela Câmara dos Deputados.
-      situacao: Apresentação de Proposição
-      orgao: null
-      data: '2026-12-16'
-      apresentada: '2026-12-16'
-      url: https://www.camara.leg.br/propostas-legislativas/2666987
     relatorias: 15
     relatorias_projetos: 15
     relatorias_por_orgao:
@@ -17694,8 +17699,8 @@ people:
       PEC: 1
       RCP: 1
     temas:
-    - Finanças Públicas e Orçamento
     - Direitos Humanos e Minorias
+    - Finanças Públicas e Orçamento
     - Defesa e Segurança
     ultimas:
     - id: 2667176
@@ -18136,8 +18141,8 @@ people:
       RAT: 1
     temas:
     - Finanças Públicas e Orçamento
+    - Direitos Humanos e Minorias
     - Trabalho e Emprego
-    - Processo Legislativo e Atuação Parlamentar
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -18202,15 +18207,15 @@ people:
   br-p-cd-156190:
     house: camara
     window: ano
-    apresentadas: 279
+    apresentadas: 286
     como_primeiro_autor: 198
     projetos: 38
-    requerimentos: 190
+    requerimentos: 197
     emendas: 13
     outros: 38
     pareceres_como_relator: 4
     por_tipo:
-      RPD: 106
+      RPD: 113
       RIC: 49
       REQ: 34
       DTQ: 32
@@ -18536,10 +18541,10 @@ people:
     requerimentos: 27
     emendas: 4
     outros: 19
-    pareceres_como_relator: 48
+    pareceres_como_relator: 49
     por_tipo:
       PRL: 26
-      SBT: 20
+      SBT: 21
       REQ: 18
       SLD: 18
       RPD: 7
@@ -18802,13 +18807,13 @@ people:
     requerimentos: 21
     emendas: 15
     outros: 1
-    pareceres_como_relator: 62
+    pareceres_como_relator: 66
     por_tipo:
-      PRL: 50
+      PRL: 53
       REQ: 15
+      SBT: 10
       EMC: 9
       PL: 9
-      SBT: 9
       ESB: 5
       RPD: 5
       PEC: 3
@@ -19151,17 +19156,17 @@ people:
     requerimentos: 83
     emendas: 6
     outros: 0
-    pareceres_como_relator: 6
+    pareceres_como_relator: 10
     por_tipo:
       REQ: 78
       PL: 14
       PDL: 5
+      PRL: 5
+      SBT: 5
       EMC: 4
       PEC: 4
       PLP: 4
       RPD: 4
-      PRL: 3
-      SBT: 3
       EMP: 2
       RIC: 1
     temas:
@@ -19232,17 +19237,17 @@ people:
   br-p-cd-220553:
     house: camara
     window: ano
-    apresentadas: 117
-    como_primeiro_autor: 51
+    apresentadas: 118
+    como_primeiro_autor: 52
     projetos: 45
-    requerimentos: 55
+    requerimentos: 56
     emendas: 4
     outros: 13
     pareceres_como_relator: 34
     por_tipo:
       PL: 39
+      REQ: 27
       RPD: 27
-      REQ: 26
       PRL: 14
       INC: 6
       SBT: 6
@@ -19764,17 +19769,17 @@ people:
   br-p-cd-204455:
     house: camara
     window: ano
-    apresentadas: 176
+    apresentadas: 186
     como_primeiro_autor: 24
     projetos: 46
-    requerimentos: 112
+    requerimentos: 122
     emendas: 9
     outros: 9
     pareceres_como_relator: 16
     por_tipo:
-      RIC: 83
+      RIC: 87
       PL: 25
-      RPD: 15
+      RPD: 21
       REQ: 13
       PDL: 10
       PRL: 10
@@ -19993,8 +19998,8 @@ people:
       ano: 2026
       ementa: Requer a inclusão na Ordem do Dia do Plenário da Proposta de Emenda à Constituição nº 82, de 2007, que “acresce
         os arts. 132-A e 135-A e altera o art. 168 da C…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Encaminhamento
+      orgao: COAPP(SGM)
       data: '2026-12-17'
       apresentada: '2026-12-17'
       url: https://www.camara.leg.br/propostas-legislativas/2667349
@@ -20027,18 +20032,18 @@ people:
   br-p-cd-204528:
     house: camara
     window: ano
-    apresentadas: 531
-    como_primeiro_autor: 470
+    apresentadas: 550
+    como_primeiro_autor: 483
     projetos: 50
-    requerimentos: 422
-    emendas: 45
+    requerimentos: 436
+    emendas: 50
     outros: 14
     pareceres_como_relator: 15
     por_tipo:
-      RIC: 190
-      RPD: 134
+      RIC: 198
+      RPD: 140
       REQ: 97
-      EMP: 30
+      EMP: 35
       PL: 28
       PDL: 11
       EMC: 8
@@ -20383,16 +20388,16 @@ people:
   br-p-cd-204495:
     house: camara
     window: ano
-    apresentadas: 80
+    apresentadas: 82
     como_primeiro_autor: 30
-    projetos: 33
+    projetos: 35
     requerimentos: 37
     emendas: 4
     outros: 6
     pareceres_como_relator: 10
     por_tipo:
       REQ: 33
-      PL: 29
+      PL: 31
       REC: 5
       PRLP: 4
       EMC: 3
@@ -20411,6 +20416,27 @@ people:
     - Direitos Humanos e Minorias
     - Administração Pública
     ultimas:
+    - id: 2667649
+      sigla: PL
+      numero: 6483
+      ano: 2026
+      ementa: Institui o Dia Nacional dos Povos e Comunidades Tradicionais.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667649
+    - id: 2667647
+      sigla: PL
+      numero: 6481
+      ano: 2026
+      ementa: Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação
+        e a qualificação de pessoas envolvidas na navegaç…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667647
     - id: 2667627
       sigla: PL
       numero: 6479
@@ -20444,28 +20470,6 @@ people:
       data: '2026-12-17'
       apresentada: '2026-12-17'
       url: https://www.camara.leg.br/propostas-legislativas/2667175
-    - id: 2667174
-      sigla: PL
-      numero: 6383
-      ano: 2026
-      ementa: Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular
-        e articulação territorial nos Estados e no Distri…
-      situacao: Apresentação de Proposição
-      orgao: null
-      data: '2026-12-17'
-      apresentada: '2026-12-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2667174
-    - id: 2660404
-      sigla: PL
-      numero: 5995
-      ano: 2026
-      ementa: Institui a Política Nacional de Combate à Discriminação e à Estigmatização de Povos e Comunidades em Contextos
-        Internacionais e dá outras providências.
-      situacao: Distribuição
-      orgao: null
-      data: '2026-12-16'
-      apresentada: '2026-11-27'
-      url: https://www.camara.leg.br/propostas-legislativas/2660404
     relatorias: 14
     relatorias_projetos: 14
     relatorias_por_orgao:
@@ -20483,12 +20487,12 @@ people:
     requerimentos: 36
     emendas: 23
     outros: 7
-    pareceres_como_relator: 52
+    pareceres_como_relator: 56
     por_tipo:
+      PRL: 24
       REQ: 24
-      PRL: 22
+      SBT: 18
       PL: 16
-      SBT: 16
       EMP: 11
       RPD: 11
       EMC: 10
@@ -20529,8 +20533,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.756, de 12 de dezembro de 2018, para autorizar a destinação de recursos do Fundo Nacional
         de Segurança Pública (FNSP) ao custeio de assistên…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-14'
       apresentada: '2026-12-14'
       url: https://www.camara.leg.br/propostas-legislativas/2664961
@@ -20827,16 +20831,16 @@ people:
   br-p-cd-220554:
     house: camara
     window: ano
-    apresentadas: 94
-    como_primeiro_autor: 44
+    apresentadas: 95
+    como_primeiro_autor: 45
     projetos: 23
-    requerimentos: 64
+    requerimentos: 65
     emendas: 2
     outros: 5
     pareceres_como_relator: 33
     por_tipo:
+      REQ: 32
       RPD: 32
-      REQ: 31
       PRL: 22
       PL: 19
       SBT: 10
@@ -21094,17 +21098,17 @@ people:
   br-p-cd-204353:
     house: camara
     window: ano
-    apresentadas: 38
-    como_primeiro_autor: 30
-    projetos: 8
-    requerimentos: 28
+    apresentadas: 41
+    como_primeiro_autor: 33
+    projetos: 10
+    requerimentos: 29
     emendas: 2
     outros: 0
     pareceres_como_relator: 0
     por_tipo:
-      REQ: 15
+      REQ: 16
       RIC: 12
-      PL: 7
+      PL: 9
       EMC: 2
       PEC: 1
       RCP: 1
@@ -21113,6 +21117,28 @@ people:
     - Finanças Públicas e Orçamento
     - Educação
     ultimas:
+    - id: 2667722
+      sigla: PL
+      numero: 6486
+      ano: 2026
+      ementa: Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer a extensão obrigatória
+        das medidas protetivas de urgência aos filhos e de…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667722
+    - id: 2667721
+      sigla: PL
+      numero: 6485
+      ano: 2026
+      ementa: Estabelece diretrizes para a atenção integral, regionalizada e continuada às pessoas com transtorno do espectro
+        autista (TEA) e outros transtornos do neurodese…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667721
     - id: 2665442
       sigla: PEC
       numero: 28
@@ -21146,28 +21172,6 @@ people:
       data: '2026-12-02'
       apresentada: '2026-10-16'
       url: https://www.camara.leg.br/propostas-legislativas/2648324
-    - id: 2646839
-      sigla: PL
-      numero: 5413
-      ano: 2026
-      ementa: Institui o Programa Auxílio-Creche Primeira Infância, destinado a assegurar apoio temporário às famílias de
-        baixa renda que não tenham acesso a vaga na rede pú…
-      situacao: Tramitando em Conjunto
-      orgao: CE
-      data: '2026-12-02'
-      apresentada: '2026-09-21'
-      url: https://www.camara.leg.br/propostas-legislativas/2646839
-    - id: 2646838
-      sigla: PL
-      numero: 5412
-      ano: 2026
-      ementa: Institui o Programa Reconstruir Lar, destinado a apoiar famílias de baixa renda em situação de vulnerabilidade
-        habitacional na realização de reformas, melhoria…
-      situacao: Tramitando em Conjunto
-      orgao: CDU
-      data: '2026-12-02'
-      apresentada: '2026-09-21'
-      url: https://www.camara.leg.br/propostas-legislativas/2646838
     relatorias: 0
     relatorias_projetos: 0
     relatorias_por_orgao: {}
@@ -21344,23 +21348,23 @@ people:
   br-p-cd-220715:
     house: camara
     window: ano
-    apresentadas: 812
-    como_primeiro_autor: 802
-    projetos: 583
+    apresentadas: 989
+    como_primeiro_autor: 979
+    projetos: 760
     requerimentos: 91
     emendas: 15
     outros: 123
     pareceres_como_relator: 82
     por_tipo:
-      PL: 567
+      PL: 742
       INC: 110
       REQ: 47
       PRL: 42
       RIC: 40
       SBT: 33
+      PLP: 13
       ESB: 12
       SLD: 12
-      PLP: 11
       EMR: 7
       PFC: 3
       EMP: 2
@@ -21375,61 +21379,61 @@ people:
     - Saúde
     - Administração Pública
     ultimas:
-    - id: 2667627
+    - id: 2667988
       sigla: PL
-      numero: 6479
+      numero: 6677
       ano: 2026
-      ementa: Institui o Marco Legal da Emergência Climática; institui o Sistema Único de Segurança Climática — SUSC; dispõe
-        sobre a mitigação, a adaptação, a ação antecipat…
+      ementa: Altera o Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para prever causa de aumento de pena
+        e qualificadoras em crimes cometidos contra comuni…
       situacao: Apresentação de Proposição
       orgao: null
-      data: '2026-12-18'
-      apresentada: '2026-12-18'
-      url: https://www.camara.leg.br/propostas-legislativas/2667627
-    - id: 2663719
-      sigla: PLP
-      numero: 341
-      ano: 2026
-      ementa: Altera a Lei Complementar nº 101, de 4 de maio de 2000, para instituir mecanismos de revisão, redução e controle
-        das despesas administrativas da União, com est…
-      situacao: Aguardando Autorização do Despacho
-      orgao: SECAP(SGM)
-      data: '2026-12-09'
-      apresentada: '2026-12-09'
-      url: https://www.camara.leg.br/propostas-legislativas/2663719
-    - id: 2659895
-      sigla: PFC
-      numero: 31
-      ano: 2026
-      ementa: Propõe que a Comissão de Fiscalização Financeira e Controle realize, com auxílio do Tribunal de Contas da União,
-        ato de fiscalização e controle destinado a ver…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)
-      orgao: SECAP(SGM)
-      data: '2026-11-25'
-      apresentada: '2026-11-24'
-      url: https://www.camara.leg.br/propostas-legislativas/2659895
-    - id: 2652676
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667988
+    - id: 2667986
       sigla: PL
-      numero: 5817
+      numero: 6676
       ano: 2026
-      ementa: Altera a Lei nº 14.133, de 1º de abril de 2021, para estabelecer requisitos de planejamento, necessidade funcional,
-        economicidade e transparência nas contrataç…
-      situacao: Aguardando Designação de Relator(a)
-      orgao: CFT
-      data: '2026-12-07'
-      apresentada: '2026-11-10'
-      url: https://www.camara.leg.br/propostas-legislativas/2652676
-    - id: 2642191
-      sigla: PLP
-      numero: 231
+      ementa: Altera a Lei nº 4.737, de 15 de julho de 1965 (Código Eleitoral), para tipificar o crime de assédio eleitoral
+        nas relações de trabalho e punir a dispensa discr…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667986
+    - id: 2667985
+      sigla: PL
+      numero: 6675
       ano: 2026
-      ementa: Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir da redução linear de incentivos e
-        benefícios federais de natureza tributária a reduçã…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)
-      orgao: SECAP(SGM)
-      data: '2026-08-07'
-      apresentada: '2026-08-07'
-      url: https://www.camara.leg.br/propostas-legislativas/2642191
+      ementa: Altera a Lei nº 9.249, de 26 de dezembro de 1995, para autorizar hospitais, clínicas e estabelecimentos privados
+        de saúde tributados pelo lucro real a deduzire…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667985
+    - id: 2667983
+      sigla: PL
+      numero: 6674
+      ano: 2026
+      ementa: Altera a Lei nº 7.713, de 22 de dezembro de 1988, para conceder isenção do imposto de renda sobre os rendimentos
+        do trabalho profissional aos médicos que reali…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667983
+    - id: 2667982
+      sigla: PL
+      numero: 6673
+      ano: 2026
+      ementa: Altera a Lei nº 9.430, de 27 de dezembro de 1996, para conceder isenção do imposto sobre a renda das pessoas
+        jurídicas aos hospitais, clínicas e estabeleciment…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667982
     relatorias: 39
     relatorias_projetos: 39
     relatorias_por_orgao:
@@ -21724,15 +21728,15 @@ people:
   br-p-cd-133439:
     house: camara
     window: ano
-    apresentadas: 131
+    apresentadas: 136
     como_primeiro_autor: 61
     projetos: 12
     requerimentos: 43
-    emendas: 65
+    emendas: 70
     outros: 11
     pareceres_como_relator: 79
     por_tipo:
-      EMP: 57
+      EMP: 62
       PRL: 55
       REQ: 34
       DOC: 14
@@ -22368,9 +22372,9 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 10.741, de 1º de outubro de 2003 (Estatuto da Pessoa Idosa), para acrescentar disposições sobre
         inclusão digital, empreendedorismo, telemedicin…
-      situacao: Aguardando Deliberação
+      situacao: Aguardando Encaminhamento
       orgao: CIDOSO
-      data: '2026-12-18'
+      data: '2026-12-21'
       apresentada: '2026-08-12'
       url: https://www.camara.leg.br/propostas-legislativas/2643299
     - id: 2630755
@@ -23167,8 +23171,8 @@ people:
       numero: 6326
       ano: 2026
       ementa: Institui o Dia Nacional da Escrevivência.
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-16'
       apresentada: '2026-12-16'
       url: https://www.camara.leg.br/propostas-legislativas/2666537
@@ -24078,15 +24082,15 @@ people:
   br-p-cd-220704:
     house: camara
     window: ano
-    apresentadas: 90
+    apresentadas: 93
     como_primeiro_autor: 33
-    projetos: 36
+    projetos: 39
     requerimentos: 44
     emendas: 0
     outros: 10
     pareceres_como_relator: 42
     por_tipo:
-      PL: 31
+      PL: 34
       REQ: 29
       PRL: 23
       RPD: 13
@@ -24107,6 +24111,38 @@ people:
     - Finanças Públicas e Orçamento
     - Administração Pública
     ultimas:
+    - id: 2667649
+      sigla: PL
+      numero: 6483
+      ano: 2026
+      ementa: Institui o Dia Nacional dos Povos e Comunidades Tradicionais.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667649
+    - id: 2667648
+      sigla: PL
+      numero: 6482
+      ano: 2026
+      ementa: Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação
+        social, debate e formulação de propostas para o a…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667648
+    - id: 2667647
+      sigla: PL
+      numero: 6481
+      ano: 2026
+      ementa: Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação
+        e a qualificação de pessoas envolvidas na navegaç…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667647
     - id: 2665442
       sigla: PEC
       numero: 28
@@ -24129,38 +24165,6 @@ people:
       data: '2026-12-16'
       apresentada: '2026-11-27'
       url: https://www.camara.leg.br/propostas-legislativas/2660404
-    - id: 2655528
-      sigla: PL
-      numero: 5906
-      ano: 2026
-      ementa: Altera a Consolidação das Leis do Trabalho, aprovada pelo Decreto-Lei nº 5.452, de 1º de maio de 1943, a Lei
-        nº 14.457, de 21 de setembro de 2022, e a Lei nº 8…
-      situacao: Distribuição
-      orgao: null
-      data: '2026-12-16'
-      apresentada: '2026-11-19'
-      url: https://www.camara.leg.br/propostas-legislativas/2655528
-    - id: 2654838
-      sigla: PL
-      numero: 5889
-      ano: 2026
-      ementa: Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos
-        por pessoas jurídicas, altera as Leis nº 9.249, d…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Análise)
-      orgao: SECAP(SGM)
-      data: '2026-11-19'
-      apresentada: '2026-11-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2654838
-    - id: 2654382
-      sigla: PLP
-      numero: 307
-      ano: 2026
-      ementa: Institui o Imposto sobre Grandes Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)
-      orgao: SECAP(SGM)
-      data: '2026-11-17'
-      apresentada: '2026-11-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2654382
     relatorias: 13
     relatorias_projetos: 13
     relatorias_por_orgao:
@@ -24261,9 +24265,9 @@ people:
   br-p-cd-206018:
     house: camara
     window: ano
-    apresentadas: 184
-    como_primeiro_autor: 148
-    projetos: 36
+    apresentadas: 188
+    como_primeiro_autor: 149
+    projetos: 40
     requerimentos: 119
     emendas: 5
     outros: 24
@@ -24271,7 +24275,7 @@ people:
     por_tipo:
       REQ: 100
       PRL: 46
-      PL: 29
+      PL: 33
       SBT: 24
       RPD: 18
       SLD: 15
@@ -24294,6 +24298,48 @@ people:
     - Finanças Públicas e Orçamento
     - Saúde
     ultimas:
+    - id: 2667650
+      sigla: PL
+      numero: 6484
+      ano: 2026
+      ementa: Reconhece o Rio São Francisco como sujeito de direitos e enuncia os direitos que lhe são assegurados.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667650
+    - id: 2667649
+      sigla: PL
+      numero: 6483
+      ano: 2026
+      ementa: Institui o Dia Nacional dos Povos e Comunidades Tradicionais.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667649
+    - id: 2667648
+      sigla: PL
+      numero: 6482
+      ano: 2026
+      ementa: Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação
+        social, debate e formulação de propostas para o a…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667648
+    - id: 2667647
+      sigla: PL
+      numero: 6481
+      ano: 2026
+      ementa: Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação
+        e a qualificação de pessoas envolvidas na navegaç…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667647
     - id: 2667627
       sigla: PL
       numero: 6479
@@ -24305,50 +24351,6 @@ people:
       data: '2026-12-18'
       apresentada: '2026-12-18'
       url: https://www.camara.leg.br/propostas-legislativas/2667627
-    - id: 2662695
-      sigla: PLP
-      numero: 336
-      ano: 2026
-      ementa: Altera a Lei Complementar nº 210, de 25 de novembro de 2024, para vedar a apresentação e a aprovação de emendas
-        parlamentares por comissões permanentes da Câma…
-      situacao: Aguardando Autorização do Despacho
-      orgao: SECAP(SGM)
-      data: '2026-12-08'
-      apresentada: '2026-12-08'
-      url: https://www.camara.leg.br/propostas-legislativas/2662695
-    - id: 2661427
-      sigla: PRC
-      numero: 57
-      ano: 2026
-      ementa: Altera o Código de Ética e Decoro Parlamentar da Câmara dos Deputados e o Regulamento do Conselho de Ética e
-        Decoro Parlamentar da Câmara dos Deputados para pr…
-      situacao: Aguardando Autorização do Despacho
-      orgao: SECAP(SGM)
-      data: '2026-12-02'
-      apresentada: '2026-12-02'
-      url: https://www.camara.leg.br/propostas-legislativas/2661427
-    - id: 2657784
-      sigla: PLP
-      numero: 316
-      ano: 2026
-      ementa: Altera a Lei Complementar nº 200, de 30 de agosto de 2023, e a Lei Complementar nº 101, de 4 de maio de 2000,
-        para excluir as despesas das Universidades Públic…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)
-      orgao: SECAP(SGM)
-      data: '2026-11-23'
-      apresentada: '2026-11-23'
-      url: https://www.camara.leg.br/propostas-legislativas/2657784
-    - id: 2654838
-      sigla: PL
-      numero: 5889
-      ano: 2026
-      ementa: Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos
-        por pessoas jurídicas, altera as Leis nº 9.249, d…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Análise)
-      orgao: SECAP(SGM)
-      data: '2026-11-19'
-      apresentada: '2026-11-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2654838
     relatorias: 21
     relatorias_projetos: 21
     relatorias_por_orgao:
@@ -24536,7 +24538,7 @@ people:
     requerimentos: 9
     emendas: 9
     outros: 1
-    pareceres_como_relator: 7
+    pareceres_como_relator: 8
     por_tipo:
       PL: 11
       REQ: 8
@@ -24551,6 +24553,7 @@ people:
       PLP: 1
       PRLE: 1
       RCP: 1
+      RDF: 1
       SSP: 1
     temas:
     - Direitos Humanos e Minorias
@@ -24841,8 +24844,8 @@ people:
       ano: 2026
       ementa: Institui a Semana Nacional da Música Popular Brasileira nas escolas públicas e privadas de educação básica de
         todo o País e estabelece diretrizes para sua cele…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-15'
       apresentada: '2026-12-15'
       url: https://www.camara.leg.br/propostas-legislativas/2665344
@@ -25504,16 +25507,16 @@ people:
   br-p-cd-220608:
     house: camara
     window: ano
-    apresentadas: 19
+    apresentadas: 22
     como_primeiro_autor: 5
     projetos: 4
     requerimentos: 9
-    emendas: 4
+    emendas: 7
     outros: 2
     pareceres_como_relator: 0
     por_tipo:
+      EMP: 7
       REQ: 7
-      EMP: 4
       PEC: 3
       INC: 2
       PL: 1
@@ -25568,17 +25571,16 @@ people:
       data: '2026-07-20'
       apresentada: '2026-02-24'
       url: https://www.camara.leg.br/propostas-legislativas/2604173
-    - id: 2667389
+    - id: 2667662
       sigla: EMP
-      numero: 67
+      numero: 76
       ano: 0
-      ementa: Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na
-        centralidade da pessoa humana
+      ementa: Emenda de Plenário ao Projeto de Lei nº 2.338, de 2023.
       situacao: Aguardando Providências Internas
       orgao: PLEN
-      data: '2026-12-17'
-      apresentada: '2026-12-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2667389
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667662
     relatorias: 13
     relatorias_projetos: 13
     relatorias_por_orgao:
@@ -25830,21 +25832,21 @@ people:
   br-p-cd-220629:
     house: camara
     window: ano
-    apresentadas: 131
-    como_primeiro_autor: 61
-    projetos: 58
+    apresentadas: 135
+    como_primeiro_autor: 62
+    projetos: 62
     requerimentos: 63
     emendas: 1
     outros: 9
     pareceres_como_relator: 21
     por_tipo:
-      PL: 52
+      PL: 55
       REQ: 37
       RPD: 25
       PRL: 8
       SBT: 8
+      PLP: 5
       REC: 5
-      PLP: 4
       SLD: 4
       PRLP: 3
       RDF: 2
@@ -25857,6 +25859,49 @@ people:
     - Finanças Públicas e Orçamento
     - Administração Pública
     ultimas:
+    - id: 2667768
+      sigla: PLP
+      numero: 362
+      ano: 2026
+      ementa: Acrescenta o art. 48-B à Lei Complementar nº 101, de 4 de maio de 2000, para instituir a Consulta Pública Nacional
+        sobre as Prioridades do Orçamento da União.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667768
+    - id: 2667649
+      sigla: PL
+      numero: 6483
+      ano: 2026
+      ementa: Institui o Dia Nacional dos Povos e Comunidades Tradicionais.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667649
+    - id: 2667648
+      sigla: PL
+      numero: 6482
+      ano: 2026
+      ementa: Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação
+        social, debate e formulação de propostas para o a…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667648
+    - id: 2667647
+      sigla: PL
+      numero: 6481
+      ano: 2026
+      ementa: Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação
+        e a qualificação de pessoas envolvidas na navegaç…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667647
     - id: 2667176
       sigla: PLP
       numero: 360
@@ -25868,50 +25913,6 @@ people:
       data: '2026-12-17'
       apresentada: '2026-12-17'
       url: https://www.camara.leg.br/propostas-legislativas/2667176
-    - id: 2667175
-      sigla: PL
-      numero: 6384
-      ano: 2026
-      ementa: Altera a Lei nº 4.595, de 29 de junho de 1995, para inserir os princípios que devem reger a atuação do CMN e
-        a ele adicionar novas competências, e a Lei nº 9.0…
-      situacao: Apresentação de Proposição
-      orgao: null
-      data: '2026-12-17'
-      apresentada: '2026-12-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2667175
-    - id: 2667174
-      sigla: PL
-      numero: 6383
-      ano: 2026
-      ementa: Institui diretrizes para a participação social no ciclo das políticas públicas federais, com educação popular
-        e articulação territorial nos Estados e no Distri…
-      situacao: Apresentação de Proposição
-      orgao: null
-      data: '2026-12-17'
-      apresentada: '2026-12-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2667174
-    - id: 2663896
-      sigla: PL
-      numero: 6231
-      ano: 2026
-      ementa: Altera a Lei nº 12.288, de 20 de julho de 2010 (Estatuto da Igualdade Racial), para dispor sobre a educação
-        midiática antirracista e o enfrentamento ao racismo…
-      situacao: Aguardando Autorização do Despacho
-      orgao: SECAP(SGM)
-      data: '2026-12-09'
-      apresentada: '2026-12-09'
-      url: https://www.camara.leg.br/propostas-legislativas/2663896
-    - id: 2662986
-      sigla: PL
-      numero: 6182
-      ano: 2026
-      ementa: Altera a Lei nº 14.914, de 3 de julho de 2024, que institui a Política Nacional de Assistência Estudantil (PNAES),
-        para dispor sobre a implementação do Program…
-      situacao: Aguardando Autorização do Despacho
-      orgao: SECAP(SGM)
-      data: '2026-12-08'
-      apresentada: '2026-12-08'
-      url: https://www.camara.leg.br/propostas-legislativas/2662986
     relatorias: 14
     relatorias_projetos: 14
     relatorias_por_orgao:
@@ -26611,11 +26612,11 @@ people:
       data: '2026-11-19'
       apresentada: '2026-11-17'
       url: https://www.camara.leg.br/propostas-legislativas/2654838
-    relatorias: 9
-    relatorias_projetos: 9
+    relatorias: 8
+    relatorias_projetos: 8
     relatorias_por_orgao:
       CSPCCO: 5
-      CMULHER: 3
+      CMULHER: 2
       PLEN: 1
     virou_norma: 0
   br-p-cd-220625:
@@ -27013,8 +27014,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.756, de 12 de dezembro de 2018, para autorizar a destinação de recursos do Fundo Nacional
         de Segurança Pública (FNSP) ao custeio de assistên…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-14'
       apresentada: '2026-12-14'
       url: https://www.camara.leg.br/propostas-legislativas/2664961
@@ -27224,7 +27225,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Defesa e Segurança
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -27371,7 +27372,7 @@ people:
     requerimentos: 83
     emendas: 17
     outros: 5
-    pareceres_como_relator: 13
+    pareceres_como_relator: 14
     por_tipo:
       REQ: 72
       DOC: 67
@@ -27382,9 +27383,9 @@ people:
       DTQ: 4
       EMP: 4
       RDF: 3
+      SBT: 3
       PEC: 2
       PPP: 2
-      SBT: 2
       INA: 1
       REC: 1
       RIC: 1
@@ -27443,9 +27444,9 @@ people:
       ano: 2026
       ementa: Dispõe sobre o regime jurídico específico das associações civis sem fins lucrativos de utilidade pública que
         instituam sistemas de beneficência e assistência m…
-      situacao: Aguardando Deliberação
+      situacao: Aguardando Envio ao Senado Federal
       orgao: PLEN
-      data: '2026-12-16'
+      data: '2026-12-21'
       apresentada: '2026-08-14'
       url: https://www.camara.leg.br/propostas-legislativas/2643842
     relatorias: 1
@@ -27548,19 +27549,19 @@ people:
   br-p-cd-220614:
     house: camara
     window: ano
-    apresentadas: 37
-    como_primeiro_autor: 34
-    projetos: 14
+    apresentadas: 38
+    como_primeiro_autor: 35
+    projetos: 15
     requerimentos: 18
     emendas: 5
     outros: 0
-    pareceres_como_relator: 3
+    pareceres_como_relator: 4
     por_tipo:
-      PL: 13
+      PL: 14
       REQ: 13
       RIC: 5
       EMC: 4
-      REL: 3
+      REL: 4
       DOC: 1
       EMP: 1
       PLP: 1
@@ -27569,6 +27570,17 @@ people:
     - Direitos Humanos e Minorias
     - Administração Pública
     ultimas:
+    - id: 2667725
+      sigla: PL
+      numero: 6487
+      ano: 2026
+      ementa: Altera as Leis nº 6.015, de 31 de dezembro de 1973, e nº 12.662, de 5 de junho de 2012, para estabelecer a obrigatoriedade
+        do registro do horário exato do nasc…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667725
     - id: 2654386
       sigla: PL
       numero: 5875
@@ -27612,17 +27624,6 @@ people:
       data: '2026-12-11'
       apresentada: '2026-05-28'
       url: https://www.camara.leg.br/propostas-legislativas/2628779
-    - id: 2628774
-      sigla: PL
-      numero: 2699
-      ano: 2026
-      ementa: Institui o Certificado Nacional de Paciente Crônico Neurodivergente e estabelece medidas de desburocratização
-        para a dispensação contínua de medicamentos sujei…
-      situacao: Aguardando Designação de Relator(a)
-      orgao: CSAUDE
-      data: '2026-07-07'
-      apresentada: '2026-05-28'
-      url: https://www.camara.leg.br/propostas-legislativas/2628774
     relatorias: 0
     relatorias_projetos: 0
     relatorias_por_orgao: {}
@@ -27740,7 +27741,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Indústria, Comércio e Serviços
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -28431,15 +28432,15 @@ people:
   br-p-cd-220623:
     house: camara
     window: ano
-    apresentadas: 188
-    como_primeiro_autor: 130
-    projetos: 67
+    apresentadas: 189
+    como_primeiro_autor: 131
+    projetos: 68
     requerimentos: 80
     emendas: 12
     outros: 29
     pareceres_como_relator: 38
     por_tipo:
-      PL: 60
+      PL: 61
       REQ: 48
       INC: 24
       RIC: 23
@@ -28465,6 +28466,17 @@ people:
     - Finanças Públicas e Orçamento
     - Meio Ambiente e Desenvolvimento Sustentável
     ultimas:
+    - id: 2667774
+      sigla: PL
+      numero: 6496
+      ano: 2026
+      ementa: Dispõe sobre a locação por temporada de imóveis residenciais intermediada por plataformas digitais e sobre medidas
+        de proteção do mercado de locação residencia…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667774
     - id: 2667627
       sigla: PL
       numero: 6479
@@ -28509,17 +28521,6 @@ people:
       data: '2026-12-01'
       apresentada: '2026-12-01'
       url: https://www.camara.leg.br/propostas-legislativas/2661003
-    - id: 2660729
-      sigla: PL
-      numero: 6023
-      ano: 2026
-      ementa: Altera a Lei nº 9.394, de 20 de dezembro de 1996, para determinar que os dias de trabalho educacional e de efetivo
-        trabalho escolar na educação básica ocorram…
-      situacao: Aguardando Chancela e Publicação do Despacho
-      orgao: SECAP(SGM)
-      data: '2026-11-30'
-      apresentada: '2026-11-30'
-      url: https://www.camara.leg.br/propostas-legislativas/2660729
     relatorias: 40
     relatorias_projetos: 40
     relatorias_por_orgao:
@@ -29299,10 +29300,10 @@ people:
   br-p-cd-178871:
     house: camara
     window: ano
-    apresentadas: 617
+    apresentadas: 620
     como_primeiro_autor: 426
     projetos: 55
-    requerimentos: 369
+    requerimentos: 372
     emendas: 133
     outros: 60
     pareceres_como_relator: 30
@@ -29313,8 +29314,8 @@ people:
       INC: 44
       SIT: 38
       PL: 30
+      RPD: 20
       PRL: 17
-      RPD: 17
       EMC: 15
       PDL: 14
       SLD: 12
@@ -29674,10 +29675,10 @@ people:
   br-p-cd-204407:
     house: camara
     window: ano
-    apresentadas: 141
-    como_primeiro_autor: 59
+    apresentadas: 142
+    como_primeiro_autor: 60
     projetos: 60
-    requerimentos: 71
+    requerimentos: 72
     emendas: 7
     outros: 3
     pareceres_como_relator: 23
@@ -29686,7 +29687,7 @@ people:
       REQ: 40
       RPD: 19
       PRL: 13
-      RIC: 10
+      RIC: 11
       EMP: 7
       SBT: 6
       PLP: 4
@@ -30968,11 +30969,10 @@ people:
       data: '2026-12-03'
       apresentada: '2026-09-21'
       url: https://www.camara.leg.br/propostas-legislativas/2646840
-    relatorias: 5
-    relatorias_projetos: 5
+    relatorias: 4
+    relatorias_projetos: 4
     relatorias_por_orgao:
       CSAUDE: 4
-      CIDOSO: 1
     virou_norma: 0
   br-p-cd-204394:
     house: camara
@@ -31145,16 +31145,16 @@ people:
   br-p-cd-204365:
     house: camara
     window: ano
-    apresentadas: 989
-    como_primeiro_autor: 913
+    apresentadas: 1004
+    como_primeiro_autor: 928
     projetos: 45
-    requerimentos: 872
+    requerimentos: 885
     emendas: 20
-    outros: 52
+    outros: 54
     pareceres_como_relator: 25
     por_tipo:
-      RPD: 820
-      DTQ: 46
+      RPD: 833
+      DTQ: 48
       RIC: 43
       PL: 23
       PDL: 15
@@ -32086,18 +32086,18 @@ people:
   br-p-cd-220537:
     house: camara
     window: ano
-    apresentadas: 18
+    apresentadas: 19
     como_primeiro_autor: 13
     projetos: 4
     requerimentos: 12
-    emendas: 2
+    emendas: 3
     outros: 0
     pareceres_como_relator: 13
     por_tipo:
       PRL: 8
       RPD: 6
       REQ: 5
-      EMP: 2
+      EMP: 3
       PEC: 2
       PL: 2
       SBT: 2
@@ -32153,17 +32153,17 @@ people:
       data: '2026-05-27'
       apresentada: '2026-03-18'
       url: https://www.camara.leg.br/propostas-legislativas/2610574
-    - id: 2666624
+    - id: 2667713
       sigla: EMP
       numero: 8
       ano: 0
-      ementa: Dispõe sobre o desenvolvimento, o fomento e o uso ético e responsável da inteligência artificial com base na
-        centralidade da pessoa humana.
+      ementa: Altera a Lei Complementar nº 214, de 16 de janeiro de 2025, para permitir a adesão ao regime de transição aplicável
+        à alienação de imóvel decorrente de parcela…
       situacao: Aguardando Providências Internas
       orgao: PLEN
-      data: '2026-12-16'
-      apresentada: '2026-12-16'
-      url: https://www.camara.leg.br/propostas-legislativas/2666624
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667713
     relatorias: 10
     relatorias_projetos: 10
     relatorias_por_orgao:
@@ -32292,9 +32292,9 @@ people:
       ano: 2026
       ementa: Institui o Programa Nacional da Segunda Oportunidade – PRONASO e estabelece diretrizes para a reinserção social
         e produtiva de pessoas em situação de vulnerabi…
-      situacao: Publicação de Proposição
-      orgao: null
-      data: '2026-12-18'
+      situacao: Aguardando Designação de Relator(a)
+      orgao: CTRAB
+      data: '2026-12-21'
       apresentada: '2026-10-22'
       url: https://www.camara.leg.br/propostas-legislativas/2648715
     - id: 2647231
@@ -32688,7 +32688,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Direitos Humanos e Minorias
-    - Defesa e Segurança
+    - Administração Pública
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -32838,11 +32838,11 @@ people:
   br-p-cd-220527:
     house: camara
     window: ano
-    apresentadas: 86
-    como_primeiro_autor: 37
+    apresentadas: 87
+    como_primeiro_autor: 38
     projetos: 30
     requerimentos: 30
-    emendas: 3
+    emendas: 4
     outros: 23
     pareceres_como_relator: 24
     por_tipo:
@@ -32853,7 +32853,7 @@ people:
       SBT: 7
       PLP: 4
       REC: 4
-      EMP: 2
+      EMP: 3
       PPP: 2
       PRLP: 2
       RDF: 2
@@ -32867,8 +32867,8 @@ people:
       SBR: 1
       SOR: 1
     temas:
-    - Finanças Públicas e Orçamento
     - Direitos Humanos e Minorias
+    - Finanças Públicas e Orçamento
     - Administração Pública
     ultimas:
     - id: 2667627
@@ -32920,8 +32920,8 @@ people:
       numero: 6326
       ano: 2026
       ementa: Institui o Dia Nacional da Escrevivência.
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Autorização do Despacho
+      orgao: SECAP(SGM)
       data: '2026-12-16'
       apresentada: '2026-12-16'
       url: https://www.camara.leg.br/propostas-legislativas/2666537
@@ -33029,16 +33029,16 @@ people:
   br-p-cd-74848:
     house: camara
     window: ano
-    apresentadas: 102
-    como_primeiro_autor: 50
-    projetos: 32
+    apresentadas: 103
+    como_primeiro_autor: 51
+    projetos: 33
     requerimentos: 53
     emendas: 9
     outros: 8
     pareceres_como_relator: 27
     por_tipo:
       REQ: 33
-      PL: 23
+      PL: 24
       RPD: 18
       PRL: 10
       EMP: 8
@@ -33067,6 +33067,17 @@ people:
     - Direitos Humanos e Minorias
     - Administração Pública
     ultimas:
+    - id: 2667776
+      sigla: PL
+      numero: 6497
+      ano: 2026
+      ementa: Altera a Lei nº 8.245, de 18 de outubro de 1991 para dispor sobre a criação das zonas de mercado residencial
+        tensionado, a proteção contra aumentos abusivos de…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667776
     - id: 2667627
       sigla: PL
       numero: 6479
@@ -33110,17 +33121,6 @@ people:
       data: '2026-12-02'
       apresentada: '2026-12-02'
       url: https://www.camara.leg.br/propostas-legislativas/2661427
-    - id: 2661285
-      sigla: PLP
-      numero: 329
-      ano: 2026
-      ementa: Altera a Lei Complementar nº 224, de 26 de dezembro de 2025, para excluir determinados incentivos e benefícios
-        fiscais destinados ao financiamento de políticas…
-      situacao: Arquivada
-      orgao: MESA
-      data: '2026-12-15'
-      apresentada: '2026-12-02'
-      url: https://www.camara.leg.br/propostas-legislativas/2661285
     relatorias: 17
     relatorias_projetos: 17
     relatorias_por_orgao:
@@ -33288,24 +33288,26 @@ people:
   br-p-cd-141458:
     house: camara
     window: ano
-    apresentadas: 33
-    como_primeiro_autor: 13
+    apresentadas: 34
+    como_primeiro_autor: 14
     projetos: 3
     requerimentos: 12
-    emendas: 16
+    emendas: 17
     outros: 2
-    pareceres_como_relator: 1
+    pareceres_como_relator: 3
     por_tipo:
       EMC: 12
       REQ: 6
       EMP: 4
       RIC: 4
       PEC: 3
+      PRLE: 2
       INC: 1
-      PRLE: 1
       RCP: 1
+      RDF: 1
       REC: 1
       RPD: 1
+      SSP: 1
     temas:
     - Administração Pública
     - Educação
@@ -33343,6 +33345,17 @@ people:
       data: '2026-07-20'
       apresentada: '2026-06-17'
       url: https://www.camara.leg.br/propostas-legislativas/2633488
+    - id: 2667752
+      sigla: SSP
+      numero: 1
+      ano: 0
+      ementa: Dispõe sobre a criação de 82 (oitenta e dois) cargos de Juiz de Tribunal Regional Federal; altera a composição
+        quantitativa dos Tribunais Regionais Federais da…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667752
     - id: 2665461
       sigla: EMP
       numero: 1
@@ -33353,20 +33366,9 @@ people:
       data: '2026-12-15'
       apresentada: '2026-12-15'
       url: https://www.camara.leg.br/propostas-legislativas/2665461
-    - id: 2659436
-      sigla: RPD
-      numero: 1
-      ano: 0
-      ementa: Requerimento de Retirada de Matéria da Pauta - PL 4358/2024
-      situacao: Apresentação de Proposição
-      orgao: null
-      data: '2026-11-25'
-      apresentada: '2026-11-25'
-      url: https://www.camara.leg.br/propostas-legislativas/2659436
-    relatorias: 2
-    relatorias_projetos: 2
+    relatorias: 1
+    relatorias_projetos: 1
     relatorias_por_orgao:
-      PLEN: 1
       CDU: 1
     virou_norma: 0
   br-p-cd-230957:
@@ -33851,15 +33853,15 @@ people:
   br-p-cd-178857:
     house: camara
     window: ano
-    apresentadas: 167
+    apresentadas: 168
     como_primeiro_autor: 50
     projetos: 46
-    requerimentos: 98
+    requerimentos: 99
     emendas: 17
     outros: 6
     pareceres_como_relator: 4
     por_tipo:
-      REQ: 76
+      REQ: 77
       PL: 38
       RPD: 20
       EMP: 17
@@ -33874,8 +33876,8 @@ people:
       RIC: 1
     temas:
     - Direitos Humanos e Minorias
-    - Finanças Públicas e Orçamento
     - Administração Pública
+    - Finanças Públicas e Orçamento
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -34122,7 +34124,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Defesa e Segurança
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -34356,8 +34358,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 6.830, de 22 de setembro de 1980, para dispor sobre o alcance da indisponibilidade de ativos
         na execução fiscal, o dever de resposta discrimina…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-16'
       apresentada: '2026-12-16'
       url: https://www.camara.leg.br/propostas-legislativas/2666897
@@ -34484,18 +34486,18 @@ people:
   br-p-cd-204520:
     house: camara
     window: ano
-    apresentadas: 105
-    como_primeiro_autor: 58
+    apresentadas: 106
+    como_primeiro_autor: 59
     projetos: 19
     requerimentos: 57
-    emendas: 18
+    emendas: 19
     outros: 11
     pareceres_como_relator: 15
     por_tipo:
       REQ: 26
       RPD: 20
       PRL: 11
-      EMP: 9
+      EMP: 10
       PL: 9
       RIC: 9
       EMC: 8
@@ -34821,16 +34823,16 @@ people:
   br-p-cd-178832:
     house: camara
     window: ano
-    apresentadas: 7
-    como_primeiro_autor: 5
-    projetos: 4
+    apresentadas: 8
+    como_primeiro_autor: 6
+    projetos: 5
     requerimentos: 2
     emendas: 0
     outros: 1
     pareceres_como_relator: 0
     por_tipo:
+      PL: 3
       PEC: 2
-      PL: 2
       REQ: 2
       DOC: 1
       INC: 1
@@ -34839,6 +34841,17 @@ people:
     - Administração Pública
     - Direitos Humanos e Minorias
     ultimas:
+    - id: 2667773
+      sigla: PL
+      numero: 6495
+      ano: 2026
+      ementa: Institui o Sistema Nacional de Cuidados da Pessoa Idosa (SNCPI) e altera as Leis nº 10.741, de 1º de outubro
+        de 2003 (Estatuto da Pessoa Idosa), e nº 15.069, d…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667773
     - id: 2644800
       sigla: PEC
       numero: 16
@@ -34882,17 +34895,6 @@ people:
       data: '2026-07-20'
       apresentada: '2026-06-17'
       url: https://www.camara.leg.br/propostas-legislativas/2633488
-    - id: 2661350
-      sigla: REQ
-      numero: 4602
-      ano: 2026
-      ementa: Requer a criação de Comissão Temporária Externa destinada a acompanhar os efeitos dos eventos climáticos extremos
-        nos Estados do Paraná, Rio Grande do Sul e Sa…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
-      orgao: COMPI(SGM)
-      data: '2026-12-02'
-      apresentada: '2026-12-02'
-      url: https://www.camara.leg.br/propostas-legislativas/2661350
     relatorias: 13
     relatorias_projetos: 13
     relatorias_por_orgao:
@@ -36052,12 +36054,11 @@ people:
       data: '2026-10-05'
       apresentada: '2026-07-07'
       url: https://www.camara.leg.br/propostas-legislativas/2637771
-    relatorias: 12
-    relatorias_projetos: 11
+    relatorias: 11
+    relatorias_projetos: 10
     relatorias_por_orgao:
       CCULT: 9
       CCOM: 2
-      PLEN: 1
     virou_norma: 0
   br-p-cd-166402:
     house: camara
@@ -36537,9 +36538,9 @@ people:
       RCP: 1
       RIC: 1
     temas:
-    - Finanças Públicas e Orçamento
     - Direitos Humanos e Minorias
-    - Defesa e Segurança
+    - Finanças Públicas e Orçamento
+    - Administração Pública
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -36647,15 +36648,15 @@ people:
   br-p-cd-220655:
     house: camara
     window: ano
-    apresentadas: 67
+    apresentadas: 69
     como_primeiro_autor: 5
     projetos: 11
     requerimentos: 12
-    emendas: 37
+    emendas: 39
     outros: 7
     pareceres_como_relator: 0
     por_tipo:
-      EMP: 34
+      EMP: 36
       REQ: 11
       REC: 7
       PL: 4
@@ -38399,7 +38400,7 @@ people:
         à alienação de imóvel decorrente de parcela…
       situacao: Aguardando Deliberação
       orgao: PLEN
-      data: '2026-12-16'
+      data: '2026-12-21'
       apresentada: '2026-05-12'
       url: https://www.camara.leg.br/propostas-legislativas/2623565
     relatorias: 1
@@ -38496,16 +38497,16 @@ people:
   br-p-cd-160642:
     house: camara
     window: ano
-    apresentadas: 88
+    apresentadas: 90
     como_primeiro_autor: 41
     projetos: 7
     requerimentos: 55
-    emendas: 19
+    emendas: 21
     outros: 7
     pareceres_como_relator: 0
     por_tipo:
       RPD: 42
-      EMP: 15
+      EMP: 17
       REQ: 12
       PEC: 5
       REC: 5
@@ -39107,7 +39108,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Defesa e Segurança
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -39171,15 +39172,15 @@ people:
   br-p-cd-74400:
     house: camara
     window: ano
-    apresentadas: 182
-    como_primeiro_autor: 155
+    apresentadas: 189
+    como_primeiro_autor: 162
     projetos: 32
-    requerimentos: 130
+    requerimentos: 137
     emendas: 20
     outros: 0
     pareceres_como_relator: 4
     por_tipo:
-      RPD: 103
+      RPD: 110
       REQ: 27
       PL: 25
       EMP: 12
@@ -39422,18 +39423,18 @@ people:
   br-p-cd-160604:
     house: camara
     window: ano
-    apresentadas: 831
-    como_primeiro_autor: 612
+    apresentadas: 841
+    como_primeiro_autor: 622
     projetos: 47
-    requerimentos: 602
-    emendas: 112
+    requerimentos: 608
+    emendas: 116
     outros: 70
     pareceres_como_relator: 16
     por_tipo:
-      RPD: 446
+      RPD: 452
       REQ: 155
-      DOC: 94
-      EMP: 93
+      EMP: 97
+      DOC: 95
       DTQ: 64
       PL: 39
       EMC: 18
@@ -39454,8 +39455,8 @@ people:
       RCP: 1
       SSP: 1
     temas:
-    - Finanças Públicas e Orçamento
     - Direitos Humanos e Minorias
+    - Finanças Públicas e Orçamento
     - Administração Pública
     ultimas:
     - id: 2667627
@@ -39613,11 +39614,11 @@ people:
   br-p-cd-161440:
     house: camara
     window: ano
-    apresentadas: 80
+    apresentadas: 82
     como_primeiro_autor: 50
     projetos: 20
     requerimentos: 35
-    emendas: 14
+    emendas: 16
     outros: 11
     pareceres_como_relator: 19
     por_tipo:
@@ -39627,11 +39628,11 @@ people:
       PRL: 8
       RPD: 8
       PEC: 6
+      EMP: 5
       SBT: 5
       INC: 4
       PDL: 4
       REC: 4
-      EMP: 3
       VTS: 3
       PRLP: 2
       RIC: 2
@@ -40312,15 +40313,15 @@ people:
   br-p-cd-220606:
     house: camara
     window: ano
-    apresentadas: 126
-    como_primeiro_autor: 81
-    projetos: 48
+    apresentadas: 127
+    como_primeiro_autor: 82
+    projetos: 49
     requerimentos: 51
     emendas: 7
     outros: 20
     pareceres_como_relator: 31
     por_tipo:
-      PL: 42
+      PL: 43
       REQ: 42
       PRL: 18
       SLD: 14
@@ -40343,6 +40344,17 @@ people:
     - Finanças Públicas e Orçamento
     - Administração Pública
     ultimas:
+    - id: 2667769
+      sigla: PL
+      numero: 6493
+      ano: 2026
+      ementa: Altera a Lei nº 13.146, de 6 de julho de 2015, para assegurar a manutenção, o reparo e a substituição de tecnologias
+        assistivas fornecidos pelo Sistema Único d…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667769
     - id: 2667176
       sigla: PLP
       numero: 360
@@ -40387,16 +40399,6 @@ people:
       data: '2026-11-19'
       apresentada: '2026-11-17'
       url: https://www.camara.leg.br/propostas-legislativas/2654838
-    - id: 2654382
-      sigla: PLP
-      numero: 307
-      ano: 2026
-      ementa: Institui o Imposto sobre Grandes Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)
-      orgao: SECAP(SGM)
-      data: '2026-11-17'
-      apresentada: '2026-11-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2654382
     relatorias: 11
     relatorias_projetos: 11
     relatorias_por_orgao:
@@ -40660,22 +40662,22 @@ people:
   br-p-cd-220633:
     house: camara
     window: ano
-    apresentadas: 49
+    apresentadas: 55
     como_primeiro_autor: 2
     projetos: 18
-    requerimentos: 25
+    requerimentos: 31
     emendas: 2
     outros: 4
     pareceres_como_relator: 0
     por_tipo:
       RIC: 13
+      RPD: 9
       REQ: 8
       PDL: 6
       PL: 5
       PEC: 4
       REC: 4
       PLP: 3
-      RPD: 3
       EMC: 2
       RCP: 1
     temas:
@@ -41178,20 +41180,21 @@ people:
   br-p-cd-165470:
     house: camara
     window: ano
-    apresentadas: 139
-    como_primeiro_autor: 96
+    apresentadas: 148
+    como_primeiro_autor: 98
     projetos: 27
-    requerimentos: 41
-    emendas: 65
+    requerimentos: 48
+    emendas: 67
     outros: 6
     pareceres_como_relator: 11
     por_tipo:
       EMC: 35
-      EMP: 29
+      EMP: 31
       REQ: 26
       PDL: 13
       RIC: 13
       PL: 8
+      RPD: 7
       PRL: 4
       PEC: 3
       PLP: 3
@@ -41444,9 +41447,9 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 14.133, de 1º de abril de 2021, para vedar a participação em licitação e a contratação pública
         de quem tenha sido reconhecido, por decisão judi…
-      situacao: Aguardando Parecer
+      situacao: Pronta para Pauta
       orgao: CAPADR
-      data: '2026-12-10'
+      data: '2026-12-22'
       apresentada: '2026-06-22'
       url: https://www.camara.leg.br/propostas-legislativas/2634568
     relatorias: 0
@@ -41821,7 +41824,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Administração Pública
-    - Defesa e Segurança
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -42137,8 +42140,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.756, de 12 de dezembro de 2018, para autorizar a destinação de recursos do Fundo Nacional
         de Segurança Pública (FNSP) ao custeio de assistên…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-14'
       apresentada: '2026-12-14'
       url: https://www.camara.leg.br/propostas-legislativas/2664961
@@ -42660,15 +42663,15 @@ people:
   br-p-cd-220643:
     house: camara
     window: ano
-    apresentadas: 24
+    apresentadas: 27
     como_primeiro_autor: 5
-    projetos: 14
+    projetos: 17
     requerimentos: 9
     emendas: 0
     outros: 1
     pareceres_como_relator: 13
     por_tipo:
-      PL: 9
+      PL: 12
       REQ: 8
       PRL: 4
       PLP: 2
@@ -42687,6 +42690,38 @@ people:
     - Processo Legislativo e Atuação Parlamentar
     - Direitos Humanos e Minorias
     ultimas:
+    - id: 2667649
+      sigla: PL
+      numero: 6483
+      ano: 2026
+      ementa: Institui o Dia Nacional dos Povos e Comunidades Tradicionais.
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667649
+    - id: 2667648
+      sigla: PL
+      numero: 6482
+      ano: 2026
+      ementa: Institui a Conferência Nacional dos Povos e Comunidades Tradicionais como instância periódica de participação
+        social, debate e formulação de propostas para o a…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667648
+    - id: 2667647
+      sigla: PL
+      numero: 6481
+      ano: 2026
+      ementa: Institui o Programa Nacional de Educação em Navegação Fluvial (PNENF) e estabelece diretrizes para a formação
+        e a qualificação de pessoas envolvidas na navegaç…
+      situacao: Apresentação de Proposição
+      orgao: null
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      url: https://www.camara.leg.br/propostas-legislativas/2667647
     - id: 2667627
       sigla: PL
       numero: 6479
@@ -42709,38 +42744,6 @@ people:
       data: '2026-12-08'
       apresentada: '2026-12-08'
       url: https://www.camara.leg.br/propostas-legislativas/2662695
-    - id: 2661427
-      sigla: PRC
-      numero: 57
-      ano: 2026
-      ementa: Altera o Código de Ética e Decoro Parlamentar da Câmara dos Deputados e o Regulamento do Conselho de Ética e
-        Decoro Parlamentar da Câmara dos Deputados para pr…
-      situacao: Aguardando Autorização do Despacho
-      orgao: SECAP(SGM)
-      data: '2026-12-02'
-      apresentada: '2026-12-02'
-      url: https://www.camara.leg.br/propostas-legislativas/2661427
-    - id: 2654838
-      sigla: PL
-      numero: 5889
-      ano: 2026
-      ementa: Dispõe sobre a incidência do Imposto sobre a Renda das Pessoas Físicas sobre lucros e dividendos distribuídos
-        por pessoas jurídicas, altera as Leis nº 9.249, d…
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Análise)
-      orgao: SECAP(SGM)
-      data: '2026-11-19'
-      apresentada: '2026-11-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2654838
-    - id: 2654382
-      sigla: PLP
-      numero: 307
-      ano: 2026
-      ementa: Institui o Imposto sobre Grandes Fortunas, previsto no art. 153, inciso VII, da Constituição Federal.
-      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados (Chancela)
-      orgao: SECAP(SGM)
-      data: '2026-11-17'
-      apresentada: '2026-11-17'
-      url: https://www.camara.leg.br/propostas-legislativas/2654382
     relatorias: 4
     relatorias_projetos: 4
     relatorias_por_orgao:
@@ -42749,19 +42752,19 @@ people:
   br-p-cd-178947:
     house: camara
     window: ano
-    apresentadas: 1576
-    como_primeiro_autor: 1356
+    apresentadas: 1592
+    como_primeiro_autor: 1369
     projetos: 7
-    requerimentos: 1317
-    emendas: 111
-    outros: 141
+    requerimentos: 1326
+    emendas: 114
+    outros: 145
     pareceres_como_relator: 10
     por_tipo:
-      RPD: 1158
+      RPD: 1167
       DOC: 209
       REQ: 146
-      DTQ: 139
-      EMP: 106
+      DTQ: 143
+      EMP: 109
       RPDR: 7
       EMC: 5
       RIC: 5
@@ -42925,16 +42928,16 @@ people:
   br-p-cd-220598:
     house: camara
     window: ano
-    apresentadas: 437
-    como_primeiro_autor: 233
+    apresentadas: 444
+    como_primeiro_autor: 235
     projetos: 28
-    requerimentos: 242
-    emendas: 121
+    requerimentos: 244
+    emendas: 126
     outros: 46
     pareceres_como_relator: 54
     por_tipo:
-      RPD: 153
-      EMP: 120
+      RPD: 155
+      EMP: 125
       REQ: 88
       DTQ: 40
       DOC: 34
@@ -43295,8 +43298,8 @@ people:
       INC: 1
       PEC: 1
     temas:
-    - Finanças Públicas e Orçamento
     - Direitos Humanos e Minorias
+    - Finanças Públicas e Orçamento
     - Administração Pública
     ultimas:
     - id: 2667176
@@ -43397,9 +43400,9 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 11.340, de 7 de agosto de 2006 (Lei Maria da Penha), para estabelecer a obrigatoriedade de monitoração
         eletrônica do agressor em caso de descum…
-      situacao: Aprovação do Parecer
-      orgao: null
-      data: '2026-12-16'
+      situacao: Aguardando Designação de Relator(a)
+      orgao: CMULHER
+      data: '2026-12-21'
       apresentada: '2026-04-15'
       url: https://www.camara.leg.br/propostas-legislativas/2616611
     - id: 2608306
@@ -43549,8 +43552,8 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 6.830, de 22 de setembro de 1980, para dispor sobre o alcance da indisponibilidade de ativos
         na execução fiscal, o dever de resposta discrimina…
-      situacao: Apresentação de Proposição
-      orgao: null
+      situacao: Aguardando Despacho do Presidente da Câmara dos Deputados
+      orgao: SECAP(SGM)
       data: '2026-12-16'
       apresentada: '2026-12-16'
       url: https://www.camara.leg.br/propostas-legislativas/2666897
@@ -43615,7 +43618,7 @@ people:
     temas:
     - Finanças Públicas e Orçamento
     - Direitos Humanos e Minorias
-    - Defesa e Segurança
+    - Administração Pública
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -43687,11 +43690,11 @@ people:
     requerimentos: 37
     emendas: 0
     outros: 1
-    pareceres_como_relator: 55
+    pareceres_como_relator: 57
     por_tipo:
-      PRL: 35
+      PRL: 36
       REQ: 34
-      SBT: 17
+      SBT: 18
       PL: 4
       EMR: 2
       PEC: 2
@@ -43759,10 +43762,10 @@ people:
       data: '2026-12-03'
       apresentada: '2026-06-10'
       url: https://www.camara.leg.br/propostas-legislativas/2631395
-    relatorias: 31
-    relatorias_projetos: 30
+    relatorias: 30
+    relatorias_projetos: 29
     relatorias_por_orgao:
-      CIDOSO: 28
+      CIDOSO: 27
       CDC: 2
       CPD: 1
     virou_norma: 0
@@ -43790,8 +43793,8 @@ people:
       VTS: 1
     temas:
     - Finanças Públicas e Orçamento
-    - Direitos Humanos e Minorias
     - Administração Pública
+    - Direitos Humanos e Minorias
     ultimas:
     - id: 2667176
       sigla: PLP
@@ -43861,7 +43864,7 @@ people:
     requerimentos: 4
     emendas: 3
     outros: 0
-    pareceres_como_relator: 10
+    pareceres_como_relator: 11
     por_tipo:
       PL: 5
       REQ: 4
@@ -43873,6 +43876,7 @@ people:
       PPP: 1
       PRL: 1
       PRLE: 1
+      RDF: 1
       SSP: 1
     temas:
     - Direitos Humanos e Minorias
@@ -44182,12 +44186,12 @@ people:
       data: '2026-12-10'
       apresentada: '2026-05-06'
       url: https://www.camara.leg.br/propostas-legislativas/2622239
-    relatorias: 15
-    relatorias_projetos: 15
+    relatorias: 14
+    relatorias_projetos: 14
     relatorias_por_orgao:
       CICS: 9
       CTRAB: 3
-      CDE: 3
+      CDE: 2
     virou_norma: 0
   br-p-cd-220536:
     house: camara
@@ -44484,9 +44488,9 @@ people:
       ano: 2026
       ementa: Altera as Leis nºs 8.248, de 23 de outubro de 1991, e 8.387, de 30 de dezembro de 1991, para regular a destinação
         dos investimentos em atividades de pesquisa,…
-      situacao: Aprovada
+      situacao: Remetida à câmara dos deputados
       orgao: SF
-      data: '2026-12-21'
+      data: '2026-12-22'
       apresentada: '2026-08-04'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/175341
@@ -44520,15 +44524,15 @@ people:
   br-p-sf-3777:
     house: senado
     window: ano
-    apresentadas: 41
-    como_primeiro_autor: 24
+    apresentadas: 42
+    como_primeiro_autor: 25
     projetos: 11
-    requerimentos: 29
+    requerimentos: 30
     emendas: 0
     outros: 1
     pareceres_como_relator: null
     por_tipo:
-      RQS: 17
+      RQS: 18
       REQ: 11
       PEC: 6
       PL: 2
@@ -44940,8 +44944,8 @@ people:
       apresentada: '2026-06-11'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/174566
-    relatorias: 79
-    relatorias_projetos: 34
+    relatorias: 80
+    relatorias_projetos: 35
     relatorias_por_colegiado:
       CDIR: 45
       CDH: 13
@@ -45285,8 +45289,8 @@ people:
       apresentada: '2026-08-31'
       norma: Decreto Legislativo nº 386 de 03/09/2026
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/175624
-    relatorias: 32
-    relatorias_projetos: 25
+    relatorias: 33
+    relatorias_projetos: 26
     relatorias_por_colegiado:
       CAE: 11
       CDH: 7
@@ -45543,21 +45547,21 @@ people:
   br-p-sf-5988:
     house: senado
     window: ano
-    apresentadas: 115
-    como_primeiro_autor: 92
-    projetos: 54
+    apresentadas: 119
+    como_primeiro_autor: 96
+    projetos: 58
     requerimentos: 61
     emendas: 0
     outros: 0
     pareceres_como_relator: null
     por_tipo:
       RQS: 53
-      PL: 45
+      PL: 48
       REQ: 7
       PEC: 5
       PLP: 2
+      PRS: 2
       PDL: 1
-      PRS: 1
       R.S: 1
     temas: []
     ultimas:
@@ -45573,54 +45577,54 @@ people:
       apresentada: '2026-12-21'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177191
-    - id: 9160582
+    - id: 9170274
       sigla: PL
-      numero: 6328
+      numero: 6553
       ano: 2026
-      ementa: Altera as Leis nºs 9.250, de 26 de dezembro de 1995, e 9.532, de 10 de dezembro de 1997, para permitir a dedução,
-        do Imposto sobre a Renda das Pessoas Físicas,…
+      ementa: Dispõe sobre o encaminhamento e o acompanhamento das propostas de natureza legislativa aprovadas nas Conferências
+        Nacionais de Políticas Públicas.
       situacao: Aguardando despacho
       orgao: SF
-      data: '2026-12-16'
-      apresentada: '2026-12-16'
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
       norma: null
-      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177048
-    - id: 9160606
-      sigla: PL
-      numero: 6330
+      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177209
+    - id: 9170287
+      sigla: PRS
+      numero: 84
       ano: 2026
-      ementa: Altera a Lei nº 13.105, de 16 de março de 2015 – Código de Processo Civil e a Lei nº 10.406, de 10 de janeiro
-        de 2002 – Código Civil, para ampliar as hipóteses…
+      ementa: Altera o art. 102-E do Regimento Interno do Senado Federal para incluir as sugestões legislativas decorrentes
+        das deliberações das Conferências Nacionais de Po…
+      situacao: Aguardando despacho
+      orgao: PLEN
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      norma: null
+      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177210
+    - id: 9170298
+      sigla: PL
+      numero: 6559
+      ano: 2026
+      ementa: Assegura a igualdade salarial entre atletas mulheres e homens em todas as modalidades esportivas; condiciona
+        o acesso de organizações esportivas a recursos púb…
       situacao: Aguardando despacho
       orgao: SF
-      data: '2026-12-16'
-      apresentada: '2026-12-16'
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
       norma: null
-      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177050
-    - id: 9160617
+      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177211
+    - id: 9170323
       sigla: PL
-      numero: 6331
+      numero: 6565
       ano: 2026
-      ementa: Altera o art. 61 do Decreto-Lei nº 2.848, de 7 de dezembro de 1940 (Código Penal), para agravar as penas dos
-        crimes cometidos contra profissionais da educação…
+      ementa: Estabelece diretrizes nacionais para o Serviço Civil Remunerado de Interesse Social (SCRIS), destinado a estudantes
+        e egressos de instituições públicas de educ…
       situacao: Aguardando despacho
       orgao: SF
-      data: '2026-12-16'
-      apresentada: '2026-12-16'
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
       norma: null
-      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177051
-    - id: 9160644
-      sigla: PL
-      numero: 6332
-      ano: 2026
-      ementa: Altera a Lei nº 9.434, de 4 de fevereiro de 1997, para dispor sobre o registro da manifestação de vontade de
-        doar tecidos, órgãos e partes do corpo humano, sua…
-      situacao: Aguardando despacho
-      orgao: SF
-      data: '2026-12-16'
-      apresentada: '2026-12-16'
-      norma: null
-      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177052
+      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177212
     relatorias: 9
     relatorias_projetos: 9
     relatorias_por_colegiado:
@@ -45632,15 +45636,15 @@ people:
   br-p-sf-5386:
     house: senado
     window: ano
-    apresentadas: 128
+    apresentadas: 130
     como_primeiro_autor: 20
     projetos: 11
-    requerimentos: 115
+    requerimentos: 117
     emendas: 0
     outros: 2
     pareceres_como_relator: null
     por_tipo:
-      RQS: 107
+      RQS: 109
       REQ: 7
       PL: 5
       PEC: 4
@@ -45710,8 +45714,8 @@ people:
       apresentada: '2026-11-04'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176199
-    relatorias: 47
-    relatorias_projetos: 46
+    relatorias: 50
+    relatorias_projetos: 49
     relatorias_por_colegiado:
       CDH: 14
       CE: 8
@@ -45797,11 +45801,11 @@ people:
       apresentada: '2026-09-02'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/175716
-    relatorias: 17
-    relatorias_projetos: 17
+    relatorias: 19
+    relatorias_projetos: 19
     relatorias_por_colegiado:
       CDH: 10
-      CSP: 4
+      CSP: 6
       CAS: 1
       CMMPV 1343/2026: 1
     virou_norma: 1
@@ -46066,15 +46070,15 @@ people:
   br-p-sf-5718:
     house: senado
     window: ano
-    apresentadas: 150
+    apresentadas: 153
     como_primeiro_autor: 21
     projetos: 14
-    requerimentos: 134
+    requerimentos: 137
     emendas: 0
     outros: 2
     pareceres_como_relator: null
     por_tipo:
-      RQS: 121
+      RQS: 124
       REQ: 11
       PL: 8
       PEC: 5
@@ -46114,9 +46118,9 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.431, de 4 de abril de 2017, que estabelece o sistema de garantia de direitos da criança e
         do adolescente vítima ou testemunha de violência,…
-      situacao: Aguardando designação do relator
+      situacao: Matéria com a relatoria
       orgao: SF
-      data: '2026-12-09'
+      data: '2026-12-21'
       apresentada: '2026-11-06'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176233
@@ -46326,15 +46330,15 @@ people:
   br-p-sf-5936:
     house: senado
     window: ano
-    apresentadas: 121
+    apresentadas: 123
     como_primeiro_autor: 37
     projetos: 16
-    requerimentos: 103
+    requerimentos: 105
     emendas: 0
     outros: 2
     pareceres_como_relator: null
     por_tipo:
-      RQS: 66
+      RQS: 68
       REQ: 32
       PEC: 10
       R.S: 5
@@ -46405,13 +46409,13 @@ people:
       apresentada: '2026-11-11'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176304
-    relatorias: 27
-    relatorias_projetos: 26
+    relatorias: 33
+    relatorias_projetos: 32
     relatorias_por_colegiado:
       CCT: 17
+      CSP: 6
       CEsp: 4
       CCJ: 3
-      CMO: 3
     virou_norma: 2
   br-p-sf-5976:
     house: senado
@@ -46588,11 +46592,11 @@ people:
       apresentada: '2026-11-11'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176304
-    relatorias: 16
-    relatorias_projetos: 16
+    relatorias: 19
+    relatorias_projetos: 19
     relatorias_por_colegiado:
-      CDH: 10
-      CSP: 4
+      CDH: 9
+      CSP: 8
       CCJ: 2
     virou_norma: 1
   br-p-sf-5422:
@@ -46760,9 +46764,10 @@ people:
       apresentada: '2026-09-18'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/175817
-    relatorias: 2
-    relatorias_projetos: 2
+    relatorias: 4
+    relatorias_projetos: 4
     relatorias_por_colegiado:
+      CSP: 2
       CAS: 1
       CDR: 1
     virou_norma: 1
@@ -46847,13 +46852,13 @@ people:
       apresentada: '2026-11-04'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176190
-    relatorias: 49
-    relatorias_projetos: 48
+    relatorias: 50
+    relatorias_projetos: 49
     relatorias_por_colegiado:
       CCT: 31
       CCJ: 4
+      PLEN: 4
       CI: 3
-      CMA: 3
     virou_norma: 2
   br-p-sf-5953:
     house: senado
@@ -47030,15 +47035,15 @@ people:
   br-p-sf-5411:
     house: senado
     window: ano
-    apresentadas: 118
+    apresentadas: 119
     como_primeiro_autor: 18
     projetos: 9
-    requerimentos: 108
+    requerimentos: 109
     emendas: 0
     outros: 1
     pareceres_como_relator: null
     por_tipo:
-      RQS: 92
+      RQS: 93
       REQ: 13
       PEC: 4
       PDL: 3
@@ -47117,15 +47122,15 @@ people:
   br-p-sf-5736:
     house: senado
     window: ano
-    apresentadas: 66
+    apresentadas: 67
     como_primeiro_autor: 14
     projetos: 17
-    requerimentos: 45
+    requerimentos: 46
     emendas: 0
     outros: 4
     pareceres_como_relator: null
     por_tipo:
-      RQS: 33
+      RQS: 34
       REQ: 10
       PEC: 9
       PL: 4
@@ -47290,20 +47295,20 @@ people:
       apresentada: '2026-11-11'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176304
-    relatorias: 77
-    relatorias_projetos: 69
+    relatorias: 78
+    relatorias_projetos: 70
     relatorias_por_colegiado:
       CCT: 25
       CCJ: 15
       CRE: 14
-      CSP: 12
+      CSP: 13
     virou_norma: 3
   br-p-sf-742:
     house: senado
     window: ano
-    apresentadas: 28
-    como_primeiro_autor: 11
-    projetos: 13
+    apresentadas: 29
+    como_primeiro_autor: 12
+    projetos: 14
     requerimentos: 15
     emendas: 0
     outros: 0
@@ -47313,9 +47318,22 @@ people:
       PL: 8
       PEC: 5
       REQ: 4
+      PRS: 1
       R.S: 1
     temas: []
     ultimas:
+    - id: 9169947
+      sigla: PRS
+      numero: 83
+      ano: 2026
+      ementa: Autoriza a contratação de operação de crédito externo, com a garantia da República Federativa do Brasil, no
+        valor de US$ 540.000.000,00 (quinhentos e quarenta…
+      situacao: Aprovada
+      orgao: PLEN
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      norma: null
+      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177204
     - id: 9151909
       sigla: PL
       numero: 6243
@@ -47363,18 +47381,6 @@ people:
       apresentada: '2026-11-03'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176179
-    - id: 9086137
-      sigla: PL
-      numero: 3770
-      ano: 2026
-      ementa: Altera a Lei nº 13.812, de 16 de março de 2019, para aperfeiçoar a Política Nacional de Busca de Pessoas Desaparecidas,
-        com o objetivo de ampliar as ações de p…
-      situacao: Aguardando designação do relator
-      orgao: SF
-      data: '2026-12-17'
-      apresentada: '2026-07-16'
-      norma: null
-      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/175210
     relatorias: 17
     relatorias_projetos: 9
     relatorias_por_colegiado:
@@ -47386,9 +47392,9 @@ people:
   br-p-sf-5672:
     house: senado
     window: ano
-    apresentadas: 53
-    como_primeiro_autor: 15
-    projetos: 16
+    apresentadas: 54
+    como_primeiro_autor: 16
+    projetos: 17
     requerimentos: 32
     emendas: 0
     outros: 5
@@ -47396,9 +47402,9 @@ people:
     por_tipo:
       RQS: 28
       PEC: 9
+      PL: 4
       REQ: 4
       INS: 3
-      PL: 3
       PDL: 2
       PET: 1
       PLP: 1
@@ -47418,6 +47424,18 @@ people:
       apresentada: '2026-12-21'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177191
+    - id: 9170364
+      sigla: PL
+      numero: 6584
+      ano: 2026
+      ementa: Institui a Política Nacional de Incentivo ao Armazenamento de Energia Elétrica (PNAEEL) e o Programa de Desenvolvimento
+        da Cadeia Produtiva de Armazenamento de…
+      situacao: Aguardando despacho
+      orgao: SF
+      data: '2026-12-21'
+      apresentada: '2026-12-21'
+      norma: null
+      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177215
     - id: 9165175
       sigla: PL
       numero: 6409
@@ -47453,18 +47471,6 @@ people:
       apresentada: '2026-12-02'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176687
-    - id: 9145055
-      sigla: PEC
-      numero: 25
-      ano: 2026
-      ementa: Acrescenta os arts. 134-A e 134-B à Constituição Federal, para criar o Conselho Nacional da Defensoria Pública
-        – CNDP e estabelecer suas competências.
-      situacao: Matéria com a relatoria
-      orgao: SF
-      data: '2026-12-14'
-      apresentada: '2026-12-02'
-      norma: null
-      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176719
     relatorias: 12
     relatorias_projetos: 12
     relatorias_por_colegiado:
@@ -47476,16 +47482,16 @@ people:
   br-p-sf-5982:
     house: senado
     window: ano
-    apresentadas: 77
-    como_primeiro_autor: 57
+    apresentadas: 78
+    como_primeiro_autor: 58
     projetos: 29
-    requerimentos: 44
+    requerimentos: 45
     emendas: 0
     outros: 4
     pareceres_como_relator: null
     por_tipo:
       RQS: 23
-      REQ: 20
+      REQ: 21
       PL: 19
       PEC: 6
       PLP: 3
@@ -47554,13 +47560,13 @@ people:
       apresentada: '2026-11-12'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176351
-    relatorias: 47
-    relatorias_projetos: 47
+    relatorias: 49
+    relatorias_projetos: 49
     relatorias_por_colegiado:
       CDH: 15
       CCT: 13
+      CSP: 7
       CAS: 6
-      CSP: 5
     virou_norma: 0
   br-p-sf-6008:
     house: senado
@@ -47986,13 +47992,13 @@ people:
       apresentada: '2026-05-28'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/174362
-    relatorias: 19
-    relatorias_projetos: 18
+    relatorias: 20
+    relatorias_projetos: 19
     relatorias_por_colegiado:
       CCT: 8
+      CSP: 3
       CAS: 2
       CCJ: 2
-      CSP: 2
     virou_norma: 1
   br-p-sf-5973:
     house: senado
@@ -48504,10 +48510,10 @@ people:
       apresentada: '2026-11-12'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176336
-    relatorias: 48
-    relatorias_projetos: 48
+    relatorias: 50
+    relatorias_projetos: 50
     relatorias_por_colegiado:
-      CSP: 12
+      CSP: 14
       CCT: 11
       CDH: 9
       CDR: 6
@@ -48515,15 +48521,15 @@ people:
   br-p-sf-4770:
     house: senado
     window: ano
-    apresentadas: 141
-    como_primeiro_autor: 64
+    apresentadas: 142
+    como_primeiro_autor: 65
     projetos: 33
-    requerimentos: 102
+    requerimentos: 103
     emendas: 0
     outros: 6
     pareceres_como_relator: null
     por_tipo:
-      RQS: 71
+      RQS: 72
       REQ: 28
       PL: 14
       PEC: 12
@@ -48951,12 +48957,13 @@ people:
       apresentada: '2026-11-04'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176190
-    relatorias: 12
-    relatorias_projetos: 10
+    relatorias: 13
+    relatorias_projetos: 11
     relatorias_por_colegiado:
       CCJ: 6
       PLEN: 5
       CAE: 1
+      CSP: 1
     virou_norma: 2
   br-p-sf-6338:
     house: senado
@@ -49022,9 +49029,9 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.431, de 4 de abril de 2017, que estabelece o sistema de garantia de direitos da criança e
         do adolescente vítima ou testemunha de violência,…
-      situacao: Aguardando designação do relator
+      situacao: Matéria com a relatoria
       orgao: SF
-      data: '2026-12-09'
+      data: '2026-12-21'
       apresentada: '2026-11-06'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176233
@@ -49737,24 +49744,24 @@ people:
       apresentada: '2026-06-16'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/174667
-    relatorias: 11
-    relatorias_projetos: 11
+    relatorias: 12
+    relatorias_projetos: 12
     relatorias_por_colegiado:
-      CSP: 8
+      CSP: 9
       CAS: 3
     virou_norma: 0
   br-p-sf-1173:
     house: senado
     window: ano
-    apresentadas: 110
+    apresentadas: 112
     como_primeiro_autor: 45
     projetos: 22
-    requerimentos: 82
+    requerimentos: 84
     emendas: 0
     outros: 6
     pareceres_como_relator: null
     por_tipo:
-      RQS: 62
+      RQS: 64
       REQ: 17
       PL: 9
       PEC: 8
@@ -50179,19 +50186,19 @@ people:
   br-p-sf-6335:
     house: senado
     window: ano
-    apresentadas: 423
-    como_primeiro_autor: 261
+    apresentadas: 434
+    como_primeiro_autor: 272
     projetos: 32
     requerimentos: 376
     emendas: 0
-    outros: 15
+    outros: 26
     pareceres_como_relator: null
     por_tipo:
       RQS: 200
       REQ: 173
+      INS: 21
       PL: 17
       PEC: 13
-      INS: 10
       R.S: 3
       PDL: 2
       PET: 2
@@ -50606,12 +50613,12 @@ people:
       apresentada: '2026-11-03'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176178
-    relatorias: 87
-    relatorias_projetos: 85
+    relatorias: 89
+    relatorias_projetos: 87
     relatorias_por_colegiado:
       CCT: 52
       CDH: 12
-      CSP: 6
+      CSP: 8
       CE: 5
     virou_norma: 2
   br-p-sf-6010:
@@ -51289,46 +51296,6 @@ people:
     relatorias_por_colegiado:
       CSP: 4
     virou_norma: 1
-  br-p-sf-5900:
-    house: senado
-    window: ano
-    apresentadas: 2
-    como_primeiro_autor: 0
-    projetos: 0
-    requerimentos: 2
-    emendas: 0
-    outros: 0
-    pareceres_como_relator: null
-    por_tipo:
-      R.S: 2
-    temas: []
-    ultimas:
-    - id: 9166682
-      sigla: R.S
-      numero: 13
-      ano: 2026
-      ementa: Recorre da decisão terminativa da Comissão de Assuntos Sociais sobre o Projeto de Lei nº 4.501, de 2020.
-      situacao: Aguardando despacho
-      orgao: PLEN
-      data: '2026-12-18'
-      apresentada: '2026-12-18'
-      norma: null
-      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177171
-    - id: 9162730
-      sigla: R.S
-      numero: 12
-      ano: 2026
-      ementa: Recorre da decisão terminativa da Comissão de Assuntos Sociais sobre o Projeto de Lei nº 4.501, de 2020.
-      situacao: Aguardando despacho
-      orgao: PLEN
-      data: '2026-12-16'
-      apresentada: '2026-12-16'
-      norma: null
-      url: https://www25.senado.leg.br/web/atividade/materias/-/materia/177127
-    relatorias: 0
-    relatorias_projetos: 0
-    relatorias_por_colegiado: {}
-    virou_norma: 0
   br-p-sf-6369:
     house: senado
     window: ano
@@ -51377,9 +51344,9 @@ people:
       ano: 2026
       ementa: Altera a Lei nº 13.431, de 4 de abril de 2017, que estabelece o sistema de garantia de direitos da criança e
         do adolescente vítima ou testemunha de violência,…
-      situacao: Aguardando designação do relator
+      situacao: Matéria com a relatoria
       orgao: SF
-      data: '2026-12-09'
+      data: '2026-12-21'
       apresentada: '2026-11-06'
       norma: null
       url: https://www25.senado.leg.br/web/atividade/materias/-/materia/176233

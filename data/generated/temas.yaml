@@ -1,5 +1,5 @@
 # GERADO por etl/temas.py. Não edite à mão.
-generated_at: '2026-12-21'
+generated_at: '2026-12-22'
 temas:
 - id: pec-da-blindagem
   name: PEC da Blindagem
@@ -16,7 +16,7 @@ temas:
     article: PEC_da_Blindagem
     url: https://pt.wikipedia.org/wiki/PEC_da_Blindagem
     weekly:
-      '2026-09-21': 642
+      '2026-09-21': 553
       '2026-09-28': 2635
       '2026-10-05': 3355
       '2026-10-12': 1155
@@ -29,8 +29,9 @@ temas:
       '2026-11-30': 94
       '2026-12-07': 96
       '2026-12-14': 104
-    total_90d: 11966
-    last7: 104
+      '2026-12-21': 10
+    total_90d: 11887
+    last7: 105
     peak_week: 3355
   processes:
   - casa: camara
@@ -55,7 +56,7 @@ temas:
     requested: PEC 3/2021 (senado)
   state: encerrado
   stalled_days: null
-  silence_after_peak: false
+  silence_after_peak: true
   silent_and_stalled: false
 - id: banco-master
   name: Caso Banco Master
@@ -66,7 +67,7 @@ temas:
   - cpi do master
   - vorcaro
   curated: cpmi-banco-master-2026
-  news_hits: 283
+  news_hits: 286
   news_weekly:
     '2026-09-14': 29
     '2026-09-21': 44
@@ -82,7 +83,20 @@ temas:
     '2026-11-30': 14
     '2026-12-07': 7
     '2026-12-14': 18
+    '2026-12-21': 3
   news_recent:
+  - id: 558e68c43d8c54f3
+    title: Motta diz que inquérito no caso Master comprovará correção de conduta
+    date: '2026-12-21'
+    publication: Agência Brasil
+  - id: 8e7544d7b5128999
+    title: Mendonça autoriza abertura de inquérito para investigar Hugo Motta, presidente da Câmara, no caso Master
+    date: '2026-12-21'
+    publication: g1 Política
+  - id: 5e7b0de0537eb22d
+    title: Mendonça autoriza PF a investigar ligações entre Hugo Motta e Daniel Vorcaro no caso Master
+    date: '2026-12-21'
+    publication: Estadão
   - id: dc79cecb76995625
     title: Leonardo Valverde, investigado como elo entre Ibaneis e Vorcaro, é preso em Brasília
     date: '2026-12-18'
@@ -91,23 +105,11 @@ temas:
     title: PF prende Leonardo Valverde por suspeita de atuar como intermediário entre Ibaneis e Vorcaro
     date: '2026-12-18'
     publication: Estadão
-  - id: a55cc1c1fbe130b9
-    title: Fachin pede manifestação da PGR sobre rito para decidir sobre investigação de ministros
-    date: '2026-12-17'
-    publication: g1 Política
-  - id: b3e866f28a285e22
-    title: Mensagens de ex-presidente do BRB e Vorcaro apontam envolvimento de Ibaneis em transações com o Master
-    date: '2026-12-16'
-    publication: g1 Política
-  - id: eaa4add424e29b57
-    title: Ibaneis interferiu no BRB e recebeu repasses em espécie, diz PF
-    date: '2026-12-16'
-    publication: Poder360
   wikipedia:
     article: Banco_Master
     url: https://pt.wikipedia.org/wiki/Banco_Master
     weekly:
-      '2026-09-21': 4801
+      '2026-09-21': 3832
       '2026-09-28': 5249
       '2026-10-05': 5777
       '2026-10-12': 5010
@@ -120,8 +122,9 @@ temas:
       '2026-11-30': 564
       '2026-12-07': 420
       '2026-12-14': 458
-    total_90d: 35698
-    last7: 458
+      '2026-12-21': 63
+    total_90d: 34792
+    last7: 465
     peak_week: 5777
   processes:
   - casa: camara
@@ -136,7 +139,7 @@ temas:
     url: https://www.camara.leg.br/proposicoesWeb/fichadetramitacao?idProposicao=2600034
     requested: RCP 1/2026 (camara)
   state: parado
-  stalled_days: 154
+  stalled_days: 155
   silence_after_peak: false
   silent_and_stalled: false
 - id: escala-6x1
@@ -148,7 +151,7 @@ temas:
   - fim da escala
   - jornada 6x1
   curated: null
-  news_hits: 203
+  news_hits: 204
   news_weekly:
     '2026-09-14': 3
     '2026-09-28': 3
@@ -163,7 +166,12 @@ temas:
     '2026-11-30': 9
     '2026-12-07': 2
     '2026-12-14': 7
+    '2026-12-21': 1
   news_recent:
+  - id: dba20dd48cf03708
+    title: 'Vídeo: Senado aprovou 30 propostas prioritárias para o Executivo, diz líder do governo'
+    date: '2026-12-22'
+    publication: Agência Senado
   - id: 73c95dfde15f7cd7
     title: Fim da escala 6x1 afeta quem trabalha de segunda a sexta; entenda
     date: '2026-12-16'
@@ -180,15 +188,11 @@ temas:
     title: Governo lança plataforma para orientar empresas e trabalhadores sobre transição da 6x1 para 5x2
     date: '2026-12-16'
     publication: g1 Política
-  - id: 97f10ade717d6b37
-    title: Ministério do Trabalho diz que 46% das convenções e acordos coletivos estão incompatíveis com fim da escala 6x1
-    date: '2026-12-16'
-    publication: g1 Política
   wikipedia:
     article: PEC_do_Fim_da_Escala_6x1
     url: https://pt.wikipedia.org/wiki/PEC_do_Fim_da_Escala_6x1
     weekly:
-      '2026-09-21': 1045
+      '2026-09-21': 919
       '2026-09-28': 1916
       '2026-10-05': 3251
       '2026-10-12': 10854
@@ -201,8 +205,9 @@ temas:
       '2026-11-30': 55
       '2026-12-07': 28
       '2026-12-14': 68
-    total_90d: 20338
-    last7: 68
+      '2026-12-21': 9
+    total_90d: 20221
+    last7: 71
     peak_week: 10854
   processes:
   - casa: camara
@@ -253,7 +258,7 @@ temas:
     article: Imposto_de_Renda_de_Pessoa_Física
     url: https://pt.wikipedia.org/wiki/Imposto_de_Renda_de_Pessoa_Física
     weekly:
-      '2026-09-21': 15
+      '2026-09-21': 11
       '2026-09-28': 25
       '2026-10-05': 28
       '2026-10-12': 20
@@ -266,8 +271,9 @@ temas:
       '2026-11-30': 27
       '2026-12-07': 43
       '2026-12-14': 26
-    total_90d: 574
-    last7: 26
+      '2026-12-21': 8
+    total_90d: 578
+    last7: 29
     peak_week: 175
   processes:
   - casa: camara
@@ -305,7 +311,7 @@ temas:
   - pl da dosimetria
   - pl da anistia
   curated: null
-  news_hits: 71
+  news_hits: 75
   news_weekly:
     '2026-09-14': 1
     '2026-09-28': 1
@@ -320,27 +326,27 @@ temas:
     '2026-11-30': 15
     '2026-12-07': 1
     '2026-12-14': 16
-    '2026-12-21': 2
+    '2026-12-21': 6
   news_recent:
+  - id: 3dfc33825b05a1d7
+    title: Moraes reduz pena de mais 50 condenados por tentativa de golpe
+    date: '2026-12-22'
+    publication: Agência Brasil
+  - id: 8bfc1bf5e15fea08
+    title: 'Áudio: Senado Cultural mantém programação no período da posse presidencial'
+    date: '2026-12-22'
+    publication: Agência Senado
+  - id: ae6db68aab4ed9de
+    title: '''Guerra de liminares'': apesar de vista de Mendonça, ministros podem votar em julgamento até 8 de janeiro'
+    date: '2026-12-22'
+    publication: g1 Política
+  - id: 8b668ccb5f30d00b
+    title: Fux vota contra proposta de Gilmar Mendes para restringir decisões individuais no STF
+    date: '2026-12-22'
+    publication: g1 Política
   - id: 44aeb393ead58e6d
     title: Gilmar Mendes vota para proibir que ministros suspendam decisões de colegas no STF
     date: '2026-12-21'
-    publication: g1 Política
-  - id: df08d5935ff9ad8b
-    title: 'Dosimetria: Moraes assinou redução de pena de 134 condenados por atos golpistas'
-    date: '2026-12-21'
-    publication: g1 Política
-  - id: 969246fed3628605
-    title: 'Lei da Dosimetria: Moraes assina redução de pena de mais 40 condenados por atos golpistas'
-    date: '2026-12-19'
-    publication: g1 Política
-  - id: 5f10a89edc2a532b
-    title: Moraes aplica a Lei da Dosimetria para mais 40 condenados por atos golpistas
-    date: '2026-12-19'
-    publication: Estadão
-  - id: 6b3efaed4cc1256c
-    title: 'Dosimetria: Moraes reduz pena de prisão de ''Débora do Batom'' para 9 anos e seis meses'
-    date: '2026-12-18'
     publication: g1 Política
   wikipedia:
     article: Ataques_de_8_de_janeiro_de_2023
@@ -359,6 +365,7 @@ temas:
       '2026-11-30': 0
       '2026-12-07': 0
       '2026-12-14': 0
+      '2026-12-21': 0
     total_90d: 22
     last7: 0
     peak_week: 7
@@ -385,7 +392,7 @@ temas:
     url: https://www25.senado.leg.br/web/atividade/materias/-/materia/172003
     requested: PL 2162/2023 (senado)
   state: parado
-  stalled_days: 227
+  stalled_days: 228
   silence_after_peak: false
   silent_and_stalled: false
 - id: diesel-mp-1344
@@ -476,7 +483,7 @@ temas:
     url: https://www.congressonacional.leg.br/materias/vetos/-/veto/detalhe/15729
     requested: VET 14/2023 (congresso)
   state: prazo_vencido
-  stalled_days: 1286
+  stalled_days: 1287
   silence_after_peak: null
   silent_and_stalled: false
 - id: precatorios
@@ -525,7 +532,7 @@ temas:
     article: Precatório
     url: https://pt.wikipedia.org/wiki/Precatório
     weekly:
-      '2026-09-21': 75
+      '2026-09-21': 68
       '2026-09-28': 102
       '2026-10-05': 56
       '2026-10-12': 90
@@ -538,7 +545,8 @@ temas:
       '2026-11-30': 19
       '2026-12-07': 17
       '2026-12-14': 20
-    total_90d: 633
+      '2026-12-21': 1
+    total_90d: 627
     last7: 20
     peak_week: 102
   processes:
@@ -576,7 +584,7 @@ temas:
   - orcamento secreto
   - emendas de comissao
   curated: null
-  news_hits: 51
+  news_hits: 52
   news_weekly:
     '2026-09-14': 3
     '2026-09-21': 2
@@ -590,7 +598,12 @@ temas:
     '2026-11-30': 4
     '2026-12-07': 15
     '2026-12-14': 12
+    '2026-12-21': 1
   news_recent:
+  - id: 6a3521d2204e57db
+    title: Em pronunciamento, Zequinha Marinho se despede do Senado
+    date: '2026-12-22'
+    publication: Agência Senado
   - id: 458b0a08cfe91b7c
     title: '''É quase um assalto'', diz Lula sobre o valor de emendas parlamentares do Orçamento de 2027'
     date: '2026-12-19'
@@ -607,15 +620,11 @@ temas:
     title: Congresso aprova orçamento de 2027 com recorde de R$ 68,7 bilhões em emendas e recursos sob influência de parlamentares
     date: '2026-12-18'
     publication: g1 Política
-  - id: 8568ea5ec957078a
-    title: Congresso aprova Orçamento enquanto Lula divide poder na Esplanada para conquistar apoios
-    date: '2026-12-18'
-    publication: JOTA
   wikipedia:
     article: Orçamento_secreto
     url: https://pt.wikipedia.org/wiki/Orçamento_secreto
     weekly:
-      '2026-09-21': 153
+      '2026-09-21': 137
       '2026-09-28': 360
       '2026-10-05': 1022
       '2026-10-12': 752
@@ -628,8 +637,9 @@ temas:
       '2026-11-30': 111
       '2026-12-07': 160
       '2026-12-14': 133
-    total_90d: 5307
-    last7: 133
+      '2026-12-21': 28
+    total_90d: 5319
+    last7: 145
     peak_week: 1022
   processes:
   - casa: camara

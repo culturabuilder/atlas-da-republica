@@ -1,17 +1,17 @@
 # GERADO por etl/segundo_escalao.py. Não edite à mão.
 generated_from: SIORG estrutura completa + páginas Quem é quem (gov.br) + DOU (data/generated/dou.json)
-generated_at: '2026-12-15'
-siorg_versao: '2026-12-15'
+generated_at: '2026-12-22'
+siorg_versao: '2026-12-22'
 resumo:
   ministerios_cobertos: 36
   orgaos_sem_secretaria:
   - br-presidencia-da-republica
   secretarias: 192
   com_ocupante:
-    oficial: 172
-    dou: 5
-    mantido: 2
-    nao_localizado: 1
+    oficial: 148
+    dou: 15
+    mantido: 15
+    nao_localizado: 2
   sem_ocupante: 12
   mediana_secretarias_por_ministerio: 5.0
   por_ministerio:
@@ -53,11 +53,21 @@ resumo:
     br-secretaria-de-relacoes-institucionais: 4
     br-secretaria-geral-da-presidencia: 5
   paginas_nao_lidas:
+  - orgao: br-ministerio-da-educacao
+    motivo: 'composicao/quem-e-quem: http 404; acesso-a-informacao/institucional/quem-e-quem: erro URLError; composicao: erro
+      URLError'
   - orgao: br-ministerio-da-pesca-e-aquicultura
-    motivo: 'composicao/quem-e-quem: http 404; acesso-a-informacao/institucional/quem-e-quem: http 404; composicao: http 401'
+    motivo: 'composicao/quem-e-quem: erro URLError; acesso-a-informacao/institucional/quem-e-quem: erro URLError; composicao:
+      http 401'
+  - orgao: br-ministerio-de-portos-e-aeroportos
+    motivo: 'acesso-a-informacao/institucional/quem-e-quem: http 401; acesso-a-informacao/institucional/quem-e-quem/quem-e-quem:
+      http 401'
   - orgao: br-ministerio-do-empreendedorismo
-    motivo: 'composicao/quem-e-quem: http 404; acesso-a-informacao/institucional/quem-e-quem: http 404; institucional/quem-e-quem:
-      http 404'
+    motivo: 'composicao/quem-e-quem: erro URLError; acesso-a-informacao/institucional/quem-e-quem: erro URLError; composicao:
+      erro URLError'
+  - orgao: br-secretaria-de-relacoes-institucionais
+    motivo: 'composicao/quem-e-quem: erro URLError; acesso-a-informacao/institucional/quem-e-quem: login; composicao: erro
+      URLError'
   ja_no_grafo:
   - unidade: Secretaria Especial da Receita Federal do Brasil
     orgao: br-ministerio-da-fazenda
@@ -65,7 +75,7 @@ resumo:
   - unidade: Secretaria do Tesouro Nacional
     orgao: br-ministerio-da-fazenda
     no_existente: br-secretaria-do-tesouro-nacional
-  duracao_s: 665
+  duracao_s: 3210
 nodes:
 - id: br-secretaria-executiva-cgu
   type: department
@@ -264,7 +274,7 @@ nodes:
     políticas, de diretrizes, de objetivos e de metas, no âmbito das competências do Ministério…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/3234
-  official_url: https://www.gov.br/mcti/pt-br/composicao/sexec_c/quem-e-quem
+  official_url: https://www.gov.br/mcti/pt-br/composicao
   verified: false
 - id: br-secretaria-de-ciencia-e-tecnologia-para-transformacao-digital
   type: department
@@ -301,7 +311,7 @@ nodes:
     saberes e ciências e as múltiplas formas de conhecimento…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/308675
-  official_url: https://www.gov.br/mcti/pt-br/composicao/sexec_c/quem-e-quem
+  official_url: https://www.gov.br/mcti/pt-br/composicao
   verified: false
 - id: br-secretaria-de-desenvolvimento-tecnologico-e-inovacao
   type: department
@@ -319,7 +329,7 @@ nodes:
     II - propor, articular e coordenar a criação de programas nacionais de desenvolvimento tecnológico e inovação…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/308689
-  official_url: https://www.gov.br/mcti/pt-br/composicao/sexec_c/quem-e-quem
+  official_url: https://www.gov.br/mcti/pt-br/composicao
   verified: false
 - id: br-secretaria-de-politicas-e-programas-estrategicos
   type: department
@@ -542,7 +552,7 @@ nodes:
     competência do Ministério…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/3243
-  official_url: https://www.gov.br/mec/pt-br/composicao
+  official_url: https://www.gov.br/mec/
   verified: false
 - id: br-secretaria-de-articulacao-intersetorial-e-com-os-sistemas-de-ensino
   type: department
@@ -559,7 +569,7 @@ nodes:
     de ações para a instituição do Sistema Nacional de Educação e a elaboração do PNE a cada dez anos…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/309840
-  official_url: https://www.gov.br/mec/pt-br/composicao
+  official_url: https://www.gov.br/mec/
   verified: false
 - id: br-secretaria-de-educacao-basica
   type: department
@@ -578,7 +588,7 @@ nodes:
     ações propostas…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/1975
-  official_url: https://www.gov.br/mec/pt-br/composicao
+  official_url: https://www.gov.br/mec/
   verified: false
 - id: br-secretaria-de-educacao-continuada-alfabetizacao-de-jovens-e-adultos-diversidade-e-inclusao
   type: department
@@ -597,7 +607,7 @@ nodes:
     educação ambiental e a educação especial…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/309843
-  official_url: https://www.gov.br/mec/pt-br/composicao
+  official_url: https://www.gov.br/mec/
   verified: false
 - id: br-secretaria-de-educacao-profissional-e-tecnologica
   type: department
@@ -615,7 +625,7 @@ nodes:
     com entidades públicas e privadas…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/1977
-  official_url: https://www.gov.br/mec/pt-br/composicao
+  official_url: https://www.gov.br/mec/
   verified: false
 - id: br-secretaria-de-educacao-superior
   type: department
@@ -633,7 +643,7 @@ nodes:
     Plano Nacional de Educação ¿ PNE…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/766
-  official_url: https://www.gov.br/mec/pt-br/composicao
+  official_url: https://www.gov.br/mec/
   verified: false
 - id: br-secretaria-de-gestao-da-informacao-inovacao-e-avaliacao-de-politicas-educacionais
   type: department
@@ -651,7 +661,7 @@ nodes:
     e de planejamento estratégico institucional…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/329443
-  official_url: https://www.gov.br/mec/pt-br/composicao
+  official_url: https://www.gov.br/mec/
   verified: false
 - id: br-secretaria-de-regulacao-e-supervisao-da-educacao-superior
   type: department
@@ -670,7 +680,7 @@ nodes:
     modalidades presencial e a distância…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/115734
-  official_url: https://www.gov.br/mec/pt-br/composicao
+  official_url: https://www.gov.br/mec/
   verified: false
 - id: br-secretaria-executiva-fazenda
   type: department
@@ -979,7 +989,7 @@ nodes:
     e as averbações junto aos cartórios competentes…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/1986
-  official_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-do-patrimonio-da-uniao-spu
+  official_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-extraordinaria-para-a-transformacao-do-estado-sete
   verified: false
 - id: br-secretaria-executiva-igualdade-racial
   type: department
@@ -1820,7 +1830,7 @@ nodes:
     relacionadas aos: a) Sistema de Administração dos Recursos de Tecnologia da Informação - Sisp…'
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/308885
-  official_url: https://www.gov.br/portos-e-aeroportos/pt-br/composicao/secretaria-executiva-subsecretaria-de-gestao-e-administracao/thairyine-oliveira
+  official_url: https://www.gov.br/portos-e-aeroportos/
   verified: false
 - id: br-secretaria-nacional-de-aviacao-civil
   type: department
@@ -1838,7 +1848,7 @@ nodes:
     aviação civil, e as ações governamentais a ela relacionadas e, no que couber, com o Ministério da Defesa…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/115257
-  official_url: https://www.gov.br/portos-e-aeroportos/pt-br/composicao/secretaria-nacional-de-aviacao-civil/daniel-ramos-longo
+  official_url: https://www.gov.br/portos-e-aeroportos/
   verified: false
 - id: br-secretaria-nacional-de-hidrovias-e-navegacao
   type: department
@@ -1855,7 +1865,7 @@ nodes:
     infraestrutura hidroviária, às instalações portuárias públicas de pequeno porte e ao setor de navegação marítima e interior…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/398629
-  official_url: https://www.gov.br/portos-e-aeroportos/pt-br/composicao/secretaria-nacional-de-hidrovias-e-navegacao/otto-luiz-burlier-da-silveira-filho
+  official_url: https://www.gov.br/portos-e-aeroportos/
   verified: false
 - id: br-secretaria-nacional-de-portos
   type: department
@@ -1873,7 +1883,7 @@ nodes:
     no âmbito do setor portuário…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/92748
-  official_url: https://www.gov.br/portos-e-aeroportos/pt-br/composicao/secretaria-nacional-de-portos/alex-sandro-de-avila
+  official_url: https://www.gov.br/portos-e-aeroportos/
   verified: false
 - id: br-secretaria-executiva-desenvolvimento-agrario
   type: department
@@ -1947,7 +1957,7 @@ nodes:
     Técnica de Destinação e Regularização Fundiária de Terras Públicas Federais Rurais…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/313175
-  official_url: https://www.gov.br/mda/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-de-governanca-fundiaria-desenvolvimento-territorial-e-socioambiental
+  official_url: https://www.gov.br/mda/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-executiva
   verified: false
 - id: br-secretaria-de-territorios-e-sistemas-produtivos-quilombolas-e-tradicionais
   type: department
@@ -2496,7 +2506,7 @@ nodes:
     aos setores público, empresarial e da sociedade civil…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/308979
-  official_url: https://www.gov.br/mma/pt-br/composicao/sbc/quem-e-quem
+  official_url: https://www.gov.br/mma/pt-br/composicao/secex/quem-e-quem
   verified: false
 - id: br-secretaria-nacional-de-meio-ambiente-urbano-recursos-hidricos-e-qualidade-ambiental
   type: department
@@ -2533,7 +2543,7 @@ nodes:
     Setoriais de Mitigação à Mudança do Clima; e c) os Planos Setoriais de Adaptação à Mudança do Clima…'
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/267391
-  official_url: https://www.gov.br/mma/pt-br/composicao/smc/quem-e-quem
+  official_url: https://www.gov.br/mma/pt-br/composicao/secex/quem-e-quem
   verified: false
 - id: br-secretaria-nacional-de-povos-e-comunidades-tradicionais-e-desenvolvimento-rural-sustentavel
   type: department
@@ -2552,7 +2562,7 @@ nodes:
     de base agroecológica e a agrobiodiversidade…'
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/308981
-  official_url: https://www.gov.br/mma/pt-br/composicao/snpct/quem-e-quem
+  official_url: https://www.gov.br/mma/pt-br/composicao/secex/quem-e-quem
   verified: false
 - id: br-secretaria-executiva-planejamento
   type: department
@@ -3162,7 +3172,7 @@ nodes:
     II - estimular a integração das ações de planejamento dos órgãos setoriais de infraestrutura…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/216627
-  official_url: https://www.gov.br/casacivil/pt-br/composicao/secretaria-especial-para-o-programa-de-parcerias-e-investimentos/quem-e-quem-1
+  official_url: https://www.gov.br/casacivil/pt-br/composicao/secretaria-executiva/quem-e-quem-1
   verified: false
 - id: br-secretaria-especial-para-assuntos-juridicos
   type: department
@@ -3181,7 +3191,7 @@ nodes:
     da União…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/3154
-  official_url: https://www.gov.br/casacivil/pt-br/composicao/secretaria-especial-para-assunto-juridicos/quem-e-quem
+  official_url: https://www.gov.br/casacivil/pt-br/composicao/secretaria-executiva/quem-e-quem-1
   verified: false
 - id: br-secretaria-de-articulacao-e-monitoramento
   type: department
@@ -3439,7 +3449,7 @@ nodes:
     Relações Institucionais…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/89763
-  official_url: https://www.gov.br/sri/pt-br/composicao/secretaria-executiva/quem-e-quem
+  official_url: https://www.gov.br/secretariadegoverno/
   verified: false
 - id: br-secretaria-especial-de-acompanhamento-governamental
   type: department
@@ -3456,7 +3466,7 @@ nodes:
     relacionamento com o Congresso Nacional e com os partidos políticos…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/118480
-  official_url: https://www.gov.br/sri/pt-br/composicao/secretaria-especial-de-articulacao-social/quem-e-quem
+  official_url: https://www.gov.br/secretariadegoverno/
   verified: false
 - id: br-secretaria-especial-de-assuntos-federativos
   type: department
@@ -3474,7 +3484,7 @@ nodes:
     das ações federais no âmbito dos entes federativos…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/209853
-  official_url: https://www.gov.br/sri/pt-br/composicao/secretaria-especial-de-assuntos-federativos/quem-e-quem
+  official_url: https://www.gov.br/secretariadegoverno/
   verified: false
 - id: br-secretaria-especial-de-assuntos-parlamentares
   type: department
@@ -3492,7 +3502,7 @@ nodes:
     federal com o Congresso Nacional e com os partidos políticos…
   cite: Lei 14.600/2023; decreto de estrutura do ministério
   cite_url: https://estruturaorganizacional.dados.gov.br/id/unidade-organizacional/209852
-  official_url: https://www.gov.br/sri/pt-br/composicao/secretaria-especial-de-assuntos-parlamentares/quem-e-quem
+  official_url: https://www.gov.br/secretariadegoverno/
   verified: false
 - id: br-secretaria-executiva-sg
   type: department
@@ -3607,7 +3617,7 @@ positions:
     acting: false
     source: dou
     source_url: https://www.in.gov.br/web/dou/-/decretos-de-26-de-marco-de-2024-550393057
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: ato de nomeação no DOU em 2024-03-27
 - id: br-secretaria-federal-de-controle-interno-secretario
@@ -3629,7 +3639,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-federal-de-controle-interno
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Federal de Controle Interno - Currículo'
 - id: br-secretaria-nacional-de-transparencia-e-acesso-a-informacao-secretario
@@ -3651,7 +3661,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-nacional-de-transparencia-e-acesso-a-informacao
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional de Transparência e Acesso à Informação - Currículo'
 - id: br-secretaria-de-integridade-privada-secretario
@@ -3673,7 +3683,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cgu/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-de-integridade-privada
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Integridade Privada - Currículo'
 - id: br-secretaria-de-integridade-publica-secretario
@@ -3706,7 +3716,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/agricultura/pt-br/acesso-a-informacao/institucional/quem-e-quem-novo/se/secretaria-executiva-staff
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo'
 - id: br-secretaria-de-comercio-e-relacoes-internacionais-secretario
@@ -3728,7 +3738,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/agricultura/pt-br/acesso-a-informacao/institucional/quem-e-quem-novo/scri/staff-e-gabinete
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-de-defesa-agropecuaria-secretario
@@ -3750,7 +3760,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/agricultura/pt-br/acesso-a-informacao/institucional/quem-e-quem-novo/sda/secretaria-de-defesa-agropecuaria-staff-e-gabinete-1
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-de-desenvolvimento-rural-secretario
@@ -3772,7 +3782,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/agricultura/pt-br/acesso-a-informacao/institucional/quem-e-quem-novo/sdr/staff-e-gabinete
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-de-politica-agricola-secretario
@@ -3794,7 +3804,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/agricultura/pt-br/acesso-a-informacao/institucional/quem-e-quem-novo/spa/staff-e-gabinete
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-executiva-ciencia-e-tecnologia-secretario
@@ -3818,7 +3828,8 @@ positions:
     source_url: https://www.gov.br/mcti/pt-br/composicao/sexec_c/quem-e-quem
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário Executivo'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretário Executivo'
 - id: br-secretaria-de-ciencia-e-tecnologia-para-transformacao-digital-secretario
   type: dept_head
   head_of: br-secretaria-de-ciencia-e-tecnologia-para-transformacao-digital
@@ -3838,7 +3849,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mcti/pt-br/composicao/setad_c/quem-e-quem/quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Ciência e Tecnologia para Transformação Digital'
 - id: br-secretaria-de-ciencia-e-tecnologia-para-o-desenvolvimento-social-secretario
@@ -3884,7 +3895,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mcti/pt-br/composicao
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária de Políticas e Programas Estratégicos'
 - id: br-secretaria-executiva-cultura-secretario
@@ -3905,7 +3916,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cultura/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO EXECUTIVO'
 - id: br-secretaria-de-articulacao-federativa-e-comites-de-cultura-secretario
@@ -3927,7 +3938,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cultura/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETARIA DE ARTICULAÇÃO FEDERATIVA E COMITÊS DE CULTURA'
 - id: br-secretaria-de-cidadania-e-diversidade-cultural-secretario
@@ -3949,7 +3960,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cultura/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETARIA DE CIDADANIA E DIVERSIDADE CULTURAL'
 - id: br-secretaria-de-direitos-autorais-e-intelectuais-secretario
@@ -3971,7 +3982,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cultura/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETARIA DE DIREITOS AUTORAIS E INTELECTUAIS'
 - id: br-secretaria-de-economia-criativa-secretario
@@ -3992,7 +4003,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cultura/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETARIA DE ECONOMIA CRIATIVA'
 - id: br-secretaria-de-fomento-e-incentivo-a-cultura-secretario
@@ -4014,7 +4025,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cultura/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETARIA DE FOMENTO E INCENTIVO À CULTURA'
 - id: br-secretaria-de-formacao-artistica-e-cultural-livro-e-leitura-secretario
@@ -4036,7 +4047,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cultura/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETARIA DE FORMAÇÃO ARTÍSTICA E CULTURAL, LIVRO E LEITURA'
 - id: br-secretaria-do-audiovisual-secretario
@@ -4057,7 +4068,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cultura/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETARIA DO AUDIOVISUAL'
 - id: br-secretaria-de-controle-interno-defesa-secretario
@@ -4078,7 +4089,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/defesa/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE CONTROLE INTERNO DO MINISTÉRIO DA DEFESA'
 - id: br-secretaria-geral-secretario
@@ -4099,7 +4110,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/defesa/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A)-GERAL'
 - id: br-secretaria-executiva-educacao-secretario
@@ -4113,16 +4124,16 @@ positions:
   description: Dirige a Secretaria-Executiva do Ministério da Educação, unidade de primeiro nível abaixo do ministro. Cargo
     comissionado de livre nomeação e exoneração, provido pelo Presidente da República por indicação do ministro.
   people:
-  - id: br-p-rodolfo-de-carvalho-cabral
-    name: Rodolfo de Carvalho Cabral
-    started_at: null
+  - id: br-p-leonardo-osvaldo-barchini-rosa
+    name: Leonardo Osvaldo Barchini Rosa
+    started_at: '2024-07-31'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/mec/pt-br/composicao
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/decreto-de-30-de-julho-de-2024-575320860
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo'
+    note: ato de nomeação no DOU em 2024-07-31
 - id: br-secretaria-de-articulacao-intersetorial-e-com-os-sistemas-de-ensino-secretario
   type: dept_head
   head_of: br-secretaria-de-articulacao-intersetorial-e-com-os-sistemas-de-ensino
@@ -4144,11 +4155,12 @@ positions:
     source_url: https://www.gov.br/mec/pt-br/composicao
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário de Articulação Intersetorial e com os Sistemas de Ensino'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretário de Articulação Intersetorial e com os Sistemas de Ensino'
 - id: br-secretaria-de-educacao-basica-secretario
   type: dept_head
   head_of: br-secretaria-de-educacao-basica
-  name: Secretária de Educação Básica do Ministério da Educação
+  name: Secretário de Educação Básica do Ministério da Educação
   nomeado_por: br-presidente-da-republica
   seats: 1
   cite: Lei 14.600/2023; Decreto 9.727/2019 (critérios para cargos em comissão)
@@ -4165,11 +4177,12 @@ positions:
     source_url: https://www.gov.br/mec/pt-br/composicao
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretária de Educação Básica'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretária de Educação Básica'
 - id: br-secretaria-de-educacao-continuada-alfabetizacao-de-jovens-e-adultos-diversidade-e-inclusao-secretario
   type: dept_head
   head_of: br-secretaria-de-educacao-continuada-alfabetizacao-de-jovens-e-adultos-diversidade-e-inclusao
-  name: Secretária de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão do Ministério da Educação
+  name: Secretário de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão do Ministério da Educação
   nomeado_por: br-presidente-da-republica
   seats: 1
   cite: Lei 14.600/2023; Decreto 9.727/2019 (critérios para cargos em comissão)
@@ -4187,8 +4200,8 @@ positions:
     source_url: https://www.gov.br/mec/pt-br/composicao
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretária de Educação Continuada, Alfabetização de Jovens e Adultos,
-      Diversidade e Inclusão'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretária de Educação Continuada, Alfabetização de Jovens e Adultos, Diversidade e Inclusão'
 - id: br-secretaria-de-educacao-profissional-e-tecnologica-secretario
   type: dept_head
   head_of: br-secretaria-de-educacao-profissional-e-tecnologica
@@ -4210,7 +4223,8 @@ positions:
     source_url: https://www.gov.br/mec/pt-br/composicao
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário de Educação Profissional e Tecnológica'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretário de Educação Profissional e Tecnológica'
 - id: br-secretaria-de-educacao-superior-secretario
   type: dept_head
   head_of: br-secretaria-de-educacao-superior
@@ -4231,7 +4245,8 @@ positions:
     source_url: https://www.gov.br/mec/pt-br/composicao
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário de Educação Superior'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretário de Educação Superior'
 - id: br-secretaria-de-gestao-da-informacao-inovacao-e-avaliacao-de-politicas-educacionais-secretario
   type: dept_head
   head_of: br-secretaria-de-gestao-da-informacao-inovacao-e-avaliacao-de-politicas-educacionais
@@ -4253,8 +4268,8 @@ positions:
     source_url: https://www.gov.br/mec/pt-br/composicao
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário de Gestão da Informação, Inovação e Avaliação de Políticas
-      Educacionais'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretário de Gestão da Informação, Inovação e Avaliação de Políticas Educacionais'
 - id: br-secretaria-de-regulacao-e-supervisao-da-educacao-superior-secretario
   type: dept_head
   head_of: br-secretaria-de-regulacao-e-supervisao-da-educacao-superior
@@ -4267,16 +4282,16 @@ positions:
     nível abaixo do ministro. Cargo comissionado de livre nomeação e exoneração, provido pelo Presidente da República por
     indicação do ministro.
   people:
-  - id: br-p-marta-wendel-abramo
-    name: Marta Wendel Abramo
-    started_at: null
+  - id: br-p-janaina-ferreira-ma
+    name: Janaina Ferreira ma
+    started_at: '2025-12-29'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/mec/pt-br/composicao
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portarias-de-26-de-dezembro-de-2025-678133868
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretária de Regulação e Supervisão da Educação Superior'
+    note: ato de nomeação no DOU em 2025-12-29
 - id: br-secretaria-executiva-fazenda-secretario
   type: dept_head
   head_of: br-secretaria-executiva-fazenda
@@ -4295,7 +4310,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/fazenda/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A)-EXECUTIVO(A)'
 - id: br-secretaria-especial-da-receita-federal-do-brasil-secretario
@@ -4317,7 +4332,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/fazenda/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) ESPECIAL DA RECEITA FEDERAL DO BRASIL'
 - id: br-secretaria-extraordinaria-do-mercado-de-carbono-secretario
@@ -4339,7 +4354,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/fazenda/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIA EXTRAORDINÁRIA DO MERCADO DE CARBONO'
 - id: br-secretaria-de-assuntos-internacionais-secretario
@@ -4360,7 +4375,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/fazenda/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE ASSUNTOS INTERNACIONAIS'
 - id: br-secretaria-de-politica-economica-secretario
@@ -4381,7 +4396,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/fazenda/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE POLÍTICA ECONÔMICA'
 - id: br-secretaria-de-premios-e-apostas-secretario
@@ -4402,7 +4417,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/fazenda/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE PRÊMIOS E APOSTAS'
 - id: br-secretaria-de-reformas-economicas-secretario
@@ -4423,7 +4438,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/fazenda/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE REFORMAS ECONÔMICAS'
 - id: br-secretaria-do-tesouro-nacional-sec-secretario
@@ -4444,7 +4459,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/fazenda/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DO TESOURO NACIONAL'
 - id: br-secretaria-executiva-gestao-secretario
@@ -4466,7 +4481,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/ministra-e-orgaos-de-assistencia-direta
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário(a)-Executivo(a)'
 - id: br-secretaria-extraordinaria-para-a-transformacao-do-estado-secretario
@@ -4488,7 +4503,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-extraordinaria-para-a-transformacao-do-estado-sete
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário(a) Extraordinário(a) para a Transformação do Estado'
 - id: br-secretaria-de-coordenacao-e-governanca-das-empresas-estatais-secretario
@@ -4510,7 +4525,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-de-coordenacao-e-governanca-das-empresas-estatais-sest
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário(a) de Coordenação e Governança das Empresas Estatais'
 - id: br-secretaria-de-gestao-de-pessoas-secretario
@@ -4532,7 +4547,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-de-gestao-de-pessoas-sgp
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário(a) de Gestão de Pessoas'
 - id: br-secretaria-de-gestao-e-inovacao-secretario
@@ -4554,7 +4569,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-de-gestao-e-inovacao-seges
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário(a) de Gestão e Inovação'
 - id: br-secretaria-de-governo-digital-secretario
@@ -4576,7 +4591,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-de-governo-digital-sgd
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário (a) de Governo Digital'
 - id: br-secretaria-de-relacoes-de-trabalho-secretario
@@ -4598,7 +4613,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-de-relacoes-de-trabalho-srt
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário(a) de Relações de Trabalho'
 - id: br-secretaria-de-servicos-compartilhados-secretario
@@ -4620,13 +4635,13 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-de-servicos-compartilhados-ssc
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária de Serviços Compartilhados'
 - id: br-secretaria-do-patrimonio-da-uniao-secretario
   type: dept_head
   head_of: br-secretaria-do-patrimonio-da-uniao
-  name: Secretária do Patrimônio da União do Ministério da Gestão e da Inovação em Serviços Públicos
+  name: Secretário do Patrimônio da União do Ministério da Gestão e da Inovação em Serviços Públicos
   nomeado_por: br-presidente-da-republica
   seats: 1
   cite: Lei 14.600/2023; Decreto 9.727/2019 (critérios para cargos em comissão)
@@ -4644,7 +4659,8 @@ positions:
     source_url: https://www.gov.br/gestao/pt-br/composicao/quem-e-quem/secretaria-do-patrimonio-da-uniao-spu
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário(a) do Patrimônio da União'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretário(a) do Patrimônio da União'
 - id: br-secretaria-executiva-igualdade-racial-secretario
   type: dept_head
   head_of: br-secretaria-executiva-igualdade-racial
@@ -4663,7 +4679,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/igualdaderacial/pt-br/composicao/conselho-nacional-de-promocao-da-igualdade-racial-1/melina-marques-de-lima
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIA EXECUTIVA'
 - id: br-secretaria-de-gestao-do-sistema-nacional-de-promocao-da-igualdade-racial-secretario
@@ -4710,7 +4726,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/igualdaderacial/pt-br/composicao/secretaria-de-politicas-de-acoes-afirmativas-e-combate-e-superacao-do-racismo/tiago-santana-da-conceicao
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO DE POLÍTICAS DE AÇÕES AFIRMATIVAS, COMBATE E SUPERAÇÃO
       DO RACISMO.'
@@ -4733,7 +4749,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdr/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo'
 - id: br-secretaria-nacional-de-fundos-e-instrumentos-financeiros-secretario
@@ -4755,7 +4771,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdr/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Fundos e Instrumentos Financeiros'
 - id: br-secretaria-nacional-de-politicas-de-desenvolvimento-regional-e-territorial-secretario
@@ -4778,7 +4794,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdr/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Políticas de Desenvolvimento Regional e Territorial
       – SDR'
@@ -4801,7 +4817,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdr/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Proteção e Defesa Civil'
 - id: br-secretaria-nacional-de-seguranca-hidrica-secretario
@@ -4823,7 +4839,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdr/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Segurança Hídrica'
 - id: br-secretaria-executiva-pesca-secretario
@@ -4844,7 +4860,7 @@ positions:
     acting: false
     source: dou
     source_url: https://www.in.gov.br/web/dou/-/decreto-de-23-de-abril-de-2026-701170171
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: ato de nomeação no DOU em 2026-04-24
 - id: br-secretaria-nacional-de-aquicultura-secretario
@@ -4866,7 +4882,7 @@ positions:
     acting: false
     source: dou
     source_url: https://www.in.gov.br/web/dou/-/portarias-de-25-de-abril-de-2025-626101605
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: ato de nomeação no DOU em 2025-04-28
 - id: br-secretaria-nacional-de-pesca-artesanal-secretario
@@ -4888,7 +4904,7 @@ positions:
     acting: false
     source: dou
     source_url: https://www.in.gov.br/web/dou/-/portarias-de-23-de-janeiro-de-2023-459688190
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: ato de nomeação no DOU em 2023-01-24
 - id: br-secretaria-nacional-de-pesca-industrial-amadora-e-esportiva-secretario
@@ -4912,7 +4928,7 @@ positions:
     source_url: https://www.gov.br/mpa/pt-br/acesso-a-informacao/institucional/quem-e-quem-3/secretaria-nacional-de-pesca-industrial-amadora-e-esportiva/gabinete
     checked_at: '2026-10-13'
     verified: false
-    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-15; página Quem é quem do órgão; cargo
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
       na página: Secretário'
 - id: br-secretaria-nacional-de-registro-monitoramento-e-pesquisa-da-pesca-e-aquicultura-secretario
   type: dept_head
@@ -4935,7 +4951,7 @@ positions:
     source_url: https://www.gov.br/mpa/pt-br/acesso-a-informacao/institucional/quem-e-quem-3/secretaria-nacional-de-registro-monitoramento-e-pesquisa-da-pesca-e-aquicultura/gabinete
     checked_at: '2026-10-13'
     verified: false
-    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-15; página Quem é quem do órgão; cargo
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
       na página: Secretária'
 - id: br-secretaria-executiva-previdencia-secretario
   type: dept_head
@@ -4955,7 +4971,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/previdencia/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo'
 - id: br-secretaria-de-regime-geral-de-previdencia-social-secretario
@@ -4977,7 +4993,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/previdencia/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Regime Geral de Previdência Social'
 - id: br-secretaria-de-regime-proprio-e-complementar-secretario
@@ -4999,7 +5015,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/previdencia/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Regime Próprio e Complementar'
 - id: br-secretaria-executiva-saude-secretario
@@ -5020,7 +5036,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/saude/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A)-EXECUTIVO(A)'
 - id: br-secretaria-de-atencao-especializada-a-saude-secretario
@@ -5042,7 +5058,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/saude/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE ATENÇÃO ESPECIALIZADA À SAÚDE'
 - id: br-secretaria-de-atencao-primaria-a-saude-secretario
@@ -5063,7 +5079,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/saude/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE ATENÇÃO PRIMÁRIA À SAÚDE'
 - id: br-secretaria-de-ciencia-tecnologia-e-inovacao-em-saude-secretario
@@ -5085,7 +5101,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/saude/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE CIÊNCIA, TECNOLOGIA E INOVAÇÃO EM SAÚDE'
 - id: br-secretaria-de-gestao-do-trabalho-e-da-educacao-na-saude-secretario
@@ -5107,7 +5123,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/saude/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE GESTÃO DO TRABALHO E DA EDUCAÇÃO NA SAÚDE'
 - id: br-secretaria-de-informacao-e-saude-digital-secretario
@@ -5129,7 +5145,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/saude/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIA DE INFORMAÇÃO E SAÚDE DIGITAL'
 - id: br-secretaria-de-saude-indigena-secretario
@@ -5150,7 +5166,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/saude/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE SAÚDE INDÍGENA'
 - id: br-secretaria-de-vigilancia-em-saude-e-ambiente-secretario
@@ -5172,7 +5188,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/saude/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE VIGILÂNCIA EM SAÚDE E AMBIENTE'
 - id: br-secretaria-executiva-cidades-secretario
@@ -5193,7 +5209,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cidades/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária-Executiva'
 - id: br-secretaria-nacional-de-desenvolvimento-urbano-e-metropolitano-secretario
@@ -5215,7 +5231,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cidades/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Desenvolvimento Urbano e Metropolitano'
 - id: br-secretaria-nacional-de-habitacao-secretario
@@ -5236,7 +5252,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cidades/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-nacional-de-mobilidade-urbana-secretario
@@ -5258,7 +5274,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cidades/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-nacional-de-periferias-secretario
@@ -5279,7 +5295,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cidades/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-nacional-de-saneamento-ambiental-secretario
@@ -5301,7 +5317,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/cidades/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Saneamento Ambiental'
 - id: br-secretaria-executiva-comunicacoes-secretario
@@ -5322,7 +5338,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mcom/pt-br/composicao/secretaria-executiva/sonia-faustino-mendes
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária-Executiva'
 - id: br-secretaria-de-radiodifusao-secretario
@@ -5343,7 +5359,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mcom/pt-br/composicao/radiodifusao/wilson-diniz-wellisch-1
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Radiodifusão'
 - id: br-secretaria-de-telecomunicacoes-secretario
@@ -5364,7 +5380,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mcom/pt-br/composicao/telecomunicacoes/hermano-barros-tercius
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Telecomunicações'
 - id: br-secretaria-executiva-mulheres-secretario
@@ -5385,7 +5401,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mulheres/pt-br/composicao/secretaria-executiva/eutalia-barbosa-rodrigues-naves
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária-Executiva'
 - id: br-secretaria-nacional-de-articulacao-intersetorial-e-interfederativa-e-participacao-politica-secretario
@@ -5407,7 +5423,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mulheres/pt-br/composicao/secretaria-nacional-de-articulacao-institucional-acoes-tematicas-e-participacao-politica/sandra-kennedy-viana
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional  de Articulação Intersetorial e Interfederativa
       e Participação Política'
@@ -5430,7 +5446,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mulheres/pt-br/composicao/secretaria-nacional-de-autonomia-economica/joana-celia-dos-passos
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional de Autonomia Econômica e Política de Cuidados'
 - id: br-secretaria-nacional-de-enfrentamento-a-violencia-contra-mulheres-secretario
@@ -5464,7 +5480,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mre/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Controle Interno'
 - id: br-secretaria-geral-das-relacoes-exteriores-secretario
@@ -5486,7 +5502,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mre/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária-Geral das Relações Exteriores'
 - id: br-secretaria-executiva-minas-e-energia-secretario
@@ -5507,7 +5523,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mme/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO EXECUTIVO'
 - id: br-secretaria-nacional-de-energia-eletrica-secretario
@@ -5529,7 +5545,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mme/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) NACIONAL DE ENERGIA ELÉTRICA'
 - id: br-secretaria-nacional-de-geologia-mineracao-e-transformacao-mineral-secretario
@@ -5563,7 +5579,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mme/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO NACIONAL DE PETRÓLEO, GÁS NATURAL E BIOCOMBUSTÍVEIS.'
 - id: br-secretaria-nacional-de-transicao-energetica-e-planejamento-secretario
@@ -5585,7 +5601,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mme/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIA NACIONAL DE TRANSIÇÃO ENERGÉTICA E PLANEJAMENTO'
 - id: br-secretaria-executiva-portos-e-aeroportos-secretario
@@ -5600,15 +5616,15 @@ positions:
     Cargo comissionado de livre nomeação e exoneração, provido pelo Presidente da República por indicação do ministro.
   people:
   - id: br-p-thairyne-jessica-martins-de-oliveira
-    name: Thairyne Jessica Martins de Oliveira
-    started_at: null
+    name: Thairyne Jéssica Martins de Oliveira
+    started_at: '2026-06-30'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/portos-e-aeroportos/pt-br/composicao/secretaria-executiva-subsecretaria-de-gestao-e-administracao/thairyine-oliveira
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/decreto-de-29-de-junho-de-2026-715452741
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretária-Executiva'
+    note: ato de nomeação no DOU em 2026-06-30
 - id: br-secretaria-nacional-de-aviacao-civil-secretario
   type: dept_head
   head_of: br-secretaria-nacional-de-aviacao-civil
@@ -5630,7 +5646,8 @@ positions:
     source_url: https://www.gov.br/portos-e-aeroportos/pt-br/composicao/secretaria-nacional-de-aviacao-civil/daniel-ramos-longo
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Aviação Civil'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretário Nacional de Aviação Civil'
 - id: br-secretaria-nacional-de-hidrovias-e-navegacao-secretario
   type: dept_head
   head_of: br-secretaria-nacional-de-hidrovias-e-navegacao
@@ -5643,16 +5660,16 @@ positions:
     nível abaixo do ministro. Cargo comissionado de livre nomeação e exoneração, provido pelo Presidente da República por
     indicação do ministro.
   people:
-  - id: br-p-otto-luiz-burlier-da-silveira-filho
-    name: Otto Luiz Burlier da Silveira Filho
-    started_at: null
+  - id: br-p-dino-antunes-dias-batista
+    name: Dino Antunes Dias Batista
+    started_at: '2024-04-30'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/portos-e-aeroportos/pt-br/composicao/secretaria-nacional-de-hidrovias-e-navegacao/otto-luiz-burlier-da-silveira-filho
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portarias-de-29-de-abril-de-2024-556984370
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Hidrovias e Navegação'
+    note: ato de nomeação no DOU em 2024-04-30
 - id: br-secretaria-nacional-de-portos-secretario
   type: dept_head
   head_of: br-secretaria-nacional-de-portos
@@ -5674,7 +5691,8 @@ positions:
     source_url: https://www.gov.br/portos-e-aeroportos/pt-br/composicao/secretaria-nacional-de-portos/alex-sandro-de-avila
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretario Nacional de Portos'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretario Nacional de Portos'
 - id: br-secretaria-executiva-desenvolvimento-agrario-secretario
   type: dept_head
   head_of: br-secretaria-executiva-desenvolvimento-agrario
@@ -5694,7 +5712,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mda/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-executiva
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Executivo'
 - id: br-secretaria-de-abastecimento-cooperativismo-e-soberania-alimentar-secretario
@@ -5719,7 +5737,7 @@ positions:
     source_url: https://www.gov.br/mda/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-de-abastecimento-cooperativismo-e-soberania-alimentar
     checked_at: '2026-12-08'
     verified: false
-    note: 'não localizado na página oficial em 2026-12-15; último nome lido em 2026-12-08; página Quem é quem do órgão; cargo
+    note: 'não localizado na página oficial em 2026-12-22; último nome lido em 2026-12-08; página Quem é quem do órgão; cargo
       na página: Secretária de Abastecimento, Cooperativismo e Soberania Alimentar'
 - id: br-secretaria-de-agricultura-familiar-e-agroecologia-secretario
   type: dept_head
@@ -5740,7 +5758,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mda/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-de-agricultura-familiar-e-agroecologia
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Agricultura Familiar e Agroecologia'
 - id: br-secretaria-de-governanca-fundiaria-desenvolvimento-territorial-e-socioambiental-secretario
@@ -5765,7 +5783,8 @@ positions:
     source_url: https://www.gov.br/mda/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-de-governanca-fundiaria-desenvolvimento-territorial-e-socioambiental
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretário'
 - id: br-secretaria-de-territorios-e-sistemas-produtivos-quilombolas-e-tradicionais-secretario
   type: dept_head
   head_of: br-secretaria-de-territorios-e-sistemas-produtivos-quilombolas-e-tradicionais
@@ -5786,7 +5805,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mda/pt-br/acesso-a-informacao/institucional/quem-e-quem/secretaria-de-territorios-e-sistemas-produtivos-quilombolas-e-tradicionais
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-executiva-industria-e-comercio-secretario
@@ -5808,7 +5827,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdic/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A)-EXECUTIVO(A) DA SECRETARIA-EXECUTIVA'
 - id: br-secretaria-de-competitividade-e-politica-regulatoria-secretario
@@ -5830,7 +5849,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdic/pt-br/composicao/scpr
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-de-comercio-exterior-secretario
@@ -5852,7 +5871,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdic/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE COMÉRCIO EXTERIOR'
 - id: br-secretaria-de-desenvolvimento-industrial-inovacao-comercio-e-servicos-secretario
@@ -5875,7 +5894,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdic/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE DESENVOLVIMENTO INDUSTRIAL, INOVAÇÃO, COMÉRCIO E
       SERVIÇOS'
@@ -5899,7 +5918,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdic/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE ECONOMIA VERDE, DESCARBONIZAÇÃO E BIOINDÚSTRIA'
 - id: br-secretaria-executiva-desenvolvimento-social-secretario
@@ -5921,7 +5940,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A)-EXECUTIVO(A)'
 - id: br-secretaria-extraordinaria-de-combate-a-pobreza-e-a-fome-secretario
@@ -5944,7 +5963,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) EXTRAORDINÁRIO(A) DE COMBATE À POBREZA E À FOME'
 - id: br-secretaria-nacional-da-politica-de-cuidados-e-familia-secretario
@@ -5967,7 +5986,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) NACIONAL DE CUIDADOS E FAMÍLIA'
 - id: br-secretaria-nacional-de-assistencia-social-secretario
@@ -5990,7 +6009,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) NACIONAL DE ASSISTÊNCIA SOCIAL'
 - id: br-secretaria-nacional-de-beneficios-assistenciais-secretario
@@ -6013,7 +6032,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO NACIONAL DE BENEFÍCIOS ASSISTENCIAIS'
 - id: br-secretaria-nacional-de-integracao-e-articulacao-de-plataformas-sociais-eletronicas-secretario
@@ -6036,7 +6055,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETARIA NACIONAL DE INTEGRAÇÃO E ARTICULAÇÃO DE PLATAFORMAS SOCIAIS
       ELETRÔNICAS'
@@ -6060,7 +6079,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) NACIONAL DE RENDA DE CIDADANIA'
 - id: br-secretaria-nacional-de-seguranca-alimentar-e-nutricional-secretario
@@ -6083,7 +6102,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) NACIONAL DE SEGURANÇA ALIMENTAR E NUTRICIONAL'
 - id: br-secretaria-de-avaliacao-gestao-da-informacao-e-cadastro-unico-secretario
@@ -6106,7 +6125,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE AVALIAÇÃO, GESTÃO DA INFORMAÇÃO E CADASTRO ÚNICO'
 - id: br-secretaria-de-inclusao-socioeconomica-secretario
@@ -6128,7 +6147,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mds/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO(A) DE INCLUSÃO SOCIOECONÔMICA'
 - id: br-secretaria-executiva-empreendedorismo-secretario
@@ -6150,7 +6169,7 @@ positions:
     acting: false
     source: dou
     source_url: https://www.in.gov.br/web/dou/-/decreto-de-23-de-novembro-de-2023-525515335
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: ato de nomeação no DOU em 2023-11-24
 - id: br-secretaria-nacional-de-ambiente-de-negocios-secretario
@@ -6197,7 +6216,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/esporte/pt-br/composicao/secretaria-executiva/a-secretaria/ivo-de-almeida-ico-filho
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo'
 - id: br-secretaria-extraordinaria-da-copa-do-mundo-de-futebol-feminino-2027-secretario
@@ -6219,7 +6238,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/esporte/pt-br/composicao/secretaria-extraordinaria-para-a-copa-do-mundo-de-futebol-feminino/julliana-picoli-agatte
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Extraordinária para a Copa do Mundo de Futebol Feminino
       2027'
@@ -6242,7 +6261,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/esporte/pt-br/composicao/secretaria-nacional-de-apostas-esportivas-e-de-desenvolvimento-economico-do-esporte/Giovanni%20Rocco%20Neto
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Apostas Esportivas e de Desenvolvimento Econômico
       do Esporte'
@@ -6265,7 +6284,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/esporte/pt-br/composicao/secretaria-nacional-de-esporte-amador-educacao-lazer-e-inclusao-social/ludmila-ferreira-martins-costa-abadia
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional de Esporte Amador, Educação, Lazer e Inclusão
       Social'
@@ -6288,7 +6307,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/esporte/pt-br/composicao/Secretaria-Nacional-de-Excelencia-Esportiva/Iziane-Castro-Marques
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional de Excelência Esportiva'
 - id: br-secretaria-nacional-de-futebol-e-defesa-dos-direitos-do-torcedor-secretario
@@ -6310,7 +6329,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/esporte/pt-br/composicao/secretaria-nacional-de-futebol-e-defesa-dos-direitos-do-torcedor/patrick-correa
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Futebol e Defesa dos Direitos do Torcedor
       - SNFDT'
@@ -6332,7 +6351,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/esporte/pt-br/composicao/secretaria-nacional-de-paradesporto/fabio-augusto-lima-de-araujo
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Paradesporto - SNPAR'
 - id: br-secretaria-executiva-meio-ambiente-secretario
@@ -6354,7 +6373,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mma/pt-br/composicao/secex/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária-Executiva'
 - id: br-secretaria-extraordinaria-de-controle-do-desmatamento-e-ordenamento-ambiental-territorial-secretario
@@ -6377,7 +6396,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mma/pt-br/composicao/secd/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-nacional-de-biodiversidade-florestas-e-direitos-animais-secretario
@@ -6399,13 +6418,13 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mma/pt-br/composicao/sbio/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária'
 - id: br-secretaria-nacional-de-bioeconomia-secretario
   type: dept_head
   head_of: br-secretaria-nacional-de-bioeconomia
-  name: Secretária Nacional de Bioeconomia do Ministério do Meio Ambiente e Mudança do Clima
+  name: Secretário Nacional de Bioeconomia do Ministério do Meio Ambiente e Mudança do Clima
   nomeado_por: br-presidente-da-republica
   seats: 1
   cite: Lei 14.600/2023; Decreto 9.727/2019 (critérios para cargos em comissão)
@@ -6423,7 +6442,8 @@ positions:
     source_url: https://www.gov.br/mma/pt-br/composicao/sbc/quem-e-quem
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretária'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: Secretária'
 - id: br-secretaria-nacional-de-meio-ambiente-urbano-recursos-hidricos-e-qualidade-ambiental-secretario
   type: dept_head
   head_of: br-secretaria-nacional-de-meio-ambiente-urbano-recursos-hidricos-e-qualidade-ambiental
@@ -6444,7 +6464,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mma/pt-br/composicao/sqa/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-nacional-de-mudanca-do-clima-secretario
@@ -6468,7 +6488,8 @@ positions:
     source_url: https://www.gov.br/mma/pt-br/composicao/smc/quem-e-quem
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário'
+    note: 'não localizado na página oficial em 2026-12-22; último nome lido em 2026-12-15; página Quem é quem do órgão; cargo
+      na página: Secretário'
 - id: br-secretaria-nacional-de-povos-e-comunidades-tradicionais-e-desenvolvimento-rural-sustentavel-secretario
   type: dept_head
   head_of: br-secretaria-nacional-de-povos-e-comunidades-tradicionais-e-desenvolvimento-rural-sustentavel
@@ -6483,15 +6504,15 @@ positions:
     e exoneração, provido pelo Presidente da República por indicação do ministro.
   people:
   - id: br-p-edel-nazare-santiago-de-moraes
-    name: Edel Nazaré Santiago de Moraes
-    started_at: null
+    name: Edel Nazare Santiago de Moraes
+    started_at: '2023-01-31'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/mma/pt-br/composicao/snpct/quem-e-quem
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portarias-de-30-de-janeiro-de-2023-461079074
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretária'
+    note: ato de nomeação no DOU em 2023-01-31
 - id: br-secretaria-executiva-planejamento-secretario
   type: dept_head
   head_of: br-secretaria-executiva-planejamento
@@ -6510,7 +6531,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/planejamento/pt-br/composicao/secretaria-executiva/gustavo-jose-de-guimaraes-e-souza
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo do Ministério do Planejamento e Orçamento'
 - id: br-secretaria-nacional-de-planejamento-secretario
@@ -6532,7 +6553,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/planejamento/pt-br/composicao/secretaria-nacional-de-planejamento/tatiana-lemos-sandim
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional de Planejamento'
 - id: br-secretaria-de-articulacao-institucional-secretario
@@ -6554,7 +6575,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/planejamento/pt-br/composicao/secretaria-de-articulacao-institucional/wagner-artur-de-oliveira-cabral
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Articulação Institucional'
 - id: br-secretaria-de-assuntos-internacionais-e-desenvolvimento-secretario
@@ -6576,7 +6597,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/planejamento/pt-br/composicao/secretaria-de-assuntos-internacionais-e-desenvolvimento/antonio-negromonte-nascimento-junior-1
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Assuntos Internacionais e Desenvolvimento'
 - id: br-secretaria-de-monitoramento-e-avaliacao-de-politicas-publicas-secretario
@@ -6598,7 +6619,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/planejamento/pt-br/composicao/secretaria-de-monitoramento-e-avaliacao-de-politicas-publicas-e-assuntos-economicos/otavio-augusto-ferreira-ventura
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Monitoramento e Avaliação de Políticas Públicas'
 - id: br-secretaria-de-orcamento-federal-secretario
@@ -6620,7 +6641,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/planejamento/pt-br/composicao/secretaria-de-orcamento-federal/clayton-luiz-montes
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Orçamento Federal'
 - id: br-secretaria-executiva-trabalho-secretario
@@ -6641,7 +6662,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/trabalho-e-emprego/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo'
 - id: br-secretaria-nacional-de-economia-popular-e-solidaria-secretario
@@ -6675,7 +6696,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/trabalho-e-emprego/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Qualificação, Emprego e Juventude'
 - id: br-secretaria-de-inspecao-do-trabalho-secretario
@@ -6697,7 +6718,7 @@ positions:
     acting: true
     source: oficial
     source_url: https://www.gov.br/trabalho-e-emprego/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'substituto(a)/interino(a) segundo a página oficial; página Quem é quem do órgão; cargo na página: Secretário de
       Inspeção do Trabalho (Substituto)'
@@ -6720,7 +6741,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/trabalho-e-emprego/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Proteção ao Trabalhador - SPT'
 - id: br-secretaria-de-relacoes-do-trabalho-secretario
@@ -6742,7 +6763,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/trabalho-e-emprego/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Relações do Trabalho'
 - id: br-secretaria-executiva-turismo-secretario
@@ -6763,7 +6784,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/turismo/pt-br/composicao/secretaria-executiva/subsecretaria-de-gestao-estrategica-sge/fernanda-camara-norat
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIA-EXECUTIVA'
 - id: br-secretaria-nacional-de-infraestrutura-credito-e-investimentos-no-turismo-secretario
@@ -6785,7 +6806,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/turismo/pt-br/composicao/secretaria-nacional-de-infraestrutura-turistica-1/carlos-henrique-menezes-sobral
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Infraestrutura, Crédito e Investimento no
       Turismo'
@@ -6808,7 +6829,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/turismo/pt-br/composicao/secretaria-nacional-de-desenvolvimento-e-competitividade-do-turismo-1/augusto-lira-da-rocha
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Políticas de Turismo'
 - id: br-secretaria-executiva-direitos-humanos-secretario
@@ -6830,7 +6851,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdh/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária-Executiva'
 - id: br-secretaria-nacional-de-promocao-e-defesa-dos-direitos-humanos-secretario
@@ -6852,7 +6873,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdh/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional'
 - id: br-secretaria-nacional-dos-direitos-da-crianca-e-do-adolescente-secretario
@@ -6874,7 +6895,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdh/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional'
 - id: br-secretaria-nacional-dos-direitos-da-pessoa-idosa-secretario
@@ -6896,7 +6917,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdh/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional'
 - id: br-secretaria-nacional-dos-direitos-da-pessoa-com-deficiencia-secretario
@@ -6918,7 +6939,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdh/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional'
 - id: br-secretaria-nacional-dos-direitos-das-pessoas-lgbtqia-secretario
@@ -6940,7 +6961,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/mdh/pt-br/composicao/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional'
 - id: br-secretaria-executiva-povos-indigenas-secretario
@@ -6961,7 +6982,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/povosindigenas/pt-br/composicao/ministro-e-orgaos-de-assistencia-direta/secretaria-executiva/marcos-kaingang
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo'
 - id: br-secretaria-nacional-de-articulacao-e-promocao-de-direitos-indigenas-secretario
@@ -6983,7 +7004,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/povosindigenas/pt-br/composicao/secretaria-de-articulacao-e-promocao-de-direitos-indigenas/giovana-cruz-mandulao
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional de Articulação e Promoção de Direitos Indígenas'
 - id: br-secretaria-nacional-de-direitos-territoriais-indigenas-secretario
@@ -7005,7 +7026,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/povosindigenas/pt-br/composicao/secretaria-de-direitos-ambientais-e-territoriais-indigenas/edilena-krikati
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional de Direitos Territoriais Indígenas'
 - id: br-secretaria-nacional-de-gestao-ambiental-e-territorial-indigena-secretario
@@ -7027,7 +7048,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/povosindigenas/pt-br/composicao/secretaria-de-gestao-ambiental-e-territorial-indigena/ceica-pitaguary
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional de Gestão Ambiental e Territorial Indígena'
 - id: br-secretaria-executiva-transportes-secretario
@@ -7048,7 +7069,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/transportes/pt-br/composicao/secretaria-executiva-se/george-andre-palermo-santoro
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Executivo'
 - id: br-secretaria-nacional-de-transporte-ferroviario-secretario
@@ -7070,7 +7091,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/transportes/pt-br/composicao/secretaria-de-nacional-de-transporte-ferroviario-sntf/leonardo-cezar-ribeiro
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Transporte Ferroviário'
 - id: br-secretaria-nacional-de-transporte-rodoviario-secretario
@@ -7092,7 +7113,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/transportes/pt-br/composicao/secretaria-nacional-de-transporte-rodoviario-sntr/viviane-esse
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Nacional de Transporte Rodoviário'
 - id: br-secretaria-nacional-de-transito-secretario
@@ -7113,7 +7134,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/transportes/pt-br/composicao/secretaria-nacional-de-transito-senatran/adrualdo-de-lima-catao
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Nacional de Trânsito'
 - id: br-secretaria-executiva-cc-pr-secretario
@@ -7134,7 +7155,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/casacivil/pt-br/composicao/secretaria-executiva/quem-e-quem-1
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária-Executiva'
 - id: br-secretaria-especial-de-analise-governamental-secretario
@@ -7156,7 +7177,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/casacivil/pt-br/composicao/secretaria_especial_de_analise_governamental/quem-e-quem-1
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária Especial'
 - id: br-secretaria-especial-do-programa-de-aceleracao-do-crescimento-secretario
@@ -7178,13 +7199,13 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/casacivil/pt-br/composicao/secretaria-especial-do-programa-de-aceleracao-do-crescimento/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário Especial'
 - id: br-secretaria-especial-do-programa-de-parcerias-de-investimentos-secretario
   type: dept_head
   head_of: br-secretaria-especial-do-programa-de-parcerias-de-investimentos
-  name: Secretário Especial do Programa de Parcerias de Investimentos da Casa Civil da Presidência da República
+  name: Secretária Especial do Programa de Parcerias de Investimentos da Casa Civil da Presidência da República
   nomeado_por: br-presidente-da-republica
   seats: 1
   cite: Lei 14.600/2023; Decreto 9.727/2019 (critérios para cargos em comissão)
@@ -7193,16 +7214,16 @@ positions:
     unidade de primeiro nível abaixo do ministro. Cargo comissionado de livre nomeação e exoneração, provido pelo Presidente
     da República por indicação do ministro.
   people:
-  - id: br-p-marcus-benicio-foltz-cavalcanti
-    name: Marcus Benicio Foltz Cavalcanti
-    started_at: null
+  - id: br-p-camilla-araujo-soares-da-silva
+    name: Camilla Araújo Soares da Silva
+    started_at: '2025-12-24'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/casacivil/pt-br/composicao/secretaria-especial-para-o-programa-de-parcerias-e-investimentos/quem-e-quem-1
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portarias-de-23-de-dezembro-de-2025-677920387
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário Especial'
+    note: ato de nomeação no DOU em 2025-12-24
 - id: br-secretaria-especial-para-assuntos-juridicos-secretario
   type: dept_head
   head_of: br-secretaria-especial-para-assuntos-juridicos
@@ -7215,16 +7236,16 @@ positions:
     primeiro nível abaixo do ministro. Cargo comissionado de livre nomeação e exoneração, provido pelo Presidente da República
     por indicação do ministro.
   people:
-  - id: br-p-marcelo-weick-pogliese
-    name: Marcelo Weick Pogliese
-    started_at: null
+  - id: br-p-jose-leite-dos-santos-neto
+    name: Jose Leite Dos Santos Neto
+    started_at: '2026-02-18'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/casacivil/pt-br/composicao/secretaria-especial-para-assunto-juridicos/quem-e-quem
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portarias-de-13-de-fevereiro-de-2026-687437103
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: Secretário Especial para Assuntos Jurídicos'
+    note: ato de nomeação no DOU em 2026-02-18
 - id: br-secretaria-de-articulacao-e-monitoramento-secretario
   type: dept_head
   head_of: br-secretaria-de-articulacao-e-monitoramento
@@ -7256,7 +7277,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gsi/pt-br/acesso-a-informacao/institucional/principais-cargos-e-respectivos-ocupantes
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo'
 - id: br-secretaria-de-acompanhamento-e-gestao-de-assuntos-estrategicos-secretario
@@ -7291,7 +7312,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gsi/pt-br/acesso-a-informacao/institucional/principais-cargos-e-respectivos-ocupantes
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Coordenação e Assuntos Aeroespaciais'
 - id: br-secretaria-de-seguranca-presidencial-secretario
@@ -7313,7 +7334,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gsi/pt-br/acesso-a-informacao/institucional/principais-cargos-e-respectivos-ocupantes
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETARIO'
 - id: br-secretaria-de-seguranca-da-informacao-e-cibernetica-secretario
@@ -7335,7 +7356,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/gsi/pt-br/acesso-a-informacao/institucional/principais-cargos-e-respectivos-ocupantes
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário de Segurança da Informação e Cibernética'
 - id: br-secretaria-executiva-secom-pr-secretario
@@ -7357,7 +7378,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secom/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário-Executivo'
 - id: br-secretaria-de-comunicacao-institucional-secretario
@@ -7379,7 +7400,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secom/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-de-estrategias-e-redes-secretario
@@ -7401,7 +7422,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secom/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária'
 - id: br-secretaria-de-imprensa-secretario
@@ -7423,7 +7444,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secom/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-de-politicas-digitais-secretario
@@ -7445,7 +7466,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secom/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-de-producao-e-divulgacao-de-conteudo-audiovisual-secretario
@@ -7468,7 +7489,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secom/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretário'
 - id: br-secretaria-de-publicidade-e-patrocinios-secretario
@@ -7490,7 +7511,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secom/pt-br/acesso-a-informacao/institucional/quem-e-quem
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: Secretária'
 - id: br-secretaria-executiva-sri-pr-secretario
@@ -7514,11 +7535,12 @@ positions:
     source_url: https://www.gov.br/sri/pt-br/composicao/secretaria-executiva/quem-e-quem
     checked_at: '2026-12-15'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO-EXECUTIVO-SE/SRI/PR'
+    note: 'mantido da leitura anterior porque a página oficial não respondeu em 2026-12-22; página Quem é quem do órgão; cargo
+      na página: SECRETÁRIO-EXECUTIVO-SE/SRI/PR'
 - id: br-secretaria-especial-de-acompanhamento-governamental-secretario
   type: dept_head
   head_of: br-secretaria-especial-de-acompanhamento-governamental
-  name: Secretário Especial de Acompanhamento Governamental da Secretaria de Relações Institucionais da Presidência da República
+  name: Secretária Especial de Acompanhamento Governamental da Secretaria de Relações Institucionais da Presidência da República
   nomeado_por: br-presidente-da-republica
   seats: 1
   cite: Lei 14.600/2023; Decreto 9.727/2019 (critérios para cargos em comissão)
@@ -7527,16 +7549,16 @@ positions:
     da República, unidade de primeiro nível abaixo do ministro. Cargo comissionado de livre nomeação e exoneração, provido
     pelo Presidente da República por indicação do ministro.
   people:
-  - id: br-p-andre-de-oliveira-bucar
-    name: André de Oliveira Bucar
-    started_at: null
+  - id: br-p-laina-peternella-ferreira
+    name: Laina Peternella Ferreira
+    started_at: '2026-04-30'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/sri/pt-br/composicao/secretaria-especial-de-articulacao-social/quem-e-quem
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portaria-n-18-de-29-de-abril-de-2026-702495269
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO ESPECIAL DE ACOMPANHAMENTO GOVERNAMENTAL - SEAG/SRI/PR'
+    note: ato de nomeação no DOU em 2026-04-30
 - id: br-secretaria-especial-de-assuntos-federativos-secretario
   type: dept_head
   head_of: br-secretaria-especial-de-assuntos-federativos
@@ -7549,20 +7571,20 @@ positions:
     da República, unidade de primeiro nível abaixo do ministro. Cargo comissionado de livre nomeação e exoneração, provido
     pelo Presidente da República por indicação do ministro.
   people:
-  - id: br-p-jose-ilario-goncalves-marques
-    name: José Ilário Gonçalves Marques
-    started_at: null
+  - id: br-p-joao-batista-nascimento-soares
+    name: João Batista Nascimento Soares
+    started_at: '2026-10-14'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/sri/pt-br/composicao/secretaria-especial-de-assuntos-federativos/quem-e-quem
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portarias-de-13-de-outubro-de-2026-738085627
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO ESPECIAL DE ASSUNTOS FEDERATIVOS - SEAF/SRI/PR'
+    note: ato de nomeação no DOU em 2026-10-14
 - id: br-secretaria-especial-de-assuntos-parlamentares-secretario
   type: dept_head
   head_of: br-secretaria-especial-de-assuntos-parlamentares
-  name: Secretário Especial de Assuntos Parlamentares da Secretaria de Relações Institucionais da Presidência da República
+  name: Secretária Especial de Assuntos Parlamentares da Secretaria de Relações Institucionais da Presidência da República
   nomeado_por: br-presidente-da-republica
   seats: 1
   cite: Lei 14.600/2023; Decreto 9.727/2019 (critérios para cargos em comissão)
@@ -7571,16 +7593,16 @@ positions:
     da República, unidade de primeiro nível abaixo do ministro. Cargo comissionado de livre nomeação e exoneração, provido
     pelo Presidente da República por indicação do ministro.
   people:
-  - id: br-p-gerson-luis-bittencourt
-    name: Gerson Luis Bittencourt
-    started_at: null
+  - id: br-p-teresa-elisa-sousa-da-silva
+    name: Teresa Elisa Sousa da Silva
+    started_at: '2026-10-14'
     entry_mode: nomeado
     acting: false
-    source: oficial
-    source_url: https://www.gov.br/sri/pt-br/composicao/secretaria-especial-de-assuntos-parlamentares/quem-e-quem
-    checked_at: '2026-12-15'
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portarias-de-13-de-outubro-de-2026-738085627
+    checked_at: '2026-12-22'
     verified: false
-    note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO ESPECIAL DE ASSUNTOS PARLAMENTARES - SEPAR/SRI/PR'
+    note: ato de nomeação no DOU em 2026-10-14
 - id: br-secretaria-executiva-sg-secretario
   type: dept_head
   head_of: br-secretaria-executiva-sg
@@ -7600,7 +7622,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secretariageral/pt-br/acesso-a-informacao/institucional/quem-e-quem-cargos
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO-EXECUTIVO DA SECRETARIA-GERAL DA PRESIDÊNCIA DA REPÚBLICA'
 - id: br-secretaria-nacional-de-dialogos-sociais-e-articulacao-de-politicas-publicas-secretario
@@ -7623,7 +7645,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secretariageral/pt-br/acesso-a-informacao/institucional/quem-e-quem-cargos
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO NACIONAL DE DIÁLOGOS SOCIAIS E ARTICULAÇÃO DE POLÍTICAS
       PÚBLICAS - SNDS/SG/PR'
@@ -7646,7 +7668,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secretariageral/pt-br/acesso-a-informacao/institucional/quem-e-quem-cargos
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIA NACIONAL DE JUVENTUDE - SNJ/SG/PR'
 - id: br-secretaria-nacional-de-participacao-social-secretario
@@ -7668,7 +7690,7 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secretariageral/pt-br/acesso-a-informacao/institucional/quem-e-quem-cargos
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO NACIONAL DE PARTICIPAÇÃO SOCIAL - SNPS/SG/PR'
 - id: br-secretaria-nacional-de-relacoes-politico-sociais-secretario
@@ -7690,6 +7712,6 @@ positions:
     acting: false
     source: oficial
     source_url: https://www.gov.br/secretariageral/pt-br/acesso-a-informacao/institucional/quem-e-quem-cargos
-    checked_at: '2026-12-15'
+    checked_at: '2026-12-22'
     verified: false
     note: 'página Quem é quem do órgão; cargo na página: SECRETÁRIO DE RELAÇÕES POLÍTICO-SOCIAIS - SRPS/SG/PR'
