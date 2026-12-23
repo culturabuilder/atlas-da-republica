@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-22'
+generated_at: '2026-12-23'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-24'
+janela_inicio: '2026-09-25'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,11 +11,11 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 165
-    dias_com_agenda: 49
+    compromissos_90d: 164
+    dias_com_agenda: 48
     por_tipo:
       audiencia: 50
-      evento: 46
+      evento: 45
       viagem: 41
       reuniao: 22
       outro: 6
@@ -117,12 +117,8 @@ people:
       tipo: viagem
       local: Aeroporto de Congonhas
       participantes: []
-    dias_nao_lidos: 0
+    dias_nao_lidos: 2
     dias:
-      presidente/2026-09-24:
-      - hora: '10:10'
-        titulo: Intervenções acerca das obras de melhoria na BR-116/RJ
-        local: Ginásio do SESC Nova Iguaçu – Nova Iguaçu (RJ)
       presidente/2026-09-25: []
       presidente/2026-09-26:
       - hora: '12:30'
@@ -721,7 +717,6 @@ people:
       - hora: '16:00'
         titulo: Confraternização de Natal dos Funcionários das Residências Oficiais
         local: Residência Oficial da Granja do Torto
-      presidente/2026-12-22: []
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -833,10 +828,8 @@ people:
       tipo: evento
       local: Brasília/DF
       participantes: []
-    dias_nao_lidos: 0
+    dias_nao_lidos: 4
     dias:
-      vice/2026-09-24: []
-      vice/2026-09-24-b1: []
       vice/2026-09-25: []
       vice/2026-09-25-b1: []
       vice/2026-09-26: []
@@ -1165,8 +1158,6 @@ people:
         titulo: Daniel Vilela, Governador de Goiás - MDB/GO
         local: Palácio do Planalto, Anexo II
       vice/2026-12-21-b1: []
-      vice/2026-12-22: []
-      vice/2026-12-22-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 165 compromissos em 49 dias (0 dias não lidos)'
-- 'br-p-geraldo-alckmin: 50 compromissos em 26 dias (0 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 164 compromissos em 48 dias (2 dias não lidos)'
+- 'br-p-geraldo-alckmin: 50 compromissos em 26 dias (4 dias não lidos)'
