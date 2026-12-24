@@ -1,12 +1,12 @@
 # GERADO por etl/ocupantes_dou.py. Não edite à mão.
-generated_at: '2026-12-10T00:05:19'
+generated_at: '2026-12-24T16:50:41'
 fonte: Diário Oficial da União — busca pública www.in.gov.br/consulta (todas as seções), consulta pelo nome do cargo
 nota: 'Ocupante achado buscando o CARGO no DOU (o inverso de etl/posses.py, que busca o nome). started_at = dia da PUBLICAÇÃO do ato de nomeação/designação/recondução, não o da posse. Só entra quando o
   cargo citado no ato casa com o cargo do grafo em todos os termos significativos; confiança alta = cargo e órgão casam, média = só o cargo casa (órgão vindo da sigla ou da hierarquia do ato) ou a nomeação
   é interina. Ato de exoneração/dispensa posterior descarta a pessoa. Em reitoria e estatal, ato anterior a quatro anos e meio cai para média: é o mais recente do DOU, mas o mandato já venceu.'
 janela:
   de: '2018-01-01'
-  ate: '2026-12-10'
+  ate: '2026-12-24'
 positions:
   br-autoridade-nacional-de-seguranca-nuclear-diretor-presidente:
   - id: br-p-alessandro-facure-neves-de-salles-soares
@@ -1629,8 +1629,52 @@ positions:
     ato: DECRETOS DE 4 DE DEZEMBRO DE 2024 (DO2, 2024-12-05)
     cargo_no_ato: Reitor da referida Universidade
     note: 'NOMEAR publicado no DOU em 05/12/2024; cargo no ato: "Reitor da referida Universidade". Data = publicação do ato, não a posse.'
+  br-instituto-brasileiro-de-museus-presidente:
+  - id: br-p-fernanda-santana-rabello-de-castro
+    name: Fernanda Santana Rabello De Castro
+    started_at: '2023-02-07'
+    entry_mode: nomeado
+    acting: false
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portarias-de-7-de-fevereiro-de-2023-462931673
+    checked_at: '2026-12-24'
+    verified: false
+    confianca: alta
+    criterio: cargo e órgão do grafo aparecem por extenso no ato
+    ato: PORTARIAS DE 7 DE FEVEREIRO DE 2023 (DO2_EXTRA_A, 2023-02-07)
+    cargo_no_ato: Presidente do Instituto Brasileiro de Museus
+    note: 'NOMEAR publicado no DOU em 07/02/2023; cargo no ato: "Presidente do Instituto Brasileiro de Museus". Data = publicação do ato, não a posse.'
+  br-fundacao-casa-de-rui-barbosa-presidente:
+  - id: br-p-alexandre-de-souza-santini-rodrigues
+    name: Alexandre De Souza Santini Rodrigues
+    started_at: '2023-02-03'
+    entry_mode: nomeado
+    acting: false
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/portarias-de-3-de-fevereiro-de-2023-462238272
+    checked_at: '2026-12-24'
+    verified: false
+    confianca: alta
+    criterio: cargo e órgão do grafo aparecem por extenso no ato
+    ato: PORTARIAS DE 3 DE FEVEREIRO DE 2023 (DO2_EXTRA_A, 2023-02-03)
+    cargo_no_ato: Presidente da Fundação Casa de Rui Barbosa
+    note: 'NOMEAR publicado no DOU em 03/02/2023; cargo no ato: "Presidente da Fundação Casa de Rui Barbosa". Data = publicação do ato, não a posse.'
+  br-universidade-federal-do-parana-reitor:
+  - id: br-p-marcos-sfair-sunye
+    name: Marcos Sfair Sunye
+    started_at: '2024-12-05'
+    entry_mode: nomeado
+    acting: false
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/decretos-de-4-de-dezembro-de-2024-599923526
+    checked_at: '2026-12-24'
+    verified: false
+    confianca: alta
+    criterio: papel casa e o órgão vem da qualificação no ato (Universidade Federal do Paraná)
+    ato: DECRETOS DE 4 DE DEZEMBRO DE 2024 (DO2, 2024-12-05)
+    cargo_no_ato: Reitor da referida Universidade
+    note: 'NOMEAR publicado no DOU em 05/12/2024; cargo no ato: "Reitor da referida Universidade". Data = publicação do ato, não a posse.'
 nao_encontrados:
-- br-agencia-brasileira-gestora-de-fundos-garantidores-e-garantias-s-a-presidente
 - br-amazonia-azul-tecnologias-de-defesa-s-a-presidente
 - br-autoridade-portuaria-de-santos-s-a-presidente
 - br-banco-da-amazonia-s-a-presidente
@@ -1672,17 +1716,11 @@ nao_encontrados_detalhe:
   cargo: Diretor da Caixa de Construções de Casas para o Pessoal da Marinha
   tipo: autarquia
   consultas: 4
-  atos_lidos: 0
+  atos_lidos: 1
   motivo: nenhum ato de nomeação citando o cargo
 - cargo_id: br-caixa-de-financiamento-imobiliario-da-aeronautica-diretor
   cargo: Diretor da Caixa de Financiamento Imobiliário da Aeronáutica
   tipo: autarquia
-  consultas: 4
-  atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
-- cargo_id: br-agencia-brasileira-gestora-de-fundos-garantidores-e-garantias-s-a-presidente
-  cargo: Presidente da Agência Brasileira Gestora de Fundos Garantidores e Garantias S.A.
-  tipo: estatal
   consultas: 4
   atos_lidos: 0
   motivo: nenhum ato de nomeação citando o cargo
@@ -1702,8 +1740,8 @@ nao_encontrados_detalhe:
   cargo: Presidente do Banco da Amazônia S.A.
   tipo: estatal
   consultas: 4
-  atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
+  atos_lidos: 1
+  motivo: cargo do ato (Diretor da Empresa de Tecnologia e Informações da Previdência) não casa em todos os termos
 - cargo_id: br-caixa-cartoes-holding-s-a-presidente
   cargo: Presidente da CAIXA Cartões Holding S.A.
   tipo: estatal
@@ -1828,8 +1866,8 @@ nao_encontrados_detalhe:
   cargo: Diretor-Presidente da Fundação Habitacional do Exército
   tipo: fundacao
   consultas: 6
-  atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
+  atos_lidos: 37
+  motivo: cargo do ato (Diretor-Presidente da Agência Brasileira de Apoio à Gestão do SUS) não casa em todos os termos
 - cargo_id: br-fundacao-osorio-diretor
   cargo: Diretor da Fundação Osório
   tipo: fundacao
@@ -1840,32 +1878,32 @@ nao_encontrados_detalhe:
   cargo: Reitor do Instituto Federal de Educação, Ciência e Tecnologia do Sertão Paraibano
   tipo: reitoria
   consultas: 4
-  atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
+  atos_lidos: 189
+  motivo: cargo do ato é vice/adjunto/substituto
 - cargo_id: br-universidade-federal-da-fronteira-norte-reitor
   cargo: Reitor da Universidade Federal da Fronteira Norte
   tipo: reitoria
   consultas: 4
   atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
+  motivo: cargo do ato é vice/adjunto/substituto
 - cargo_id: br-universidade-federal-de-ciencia-e-inovacao-do-rio-de-janeiro-reitor
   cargo: Reitor da Universidade Federal de Ciência e Inovação do Rio de Janeiro
   tipo: reitoria
   consultas: 4
   atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
+  motivo: cargo do ato é vice/adjunto/substituto
 - cargo_id: br-universidade-federal-do-esporte-reitor
   cargo: Reitor da Universidade Federal do Esporte
   tipo: reitoria
   consultas: 4
   atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
+  motivo: cargo do ato é vice/adjunto/substituto
 - cargo_id: br-universidade-federal-indigena-reitor
   cargo: Reitor da Universidade Federal Indígena
   tipo: reitoria
   consultas: 4
   atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
+  motivo: cargo do ato é vice/adjunto/substituto
 - cargo_id: br-secretaria-de-integridade-publica-secretario
   cargo: Secretário de Integridade Pública da Controladoria-Geral da União
   tipo: secretaria
@@ -1888,18 +1926,22 @@ nao_encontrados_detalhe:
   cargo: Secretário Nacional de Geologia, Mineração e Transformação Mineral do Ministério de Minas e Energia
   tipo: secretaria
   consultas: 6
-  atos_lidos: 0
-  motivo: nenhum ato de nomeação citando o cargo
+  atos_lidos: 1
+  motivo: cargo do ato (Assessora Especial da Secretaria-Executiva da Secretaria de Relações I) não casa em todos os termos
 resumo:
-  cargos_alvo: 37
+  cargos_alvo: 39
   cargos_alvo_por_tipo:
-    autarquia: 2
-    estatal: 24
-    fundacao: 2
-    reitoria: 5
+    autarquia: 3
+    estatal: 23
+    fundacao: 3
+    reitoria: 6
     secretaria: 4
-  cargos_processados: 37
-  resolvidos: 108
-  por_confianca: {}
-  por_tipo: {}
-  sem_ato: 37
+  cargos_processados: 39
+  resolvidos: 111
+  por_confianca:
+    alta: 3
+  por_tipo:
+    autarquia: 1
+    fundacao: 1
+    reitoria: 1
+  sem_ato: 36
