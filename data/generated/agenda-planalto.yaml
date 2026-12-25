@@ -1,8 +1,8 @@
 # GERADO por etl/agenda_planalto.py. Não edite à mão.
-generated_at: '2026-12-24'
+generated_at: '2026-12-25'
 fonte: gov.br/planalto — páginas diárias da agenda oficial (uma por dia, sem participantes)
 janela_dias: 90
-janela_inicio: '2026-09-26'
+janela_inicio: '2026-09-27'
 people:
   br-p-luiz-inacio-lula-da-silva:
     agente: Luiz Inácio Lula da Silva
@@ -11,12 +11,12 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial do Planalto
     url: https://www.gov.br/planalto/pt-br/acompanhe-o-planalto/agenda-do-presidente-da-republica
-    compromissos_90d: 164
-    dias_com_agenda: 48
+    compromissos_90d: 159
+    dias_com_agenda: 47
     por_tipo:
       audiencia: 50
-      evento: 45
-      viagem: 41
+      evento: 42
+      viagem: 39
       reuniao: 22
       outro: 6
     entidades_top:
@@ -43,10 +43,10 @@ people:
     locais_top:
     - nome: Palácio da Alvorada
       n: 44
-    - nome: Base Aérea de Brasília
-      n: 18
     - nome: Palácio do Planalto
       n: 18
+    - nome: Base Aérea de Brasília
+      n: 17
     - nome: Aeroporto de Congonhas
       n: 5
     - nome: Plenária Anadolu, Centro de Exposições de Antália
@@ -55,11 +55,11 @@ people:
       n: 3
     - nome: Sala Plenária
       n: 3
-    - nome: Cidade Tiradentes, São Paulo
-      n: 2
     - nome: Rua Boaventura da Silva – Umarizal, Belém
       n: 2
     - nome: Plenário do Senado Federal
+      n: 2
+    - nome: Aeroporto de Congonhas – São Paulo
       n: 2
     ultimo: '2026-12-21'
     recentes:
@@ -117,25 +117,8 @@ people:
       tipo: viagem
       local: Aeroporto de Congonhas
       participantes: []
-    dias_nao_lidos: 3
+    dias_nao_lidos: 0
     dias:
-      presidente/2026-09-26:
-      - hora: '12:30'
-        titulo: Visita às obras da Universidade Federal de São Paulo (UNIFESP) – Campus Itaquera
-        local: Avenida Jacu-Pêssego – Itaquera, São Paulo (SP)
-      - hora: '13:30'
-        titulo: Visita ao Novo Prédio do Instituto Federal de São Paulo (IFSP) – Campus Cidade Tiradentes
-        local: Cidade Tiradentes, São Paulo
-      - hora: '14:00'
-        titulo: Intervenções por ocasião da Visita ao Novo Prédio do Instituto Federal de São Paulo (IFSP) – Campus Cidade
-          Tiradentes
-        local: Cidade Tiradentes, São Paulo
-      - hora: '15:40'
-        titulo: Partida para Brasília
-        local: Aeroporto Internacional de São Paulo - Guarulhos
-      - hora: '17:00'
-        titulo: Chegada a Brasília
-        local: Base Aérea de Brasília
       presidente/2026-09-27: []
       presidente/2026-09-28:
       - hora: '12:30'
@@ -716,6 +699,10 @@ people:
       - hora: '16:00'
         titulo: Confraternização de Natal dos Funcionários das Residências Oficiais
         local: Residência Oficial da Granja do Torto
+      presidente/2026-12-22: []
+      presidente/2026-12-23: []
+      presidente/2026-12-24: []
+      presidente/2026-12-25: []
   br-p-geraldo-alckmin:
     agente: Geraldo Alckmin
     cargo: Vice-Presidente da República
@@ -723,10 +710,10 @@ people:
     fonte: planalto
     fonte_nome: Agenda oficial da Vice-Presidência
     url: https://www.gov.br/planalto/pt-br/vice-presidencia/agenda-vice-presidente-geraldo-alckmin
-    compromissos_90d: 50
-    dias_com_agenda: 26
+    compromissos_90d: 53
+    dias_com_agenda: 28
     por_tipo:
-      audiencia: 23
+      audiencia: 26
       evento: 17
       reuniao: 5
       viagem: 3
@@ -754,7 +741,7 @@ people:
       n: 1
     locais_top:
     - nome: Palácio do Planalto, Anexo II
-      n: 21
+      n: 24
     - nome: Brasília/DF
       n: 17
     - nome: Palácio do Planalto
@@ -771,8 +758,32 @@ people:
       n: 1
     - nome: Palácio do Planalto. Anexo II
       n: 1
-    ultimo: '2026-12-21'
+    ultimo: '2026-12-23'
     recentes:
+    - data: '2026-12-23'
+      hora: '10:00'
+      titulo: André de Paula, Ministro de Estado da Agricultura e Pecuária
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: André de Paula
+        entidade: Ministro de Estado da Agricultura e Pecuária
+    - data: '2026-12-22'
+      hora: '14:00'
+      titulo: Edvandir Felix de Paiva, Presidente da Associação Nacional dos Delegados de Polícia Federal (ADPF)
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: Edvandir Felix de Paiva
+        entidade: Presidente da Associação Nacional dos Delegados de Polícia Federal (ADPF)
+    - data: '2026-12-22'
+      hora: '11:00'
+      titulo: Gisela Potério Santos Saldanha, Procuradora de Justiça do Ministério Público de Minas Gerais
+      tipo: audiencia
+      local: Palácio do Planalto, Anexo II
+      participantes:
+      - nome: Gisela Potério Santos Saldanha
+        entidade: Procuradora de Justiça do Ministério Público de Minas Gerais
     - data: '2026-12-21'
       hora: '15:00'
       titulo: Daniel Vilela, Governador de Goiás - MDB/GO
@@ -809,28 +820,8 @@ people:
       tipo: audiencia
       local: Palácio do Planalto, Anexo II
       participantes: []
-    - data: '2026-12-17'
-      hora: '16:30'
-      titulo: 3ª Reunião Ordinária do Conselho Estratégico da Câmara de Comércio Exterior - CAMEX
-      tipo: reuniao
-      local: Brasília/DF
-      participantes: []
-    - data: '2026-12-17'
-      hora: '13:00'
-      titulo: Cerimônia de Apresentação dos Oficiais Generais Promovidos
-      tipo: evento
-      local: Brasília/DF
-      participantes: []
-    - data: '2026-12-17'
-      hora: '10:00'
-      titulo: Solenidade de apresentação e entrega de armamentos da Polícia Rodoviária Federal
-      tipo: evento
-      local: Brasília/DF
-      participantes: []
-    dias_nao_lidos: 6
+    dias_nao_lidos: 0
     dias:
-      vice/2026-09-26: []
-      vice/2026-09-26-b1: []
       vice/2026-09-27: []
       vice/2026-09-27-b1: []
       vice/2026-09-28: []
@@ -1155,6 +1146,23 @@ people:
         titulo: Daniel Vilela, Governador de Goiás - MDB/GO
         local: Palácio do Planalto, Anexo II
       vice/2026-12-21-b1: []
+      vice/2026-12-22:
+      - hora: '11:00'
+        titulo: Gisela Potério Santos Saldanha, Procuradora de Justiça do Ministério Público de Minas Gerais
+        local: Palácio do Planalto, Anexo II
+      - hora: '14:00'
+        titulo: Edvandir Felix de Paiva, Presidente da Associação Nacional dos Delegados de Polícia Federal (ADPF)
+        local: Palácio do Planalto, Anexo II
+      vice/2026-12-22-b1: []
+      vice/2026-12-23:
+      - hora: '10:00'
+        titulo: André de Paula, Ministro de Estado da Agricultura e Pecuária
+        local: Palácio do Planalto, Anexo II
+      vice/2026-12-23-b1: []
+      vice/2026-12-24: []
+      vice/2026-12-24-b1: []
+      vice/2026-12-25: []
+      vice/2026-12-25-b1: []
 log:
-- 'br-p-luiz-inacio-lula-da-silva: 164 compromissos em 48 dias (3 dias não lidos)'
-- 'br-p-geraldo-alckmin: 50 compromissos em 26 dias (6 dias não lidos)'
+- 'br-p-luiz-inacio-lula-da-silva: 159 compromissos em 47 dias (0 dias não lidos)'
+- 'br-p-geraldo-alckmin: 53 compromissos em 28 dias (0 dias não lidos)'

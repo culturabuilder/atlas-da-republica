@@ -1,22 +1,22 @@
 # GERADO por etl/historico.py. Não edite à mão.
-generated_at: '2026-12-24T17:00:35Z'
+generated_at: '2026-12-25T16:25:14Z'
 fonte: wikidata.org — P39 (cargo ocupado) com qualificadores P580/P582/P585/P1365/P1366/P2868 via busca haswbstatement; ou
   P488/P169/P1037 no item do órgão (rota org_item); desde 1985
 resumo:
-  cargos_com_historico: 62
+  cargos_com_historico: 66
   cargos_por_rota:
     busca: 8
-    mapa: 40
+    mapa: 43
     org_item: 7
-    override: 7
+    override: 8
   cargos_sem_qid: 80
-  cargos_vazios_no_wikidata: 9
+  cargos_vazios_no_wikidata: 5
   qids_invalidos: {}
-  mandatos: 531
-  mandatos_com_inicio_e_fim: 459
-  mandatos_sem_data: 182
-  mediana_geral_dias: 526
-  atualizados: 18
+  mandatos: 573
+  mandatos_com_inicio_e_fim: 493
+  mandatos_sem_data: 203
+  mediana_geral_dias: 549
+  atualizados: 21
   sem_qid:
     - br-ana-diretor
     - br-ana-dirigente
@@ -100,10 +100,6 @@ resumo:
     - br-tribunal-superior-do-trabalho-presidente
   vazios:
     - br-ipea-dirigente
-    - br-ministro-de-estado-da-gestao
-    - br-ministro-de-estado-da-integracao-e-do-desenvolvimento-regional
-    - br-tribunal-superior-eleitoral-presidente
-    - br-vice-presidente-da-republica
     - br-agencia-espacial-brasileira-dirigente
     - br-anp-dirigente
     - br-procurador-geral-da-uniao
@@ -3039,14 +3035,14 @@ cargos:
         nome: Maílson da Nóbrega
       - qid: Q3069477
         nome: Fernando José de Portugal e Castro
-      - qid: Q9594135
-        nome: Alberto Andrade de Queirós
       - qid: Q10341519
         nome: Orlando Bandeira Vilela
       - qid: Q10340898
         nome: Onaldo Brancante Machado
       - qid: Q10324189
         nome: Manuel Guilherme da Silveira Filho
+      - qid: Q9594135
+        nome: Alberto Andrade de Queirós
       - qid: Q10346895
         nome: Paulo de Lira Tavares
       - qid: Q10270754
@@ -3077,6 +3073,34 @@ cargos:
         nome: Waldyr Ramos Borges
       - qid: Q10311974
         nome: João Paulo Bezerra de Seixas
+  br-ministro-de-estado-da-gestao:
+    qid: Q116778083
+    rota: mapa
+    nome: Ministro de Estado da Gestão e da Inovação em Serviços Públicos
+    ocupantes: 1
+    mandatos_n: 1
+    mediana_dias: null
+    mandatos:
+      - qid: Q96140229
+        nome: Esther Dweck
+        inicio: '2023-01-01'
+        fim: null
+        interino: false
+        substituiu: Q56347746
+        substituido_por: null
+        nascimento: '1977-05-23'
+        morte: null
+        dias: null
+        presidente: Lula
+        papel: null
+    por_presidente:
+      Lula: 1
+    ocupante_atual: Esther Dweck
+    wikidata_mais_recente: Esther Dweck
+    wikidata_atualizado: true
+    ocupante_atual_no_wikidata: true
+    sem_data_n: 0
+    sem_data: []
   br-ministro-de-estado-da-igualdade-racial:
     qid: Q115950130
     rota: mapa
@@ -3132,6 +3156,124 @@ cargos:
     sem_data:
       - qid: Q10272045
         nome: Eloi Ferreira Araújo
+  br-ministro-de-estado-da-integracao-e-do-desenvolvimento-regional:
+    qid: Q59346263
+    rota: mapa
+    nome: Ministro de Estado da Integração e do Desenvolvimento Regional
+    ocupantes: 8
+    mandatos_n: 8
+    mediana_dias: 694
+    mandatos:
+      - qid: Q100275893
+        nome: Mary Dayse Kinzo
+        inicio: '2002-04-05'
+        fim: '2002-06-06'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: null
+        morte: null
+        dias: 62
+        presidente: Fernando Henrique Cardoso
+        papel: null
+      - qid: Q10288607
+        nome: Geddel Vieira Lima
+        inicio: '2007-03-16'
+        fim: '2010-03-31'
+        interino: false
+        substituiu: Q10347362
+        substituido_por: Q10312197
+        nascimento: '1959-03-18'
+        morte: null
+        dias: 1111
+        presidente: Lula
+        papel: null
+      - qid: Q10281269
+        nome: Fernando Bezerra Coelho
+        inicio: '2011-01-01'
+        fim: '2013-10-01'
+        interino: false
+        substituiu: Q10312197
+        substituido_por: Q16940032
+        nascimento: '1957-12-07'
+        morte: null
+        dias: 1004
+        presidente: Dilma Rousseff
+        papel: null
+      - qid: Q100466653
+        nome: Carlos Antônio Vieira Fernandes
+        inicio: '2016-03-02'
+        fim: '2016-04-16'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1961'
+        morte: null
+        dias: 45
+        presidente: Dilma Rousseff
+        papel: null
+      - qid: Q3784499
+        nome: Helder Barbalho
+        inicio: '2016-05-12'
+        fim: '2018-04-06'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1979-05-18'
+        morte: null
+        dias: 694
+        presidente: Michel Temer
+        papel: null
+      - qid: Q51882586
+        nome: Pádua Andrade
+        inicio: '2018-04-10'
+        fim: '2018-12-31'
+        interino: false
+        substituiu: Q3784499
+        substituido_por: Q60395001
+        nascimento: '1969'
+        morte: null
+        dias: 265
+        presidente: Michel Temer
+        papel: null
+      - qid: Q10364098
+        nome: Rogério Marinho
+        inicio: '2020-02-11'
+        fim: '2022-03-31'
+        interino: false
+        substituiu: Q60395001
+        substituido_por: Q111446676
+        nascimento: '1963-11-26'
+        morte: null
+        dias: 779
+        presidente: Jair Bolsonaro
+        papel: null
+      - qid: Q9095459
+        nome: Waldez Góes
+        inicio: '2023-01-01'
+        fim: null
+        interino: false
+        substituiu: Q111446676
+        substituido_por: null
+        nascimento: '1961-10-29'
+        morte: null
+        dias: null
+        presidente: Lula
+        papel: null
+    por_presidente:
+      Fernando Henrique Cardoso: 1
+      Lula: 2
+      Dilma Rousseff: 2
+      Michel Temer: 2
+      Jair Bolsonaro: 1
+    ocupante_atual: Antônio Waldez Góes da Silva
+    wikidata_mais_recente: Waldez Góes
+    wikidata_atualizado: true
+    ocupante_atual_no_wikidata: true
+    sem_data_n: 1
+    sem_data:
+      - qid: Q2130127
+        nome: Ramez Tebet
   br-ministro-de-estado-da-justica-e-seguranca-publica:
     qid: Q18176440
     rota: mapa
@@ -7481,6 +7623,455 @@ cargos:
     wikidata_mais_recente: Estela Aranha
     wikidata_atualizado: false
     ocupante_atual_no_wikidata: false
+    sem_data_n: 0
+    sem_data: []
+  br-tribunal-superior-eleitoral-presidente:
+    qid: Q16474031
+    rota: mapa
+    nome: Presidente do Tribunal Superior Eleitoral
+    ocupantes: 22
+    mandatos_n: 23
+    mediana_dias: 2576
+    mandatos:
+      - qid: Q140369574
+        nome: null
+        inicio: '1977'
+        fim: '1992'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1922-10-06'
+        morte: '2004-03-15'
+        dias: 5478
+        papel: null
+      - qid: Q113623267
+        nome: Frank Poulsen
+        inicio: '1985'
+        fim: '1997'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1927-09-08'
+        morte: '2020-05-27'
+        dias: 4383
+        papel: null
+      - qid: Q113622262
+        nome: Henning Funch Jensen
+        inicio: '1986'
+        fim: '1993'
+        interino: false
+        substituiu: null
+        substituido_por: Q113627150
+        nascimento: '1924-11-23'
+        morte: '2007-09-21'
+        dias: 2557
+        papel: null
+      - qid: Q9140348
+        nome: Adam Strzembosz
+        inicio: 1990-07
+        fim: '1998-10-17'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1930-09-11'
+        morte: '2025-10-10'
+        dias: 3030
+        papel: null
+      - qid: Q1317025
+        nome: Georgina Theodora Wood
+        inicio: '1991'
+        fim: null
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1947-06-08'
+        morte: null
+        dias: null
+        papel: null
+      - qid: Q7160380
+        nome: Peer Lorenzen
+        inicio: '1992'
+        fim: '1994'
+        interino: false
+        substituiu: null
+        substituido_por: Q113627494
+        nascimento: '1944-05-20'
+        morte: null
+        dias: 731
+        papel: null
+      - qid: Q113627494
+        nome: Bjarne Christensen
+        inicio: '1994'
+        fim: '2016'
+        interino: false
+        substituiu: Q7160380
+        substituido_por: Q113627514
+        nascimento: '1948-07-25'
+        morte: null
+        dias: 8035
+        papel: null
+      - qid: Q72551
+        nome: Jutta Limbach
+        inicio: '1994-03-24'
+        fim: '2002-04-10'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1934-03-27'
+        morte: '2016-09-10'
+        dias: 2939
+        papel: null
+      - qid: Q12355477
+        nome: Sven Ziegler
+        inicio: '1995'
+        fim: '2005'
+        interino: false
+        substituiu: null
+        substituido_por: Q113579457
+        nascimento: '1935-10-20'
+        morte: null
+        dias: 3653
+        papel: null
+      - qid: Q137176974
+        nome: Gordana Mihailović
+        inicio: '2001'
+        fim: '2005'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1954-06-21'
+        morte: null
+        dias: 1461
+        papel: null
+      - qid: Q113579457
+        nome: Bent Carlsen
+        inicio: '2005'
+        fim: '2020'
+        interino: false
+        substituiu: Q12355477
+        substituido_por: Q123513907
+        nascimento: '1952-03-29'
+        morte: null
+        dias: 5478
+        papel: null
+      - qid: Q132798447
+        nome: null
+        inicio: '2006'
+        fim: null
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1952-04-08'
+        morte: null
+        dias: null
+        papel: null
+      - qid: Q50505522
+        nome: Kaïta Kayentao Diallo
+        inicio: 2006-05
+        fim: '2011-01-01'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: null
+        morte: null
+        dias: 1706
+        papel: null
+      - qid: Q25486737
+        nome: Georgi Kolev
+        inicio: '2009-07-02'
+        fim: '2010-11-22'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1966-10-23'
+        morte: null
+        dias: 508
+        papel: null
+      - qid: Q1761341
+        nome: Peter Heine
+        inicio: 2010-04
+        fim: 2021-12
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1957'
+        morte: null
+        dias: 4262
+        papel: null
+      - qid: Q127698921
+        nome: Efrat Laxer
+        inicio: 2012-04
+        fim: '2019-04-21'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1958'
+        morte: null
+        dias: 2576
+        papel: null
+      - qid: Q113627514
+        nome: Helle Bertung
+        inicio: '2016-08-01'
+        fim: '2021-12-31'
+        interino: false
+        substituiu: Q113627494
+        substituido_por: Q113627546
+        nascimento: null
+        morte: null
+        dias: 1978
+        papel: null
+      - qid: Q115271938
+        nome: Emmanuel Ndjere
+        inicio: '2018-02-02'
+        fim: '2020-08-10'
+        interino: false
+        substituiu: null
+        substituido_por: Q115264898
+        nascimento: '1960'
+        morte: null
+        dias: 920
+        papel: null
+      - qid: Q126708431
+        nome: Hadass Yahalom
+        inicio: 2019-04
+        fim: null
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1967'
+        morte: null
+        dias: null
+        papel: null
+      - qid: Q123513907
+        nome: Carsten Kristian Vollmer
+        inicio: '2020-09-01'
+        fim: null
+        interino: false
+        substituiu: Q113579457
+        substituido_por: null
+        nascimento: null
+        morte: null
+        dias: null
+        papel: null
+      - qid: Q113627546
+        nome: null
+        inicio: '2022-01-01'
+        fim: null
+        interino: false
+        substituiu: Q113627514
+        substituido_por: null
+        nascimento: null
+        morte: null
+        dias: null
+        papel: null
+      - qid: Q116693204
+        nome: Katrin Rieke
+        inicio: 2022-10
+        fim: '2025-12-31'
+        interino: false
+        substituiu: Q1761341
+        substituido_por: null
+        nascimento: '1971-02-17'
+        morte: null
+        dias: 1187
+        papel: null
+      - qid: Q116693204
+        nome: Katrin Rieke
+        inicio: '2026-01-01'
+        fim: null
+        interino: false
+        substituiu: Q15855044
+        substituido_por: null
+        nascimento: '1971-02-17'
+        morte: null
+        dias: null
+        papel: null
+    por_presidente: {}
+    ocupante_atual: Nunes Marques
+    wikidata_mais_recente: Katrin Rieke
+    wikidata_atualizado: false
+    ocupante_atual_no_wikidata: false
+    sem_data_n: 20
+    sem_data:
+      - qid: Q17279884
+        nome: Carlo Biotti
+      - qid: Q307627
+        nome: Öwezgeldi Ataýew
+      - qid: Q26258795
+        nome: Dimitrie Ralet
+      - qid: Q106763721
+        nome: Teodor Boyan
+      - qid: Q138820720
+        nome: null
+      - qid: Q117830140
+        nome: Boscheron Des Portes
+      - qid: Q136214714
+        nome: Kaupo Kruusvee
+      - qid: Q132833468
+        nome: Liivi Loide
+      - qid: Q125802951
+        nome: null
+      - qid: Q136214707
+        nome: Kristjan Siigur
+      - qid: Q97919939
+        nome: Jørgen Jensen
+      - qid: Q139937654
+        nome: Fatoma Théra
+      - qid: Q142887023
+        nome: null
+      - qid: Q136207507
+        nome: Liina Naaber-Kivisoo
+      - qid: Q3164332
+        nome: Jean-Baptiste Pajot
+      - qid: Q135957208
+        nome: Dije Abdu Aboki
+      - qid: Q138319592
+        nome: null
+      - qid: Q59287067
+        nome: null
+      - qid: Q141592498
+        nome: Beatrice Ntuba
+      - qid: Q120635160
+        nome: Jules Malrieu
+  br-vice-presidente-da-republica:
+    qid: Q2978540
+    rota: override
+    nome: Vice-Presidente da República
+    ocupantes: 8
+    mandatos_n: 10
+    mediana_dias: 1460
+    mandatos:
+      - qid: Q2568957
+        nome: Aureliano Chaves
+        inicio: '1979-03-15'
+        fim: '1985-03-15'
+        interino: false
+        substituiu: Q2598383
+        substituido_por: Q244997
+        nascimento: '1929-01-13'
+        morte: '2003-04-30'
+        dias: 2192
+        presidente: null
+        papel: null
+      - qid: Q244997
+        nome: José Sarney
+        inicio: '1985-03-15'
+        fim: '1985-04-21'
+        interino: false
+        substituiu: Q2568957
+        substituido_por: Q485946
+        nascimento: '1930-04-24'
+        morte: null
+        dias: 37
+        presidente: José Sarney
+        papel: null
+      - qid: Q485946
+        nome: Itamar Franco
+        inicio: '1990-03-15'
+        fim: '1992-12-29'
+        interino: false
+        substituiu: Q244997
+        substituido_por: Q2421842
+        nascimento: '1930-06-28'
+        morte: '2011-04-02'
+        dias: 1020
+        presidente: Fernando Collor
+        papel: null
+      - qid: Q2421842
+        nome: Marco Maciel
+        inicio: '1995-01-01'
+        fim: '1998-12-31'
+        interino: false
+        substituiu: Q485946
+        substituido_por: Q2421842
+        nascimento: '1940-07-21'
+        morte: '2021-06-12'
+        dias: 1460
+        presidente: Fernando Henrique Cardoso
+        papel: null
+      - qid: Q2421842
+        nome: Marco Maciel
+        inicio: '1999-01-01'
+        fim: '2002-12-31'
+        interino: false
+        substituiu: Q2421842
+        substituido_por: Q349583
+        nascimento: '1940-07-21'
+        morte: '2021-06-12'
+        dias: 1460
+        presidente: Fernando Henrique Cardoso
+        papel: null
+      - qid: Q349583
+        nome: José Alencar
+        inicio: '2003-01-01'
+        fim: '2006-12-31'
+        interino: false
+        substituiu: Q2421842
+        substituido_por: Q349583
+        nascimento: '1931-10-17'
+        morte: '2011-03-29'
+        dias: 1460
+        presidente: Lula
+        papel: null
+      - qid: Q349583
+        nome: José Alencar
+        inicio: '2007-01-01'
+        fim: '2010-12-31'
+        interino: false
+        substituiu: Q349583
+        substituido_por: Q463533
+        nascimento: '1931-10-17'
+        morte: '2011-03-29'
+        dias: 1460
+        presidente: Lula
+        papel: null
+      - qid: Q463533
+        nome: Michel Temer
+        inicio: '2011-01-01'
+        fim: '2016-08-30'
+        interino: false
+        substituiu: Q349583
+        substituido_por: Q52871852
+        nascimento: '1940-09-23'
+        morte: null
+        dias: 2068
+        presidente: Dilma Rousseff
+        papel: null
+      - qid: Q52871852
+        nome: Hamilton Mourão
+        inicio: '2019-01-01'
+        fim: '2022-12-31'
+        interino: false
+        substituiu: Q463533
+        substituido_por: Q964493
+        nascimento: '1953-08-15'
+        morte: null
+        dias: 1460
+        presidente: Jair Bolsonaro
+        papel: null
+      - qid: Q964493
+        nome: Geraldo Alckmin
+        inicio: '2023-01-01'
+        fim: '2026-12-31'
+        interino: false
+        substituiu: Q52871852
+        substituido_por: null
+        nascimento: '1952-11-07'
+        morte: null
+        dias: 1460
+        presidente: Lula
+        papel: null
+    por_presidente:
+      José Sarney: 1
+      Fernando Collor: 1
+      Fernando Henrique Cardoso: 2
+      Lula: 3
+      Dilma Rousseff: 1
+      Jair Bolsonaro: 1
+    ocupante_atual: Geraldo Alckmin
+    wikidata_mais_recente: Geraldo Alckmin
+    wikidata_atualizado: true
+    ocupante_atual_no_wikidata: true
     sem_data_n: 0
     sem_data: []
   br-anvisa-dirigente:
