@@ -1,21 +1,21 @@
 # GERADO por etl/historico.py. Não edite à mão.
-generated_at: '2026-12-25T16:25:14Z'
+generated_at: '2026-12-26T15:43:10Z'
 fonte: wikidata.org — P39 (cargo ocupado) com qualificadores P580/P582/P585/P1365/P1366/P2868 via busca haswbstatement; ou
   P488/P169/P1037 no item do órgão (rota org_item); desde 1985
 resumo:
-  cargos_com_historico: 66
+  cargos_com_historico: 64
   cargos_por_rota:
-    busca: 8
+    busca: 7
     mapa: 43
     org_item: 7
-    override: 8
+    override: 7
   cargos_sem_qid: 80
-  cargos_vazios_no_wikidata: 5
+  cargos_vazios_no_wikidata: 7
   qids_invalidos: {}
-  mandatos: 573
-  mandatos_com_inicio_e_fim: 493
-  mandatos_sem_data: 203
-  mediana_geral_dias: 549
+  mandatos: 569
+  mandatos_com_inicio_e_fim: 489
+  mandatos_sem_data: 196
+  mediana_geral_dias: 546
   atualizados: 21
   sem_qid:
     - br-ana-diretor
@@ -100,6 +100,8 @@ resumo:
     - br-tribunal-superior-do-trabalho-presidente
   vazios:
     - br-ipea-dirigente
+    - br-procurador-geral-da-republica
+    - br-supremo-tribunal-federal-presidente
     - br-agencia-espacial-brasileira-dirigente
     - br-anp-dirigente
     - br-procurador-geral-da-uniao
@@ -416,10 +418,14 @@ cargos:
     wikidata_mais_recente: Tarciana Medeiros
     wikidata_atualizado: true
     ocupante_atual_no_wikidata: true
-    sem_data_n: 1
+    sem_data_n: 3
     sem_data:
       - qid: Q10284900
         nome: Francisco Jê Acaiaba de Montezuma
+      - qid: Q10330047
+        nome: Militão Máximo de Sousa
+      - qid: Q10330048
+        nome: Militão Máximo de Sousa Júnior
   br-bndes-dirigente:
     qid: Q98973126
     rota: busca
@@ -808,8 +814,10 @@ cargos:
     wikidata_mais_recente: Carlos Antônio Vieira Fernandes
     wikidata_atualizado: true
     ocupante_atual_no_wikidata: true
-    sem_data_n: 0
-    sem_data: []
+    sem_data_n: 1
+    sem_data:
+      - qid: Q10330048
+        nome: Militão Máximo de Sousa Júnior
   br-diretor-do-banco-central:
     qid: Q109920163
     rota: mapa
@@ -7083,54 +7091,6 @@ cargos:
     ocupante_atual_no_wikidata: true
     sem_data_n: 0
     sem_data: []
-  br-procurador-geral-da-republica:
-    qid: Q3657008
-    rota: override
-    nome: Procurador-Geral da República
-    ocupantes: 3
-    mandatos_n: 3
-    mediana_dias: 730
-    mandatos:
-      - qid: Q9786379
-        nome: Claudio Lemos Fonteles
-        inicio: '2003-06-30'
-        fim: '2005-06-29'
-        interino: false
-        substituiu: Q10289038
-        substituido_por: Q16336717
-        nascimento: '1946-10-11'
-        morte: null
-        dias: 730
-        papel: null
-      - qid: Q65167291
-        nome: Augusto Aras
-        inicio: '2019-09-26'
-        fim: '2023-09-26'
-        interino: false
-        substituiu: Q85868499
-        substituido_por: null
-        nascimento: '1958-12-04'
-        morte: null
-        dias: 1461
-        papel: null
-      - qid: Q122888944
-        nome: Elizeta Ramos
-        inicio: '2023-09-24'
-        fim: '2023-12-18'
-        interino: false
-        substituiu: null
-        substituido_por: null
-        nascimento: '1954-08-29'
-        morte: null
-        dias: 85
-        papel: null
-    por_presidente: {}
-    ocupante_atual: Paulo Gustavo Gonet Branco
-    wikidata_mais_recente: Elizeta Ramos
-    wikidata_atualizado: false
-    ocupante_atual_no_wikidata: false
-    sem_data_n: 0
-    sem_data: []
   br-secretario-do-tesouro-nacional:
     qid: Q120506843
     rota: mapa
@@ -7443,52 +7403,6 @@ cargos:
         nome: Antonio Cezar Peluso
       - qid: Q3624713
         nome: Marco Aurélio Mello
-  br-supremo-tribunal-federal-presidente:
-    qid: Q125897117
-    rota: busca
-    nome: Presidente do Supremo Tribunal Federal
-    ocupantes: 1
-    mandatos_n: 1
-    mediana_dias: 704
-    mandatos:
-      - qid: Q7724193
-        nome: Luís Roberto Barroso
-        inicio: '2023-09-28'
-        fim: 2025-09
-        interino: false
-        substituiu: null
-        substituido_por: null
-        nascimento: '1958-03-11'
-        morte: null
-        dias: 704
-        papel: null
-    por_presidente: {}
-    ocupante_atual: Edson Fachin
-    wikidata_mais_recente: Luís Roberto Barroso
-    wikidata_atualizado: false
-    ocupante_atual_no_wikidata: false
-    sem_data_n: 10
-    sem_data:
-      - qid: Q10266077
-        nome: Dias Toffoli
-      - qid: Q3051421
-        nome: Ellen Gracie Northfleet
-      - qid: Q2362405
-        nome: Gilmar Mendes
-      - qid: Q83019
-        nome: Cármen Lúcia
-      - qid: Q10364534
-        nome: Rosa Weber
-      - qid: Q3624733
-        nome: Luiz Fux
-      - qid: Q867733
-        nome: Joaquim Barbosa
-      - qid: Q7322696
-        nome: Ricardo Lewandowski
-      - qid: Q3625473
-        nome: Antonio Cezar Peluso
-      - qid: Q3509658
-        nome: Carlos Ayres Britto
   br-tribunal-superior-do-trabalho-ministro:
     qid: Q103815244
     rota: mapa

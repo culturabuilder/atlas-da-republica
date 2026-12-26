@@ -1,16 +1,16 @@
 # GERADO por etl/falabr.py. Não edite à mão.
-generated_at: '2026-12-25'
+generated_at: '2026-12-26'
 ano: 2026
 fonte: Fala.BR (Lei 12.527/2011), dados abertos da Controladoria-Geral da União
 nota: 'Pedidos de acesso à informação de esfera federal registrados no ano. A taxa de negativa olha só os pedidos que o órgão decidiu sobre informação que
   lhe cabia: ''informação inexistente'' e ''não tem competência'' são contados à parte, porque somá-los inflaria a opacidade de quem apenas recebeu pedido
   endereçado errado. Recurso é atribuído ao órgão reclamado, não a quem julga. Taxa só é calculada com 20 decisões ou mais.'
 resumo:
-  pedidos: 83759
+  pedidos: 83782
   orgaos: 322
   orgaos_casados: 286
-  recursos: 11977
-  decididos: 75200
+  recursos: 11980
+  decididos: 75223
   pct_negado_ou_parcial_geral: 20.6
   orgaos_com_taxa: 283
 mais_negam:
@@ -82,9 +82,9 @@ mais_negam:
   recursos: 5
 - orgao: ANAC – Agência Nacional de Aviação Civil
   node: br-anac
-  pedidos: 390
-  decididos: 338
-  pct_negado_ou_parcial: 43.5
+  pedidos: 393
+  decididos: 341
+  pct_negado_ou_parcial: 43.7
   recursos: 64
 - orgao: FIOCRUZ – Fundação Oswaldo Cruz
   node: br-fiocruz
@@ -211,7 +211,7 @@ orgaos:
     duplicada: 11
     outra: 0
     prorrogados: 405
-    recursos: 481
+    recursos: 484
     decididos: 2548
     pct_negado_ou_parcial: 11.3
     pct_prorrogado: 14.2
@@ -427,8 +427,8 @@ orgaos:
       n: 132
   ANEEL – Agência Nacional de Energia Elétrica:
     node: br-aneel
-    pedidos: 1502
-    concedido: 1041
+    pedidos: 1505
+    concedido: 1044
     negado: 184
     parcial: 99
     inexistente: 80
@@ -438,12 +438,12 @@ orgaos:
     outra: 0
     prorrogados: 153
     recursos: 98
-    decididos: 1324
-    pct_negado_ou_parcial: 21.4
+    decididos: 1327
+    pct_negado_ou_parcial: 21.3
     pct_prorrogado: 10.2
     motivos_top:
     - motivo: "\0"
-      n: 1482
+      n: 1485
     - motivo: 'Base Legal desta resposta: art. 7º, § 3º, da LAI, art. 3º e art. 55 do'
       n: 4
     - motivo: Dados pessoais.
@@ -454,7 +454,7 @@ orgaos:
     - assunto: Energia
       n: 607
     - assunto: Informações processuais
-      n: 392
+      n: 395
     - assunto: Transparência e acesso à informação
       n: 254
     - assunto: Autorização, Regulação e Fiscalização
@@ -495,23 +495,23 @@ orgaos:
       n: 195
   CEX – Comando do Exército:
     node: null
-    pedidos: 1362
-    concedido: 951
+    pedidos: 1364
+    concedido: 952
     negado: 162
-    parcial: 42
+    parcial: 43
     inexistente: 119
     sem_competencia: 18
     fora_da_lai: 20
     duplicada: 50
     outra: 0
-    prorrogados: 546
+    prorrogados: 548
     recursos: 390
-    decididos: 1155
+    decididos: 1157
     pct_negado_ou_parcial: 17.7
-    pct_prorrogado: 40.1
+    pct_prorrogado: 40.2
     motivos_top:
     - motivo: "\0"
-      n: 1299
+      n: 1301
     - motivo: Informamos que a demanda, nos termos em que foi redigida, não pode ser
       n: 10
     - motivo: a documentação solicitada contém informações pessoais de terceiro, cuj
@@ -520,7 +520,7 @@ orgaos:
       n: 6
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 1362
+      n: 1364
   MRE – Ministério das Relações Exteriores:
     node: br-ministerio-das-relacoes-exteriores
     pedidos: 1342
@@ -779,6 +779,40 @@ orgaos:
       n: 119
     - assunto: Gestão Pública
       n: 77
+  IBAMA – Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis:
+    node: br-ibama
+    pedidos: 878
+    concedido: 609
+    negado: 67
+    parcial: 88
+    inexistente: 24
+    sem_competencia: 25
+    fora_da_lai: 39
+    duplicada: 26
+    outra: 0
+    prorrogados: 150
+    recursos: 72
+    decididos: 764
+    pct_negado_ou_parcial: 20.3
+    pct_prorrogado: 17.1
+    motivos_top:
+    - motivo: "\0"
+      n: 874
+    - motivo: Preservação de identidade de servidores que atuam diretamente em ativi
+      n: 1
+    - motivo: Requerente deseja acesso a documentos pessoais de servidor falecido. N
+      n: 1
+    - motivo: o interessado não comprovou sua identidade, seja por documentos anexos
+      n: 1
+    assuntos_top:
+    - assunto: Meio ambiente
+      n: 304
+    - assunto: Proteção ambiental
+      n: 178
+    - assunto: Biodiversidade
+      n: 143
+    - assunto: Transparência e acesso à informação
+      n: 100
   MAPA - Ministério da Agricultura e Pecuária:
     node: br-ministerio-da-agricultura-e-pecuaria
     pedidos: 878
@@ -807,40 +841,6 @@ orgaos:
       n: 91
     - assunto: Defesa e vigilância sanitária
       n: 85
-  IBAMA – Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis:
-    node: br-ibama
-    pedidos: 872
-    concedido: 604
-    negado: 66
-    parcial: 88
-    inexistente: 24
-    sem_competencia: 25
-    fora_da_lai: 39
-    duplicada: 26
-    outra: 0
-    prorrogados: 148
-    recursos: 72
-    decididos: 758
-    pct_negado_ou_parcial: 20.3
-    pct_prorrogado: 17.0
-    motivos_top:
-    - motivo: "\0"
-      n: 868
-    - motivo: Preservação de identidade de servidores que atuam diretamente em ativi
-      n: 1
-    - motivo: Requerente deseja acesso a documentos pessoais de servidor falecido. N
-      n: 1
-    - motivo: o interessado não comprovou sua identidade, seja por documentos anexos
-      n: 1
-    assuntos_top:
-    - assunto: Meio ambiente
-      n: 303
-    - assunto: Proteção ambiental
-      n: 176
-    - assunto: Biodiversidade
-      n: 142
-    - assunto: Transparência e acesso à informação
-      n: 99
   FNDE – Fundo Nacional de Desenvolvimento da Educação:
     node: br-fnde
     pedidos: 846
@@ -1559,10 +1559,10 @@ orgaos:
       n: 13
   ANAC – Agência Nacional de Aviação Civil:
     node: br-anac
-    pedidos: 390
-    concedido: 191
+    pedidos: 393
+    concedido: 192
     negado: 9
-    parcial: 138
+    parcial: 140
     inexistente: 29
     sem_competencia: 7
     fora_da_lai: 2
@@ -1570,15 +1570,15 @@ orgaos:
     outra: 0
     prorrogados: 29
     recursos: 64
-    decididos: 338
-    pct_negado_ou_parcial: 43.5
+    decididos: 341
+    pct_negado_ou_parcial: 43.7
     pct_prorrogado: 7.4
     motivos_top:
     - motivo: "\0"
-      n: 390
+      n: 393
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 382
+      n: 385
     - assunto: Transporte Aéreo
       n: 7
     - assunto: Cadastros e Documentação
@@ -2807,6 +2807,36 @@ orgaos:
       n: 23
     - assunto: Educação Superior
       n: 10
+  UFMT – Fundação Universidade Federal de Mato Grosso:
+    node: br-fundacao-universidade-federal-de-mato-grosso
+    pedidos: 207
+    concedido: 152
+    negado: 2
+    parcial: 9
+    inexistente: 10
+    sem_competencia: 6
+    fora_da_lai: 17
+    duplicada: 11
+    outra: 0
+    prorrogados: 59
+    recursos: 32
+    decididos: 163
+    pct_negado_ou_parcial: 6.7
+    pct_prorrogado: 28.5
+    motivos_top:
+    - motivo: "\0"
+      n: 206
+    - motivo: Considerando o Ofício nº 1/2026/SIC/UFMT (8807894), referente ao pedid
+      n: 1
+    assuntos_top:
+    - assunto: Estudos e Pesquisas
+      n: 36
+    - assunto: Gestão Pública
+      n: 31
+    - assunto: Cadastros e Documentação
+      n: 26
+    - assunto: Concursos e processos seletivos
+      n: 25
   MPO - Ministério do Planejamento e Orçamento:
     node: br-ministerio-do-planejamento-e-orcamento
     pedidos: 207
@@ -2835,36 +2865,6 @@ orgaos:
       n: 20
     - assunto: Concursos e processos seletivos
       n: 12
-  UFMT – Fundação Universidade Federal de Mato Grosso:
-    node: br-fundacao-universidade-federal-de-mato-grosso
-    pedidos: 206
-    concedido: 151
-    negado: 2
-    parcial: 9
-    inexistente: 10
-    sem_competencia: 6
-    fora_da_lai: 17
-    duplicada: 11
-    outra: 0
-    prorrogados: 59
-    recursos: 32
-    decididos: 162
-    pct_negado_ou_parcial: 6.8
-    pct_prorrogado: 28.6
-    motivos_top:
-    - motivo: "\0"
-      n: 205
-    - motivo: Considerando o Ofício nº 1/2026/SIC/UFMT (8807894), referente ao pedid
-      n: 1
-    assuntos_top:
-    - assunto: Estudos e Pesquisas
-      n: 36
-    - assunto: Gestão Pública
-      n: 31
-    - assunto: Cadastros e Documentação
-      n: 26
-    - assunto: Concursos e processos seletivos
-      n: 25
   UNIR – Fundação Universidade Federal de Rondônia:
     node: br-fundacao-universidade-federal-de-rondonia
     pedidos: 205
@@ -3039,23 +3039,23 @@ orgaos:
       n: 15
   MPA - Ministério da Pesca e Aquicultura:
     node: br-ministerio-da-pesca-e-aquicultura
-    pedidos: 179
+    pedidos: 180
     concedido: 115
     negado: 5
-    parcial: 33
+    parcial: 34
     inexistente: 17
     sem_competencia: 2
     fora_da_lai: 1
     duplicada: 6
     outra: 0
-    prorrogados: 65
+    prorrogados: 66
     recursos: 23
-    decididos: 153
-    pct_negado_ou_parcial: 24.8
-    pct_prorrogado: 36.3
+    decididos: 154
+    pct_negado_ou_parcial: 25.3
+    pct_prorrogado: 36.7
     motivos_top:
     - motivo: "\0"
-      n: 176
+      n: 177
     - motivo: Dessa forma, as informações solicitadas envolvem dados pessoais e info
       n: 1
     - motivo: Nos termos da Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pesso
@@ -3066,7 +3066,7 @@ orgaos:
     - assunto: Pesca e Aquicultura
       n: 78
     - assunto: Transparência e acesso à informação
-      n: 73
+      n: 74
     - assunto: Concursos e processos seletivos
       n: 11
     - assunto: Gestão Pública
@@ -3279,6 +3279,36 @@ orgaos:
       n: 6
     - assunto: Proteção e Benefícios ao Trabalhador
       n: 5
+  UFT – Fundação Universidade Federal do Tocantins:
+    node: br-fundacao-universidade-federal-do-tocantins
+    pedidos: 170
+    concedido: 136
+    negado: 13
+    parcial: 5
+    inexistente: 2
+    sem_competencia: 2
+    fora_da_lai: 11
+    duplicada: 1
+    outra: 0
+    prorrogados: 20
+    recursos: 38
+    decididos: 154
+    pct_negado_ou_parcial: 11.7
+    pct_prorrogado: 11.8
+    motivos_top:
+    - motivo: "\0"
+      n: 169
+    - motivo: A demandante não comprovou por meio de documento pessoal ser a solicit
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 99
+    - assunto: Concursos e processos seletivos
+      n: 11
+    - assunto: Educação Superior
+      n: 10
+    - assunto: Ações Afirmativas
+      n: 8
   ECT – Empresa Brasileira de Correios e Telégrafos:
     node: br-correios
     pedidos: 169
@@ -3303,36 +3333,6 @@ orgaos:
     assuntos_top:
     - assunto: Transparência e acesso à informação
       n: 169
-  UFT – Fundação Universidade Federal do Tocantins:
-    node: br-fundacao-universidade-federal-do-tocantins
-    pedidos: 169
-    concedido: 135
-    negado: 13
-    parcial: 5
-    inexistente: 2
-    sem_competencia: 2
-    fora_da_lai: 11
-    duplicada: 1
-    outra: 0
-    prorrogados: 20
-    recursos: 38
-    decididos: 153
-    pct_negado_ou_parcial: 11.8
-    pct_prorrogado: 11.8
-    motivos_top:
-    - motivo: "\0"
-      n: 168
-    - motivo: A demandante não comprovou por meio de documento pessoal ser a solicit
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 98
-    - assunto: Concursos e processos seletivos
-      n: 11
-    - assunto: Educação Superior
-      n: 10
-    - assunto: Ações Afirmativas
-      n: 8
   MM - Ministério das Mulheres:
     node: br-ministerio-das-mulheres
     pedidos: 166
@@ -4119,6 +4119,34 @@ orgaos:
       n: 18
     - assunto: Gestão Pública
       n: 13
+  UFRA – Universidade Federal Rural da Amazônia:
+    node: br-universidade-federal-rural-da-amazonia
+    pedidos: 143
+    concedido: 108
+    negado: 6
+    parcial: 7
+    inexistente: 7
+    sem_competencia: 1
+    fora_da_lai: 8
+    duplicada: 6
+    outra: 0
+    prorrogados: 35
+    recursos: 15
+    decididos: 121
+    pct_negado_ou_parcial: 10.7
+    pct_prorrogado: 24.5
+    motivos_top:
+    - motivo: "\0"
+      n: 143
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 22
+    - assunto: Cadastros e Documentação
+      n: 14
+    - assunto: Concursos e processos seletivos
+      n: 13
+    - assunto: Ações Afirmativas
+      n: 12
   IFBA – Instituto Federal de Educação, Ciência e Tecnologia da Bahia:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-da-bahia
     pedidos: 142
@@ -4147,34 +4175,6 @@ orgaos:
       n: 21
     - assunto: Concursos e processos seletivos
       n: 16
-  UFRA – Universidade Federal Rural da Amazônia:
-    node: br-universidade-federal-rural-da-amazonia
-    pedidos: 142
-    concedido: 107
-    negado: 6
-    parcial: 7
-    inexistente: 7
-    sem_competencia: 1
-    fora_da_lai: 8
-    duplicada: 6
-    outra: 0
-    prorrogados: 35
-    recursos: 15
-    decididos: 120
-    pct_negado_ou_parcial: 10.8
-    pct_prorrogado: 24.6
-    motivos_top:
-    - motivo: "\0"
-      n: 142
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 22
-    - assunto: Cadastros e Documentação
-      n: 14
-    - assunto: Concursos e processos seletivos
-      n: 13
-    - assunto: Ações Afirmativas
-      n: 12
   UNIFAL-MG – Universidade Federal de Alfenas:
     node: br-universidade-federal-de-alfenas
     pedidos: 141
@@ -4813,6 +4813,36 @@ orgaos:
       n: 7
     - assunto: Gestão de Pessoas
       n: 7
+  FCP – Fundação Cultural Palmares:
+    node: br-fundacao-cultural-palmares
+    pedidos: 120
+    concedido: 56
+    negado: 4
+    parcial: 17
+    inexistente: 20
+    sem_competencia: 19
+    fora_da_lai: 2
+    duplicada: 2
+    outra: 0
+    prorrogados: 33
+    recursos: 4
+    decididos: 77
+    pct_negado_ou_parcial: 27.3
+    pct_prorrogado: 27.5
+    motivos_top:
+    - motivo: "\0"
+      n: 119
+    - motivo: Da titularidade da informação. As Atas de Autodefinição são documentos
+      n: 1
+    assuntos_top:
+    - assunto: Informações processuais
+      n: 39
+    - assunto: Quilombolas, povos originários e comunidades t
+      n: 17
+    - assunto: Certidões e Declarações
+      n: 15
+    - assunto: Transparência e acesso à informação
+      n: 10
   IFSC – Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-santa-catarina
     pedidos: 120
@@ -4907,36 +4937,6 @@ orgaos:
       n: 15
     - assunto: Bibliotecas e Acervos Públicos
       n: 5
-  FCP – Fundação Cultural Palmares:
-    node: br-fundacao-cultural-palmares
-    pedidos: 119
-    concedido: 55
-    negado: 4
-    parcial: 17
-    inexistente: 20
-    sem_competencia: 19
-    fora_da_lai: 2
-    duplicada: 2
-    outra: 0
-    prorrogados: 33
-    recursos: 4
-    decididos: 76
-    pct_negado_ou_parcial: 27.6
-    pct_prorrogado: 27.7
-    motivos_top:
-    - motivo: "\0"
-      n: 118
-    - motivo: Da titularidade da informação. As Atas de Autodefinição são documentos
-      n: 1
-    assuntos_top:
-    - assunto: Informações processuais
-      n: 38
-    - assunto: Quilombolas, povos originários e comunidades t
-      n: 17
-    - assunto: Certidões e Declarações
-      n: 15
-    - assunto: Transparência e acesso à informação
-      n: 10
   CEFET-MG – Centro Federal de Educação Tecnológica de Minas Gerais:
     node: null
     pedidos: 119
@@ -5406,6 +5406,34 @@ orgaos:
       n: 10
     - assunto: Concursos e processos seletivos
       n: 9
+  MIR - Ministério da Igualdade Racial:
+    node: br-ministerio-da-igualdade-racial
+    pedidos: 104
+    concedido: 74
+    negado: 0
+    parcial: 1
+    inexistente: 19
+    sem_competencia: 1
+    fora_da_lai: 1
+    duplicada: 8
+    outra: 0
+    prorrogados: 45
+    recursos: 3
+    decididos: 75
+    pct_negado_ou_parcial: 1.3
+    pct_prorrogado: 43.3
+    motivos_top:
+    - motivo: "\0"
+      n: 104
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 48
+    - assunto: Ações Afirmativas
+      n: 12
+    - assunto: Quilombolas, povos originários e comunidades t
+      n: 10
+    - assunto: Racismo e Discriminação
+      n: 5
   UFNT - Universidade Federal do Norte do Tocantins:
     node: br-universidade-federal-do-norte-do-tocantins
     pedidos: 103
@@ -5492,34 +5520,6 @@ orgaos:
       n: 17
     - assunto: Defesa da concorrência e do consumidor, defesa
       n: 12
-  MIR - Ministério da Igualdade Racial:
-    node: br-ministerio-da-igualdade-racial
-    pedidos: 103
-    concedido: 73
-    negado: 0
-    parcial: 1
-    inexistente: 19
-    sem_competencia: 1
-    fora_da_lai: 1
-    duplicada: 8
-    outra: 0
-    prorrogados: 44
-    recursos: 3
-    decididos: 74
-    pct_negado_ou_parcial: 1.4
-    pct_prorrogado: 42.7
-    motivos_top:
-    - motivo: "\0"
-      n: 103
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 47
-    - assunto: Ações Afirmativas
-      n: 12
-    - assunto: Quilombolas, povos originários e comunidades t
-      n: 10
-    - assunto: Racismo e Discriminação
-      n: 5
   IPEA - Instituto de Pesquisa Econômica Aplicada:
     node: br-ipea
     pedidos: 102
@@ -6058,8 +6058,8 @@ orgaos:
       n: 89
   IFRO – Instituto Federal de Educação, Ciência e Tecnologia de Rondônia:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-rondonia
-    pedidos: 86
-    concedido: 58
+    pedidos: 88
+    concedido: 60
     negado: 7
     parcial: 3
     inexistente: 10
@@ -6069,12 +6069,12 @@ orgaos:
     outra: 0
     prorrogados: 14
     recursos: 7
-    decididos: 68
-    pct_negado_ou_parcial: 14.7
-    pct_prorrogado: 16.3
+    decididos: 70
+    pct_negado_ou_parcial: 14.3
+    pct_prorrogado: 15.9
     motivos_top:
     - motivo: "\0"
-      n: 85
+      n: 87
     - motivo: 'Considerando que os dados solicitados envolvem informações de saúde — '
       n: 1
     assuntos_top:
@@ -6085,7 +6085,7 @@ orgaos:
     - assunto: Educação Profissional e Tecnológica
       n: 14
     - assunto: Transparência e acesso à informação
-      n: 10
+      n: 11
   CBTU – Companhia Brasileira de Trens Urbanos:
     node: br-companhia-brasileira-de-trens-urbanos
     pedidos: 85
@@ -7828,6 +7828,34 @@ orgaos:
       n: 3
     - assunto: Gestão de Pessoas
       n: 3
+  NUCLEP – Nuclebrás Equipamentos Pesados S.A.:
+    node: br-nuclebras-equipamentos-pesados-s-a
+    pedidos: 32
+    concedido: 27
+    negado: 2
+    parcial: 0
+    inexistente: 3
+    sem_competencia: 0
+    fora_da_lai: 0
+    duplicada: 0
+    outra: 0
+    prorrogados: 8
+    recursos: 2
+    decididos: 29
+    pct_negado_ou_parcial: 6.9
+    pct_prorrogado: 25.0
+    motivos_top:
+    - motivo: "\0"
+      n: 32
+    assuntos_top:
+    - assunto: Gestão Pública
+      n: 9
+    - assunto: Transparência e acesso à informação
+      n: 5
+    - assunto: Gestão de Pessoas
+      n: 5
+    - assunto: Concursos e processos seletivos
+      n: 2
   CODEBA – Companhia das Docas do Estado da Bahia:
     node: br-companhia-das-docas-do-estado-da-bahia
     pedidos: 32
@@ -7883,34 +7911,6 @@ orgaos:
     - assunto: Transparência e acesso à informação
       n: 6
     - assunto: Educação Superior
-      n: 2
-  NUCLEP – Nuclebrás Equipamentos Pesados S.A.:
-    node: br-nuclebras-equipamentos-pesados-s-a
-    pedidos: 31
-    concedido: 26
-    negado: 2
-    parcial: 0
-    inexistente: 3
-    sem_competencia: 0
-    fora_da_lai: 0
-    duplicada: 0
-    outra: 0
-    prorrogados: 7
-    recursos: 2
-    decididos: 28
-    pct_negado_ou_parcial: 7.1
-    pct_prorrogado: 22.6
-    motivos_top:
-    - motivo: "\0"
-      n: 31
-    assuntos_top:
-    - assunto: Gestão Pública
-      n: 9
-    - assunto: Transparência e acesso à informação
-      n: 5
-    - assunto: Gestão de Pessoas
-      n: 5
-    - assunto: Concursos e processos seletivos
       n: 2
   EBSERH - HUCAM-UFES - Hospital Universitário Cassiano Antônio Moraes:
     node: br-ebserh
@@ -9447,7 +9447,7 @@ orgaos:
       n: 1
 nao_casados:
 - orgao: CEX – Comando do Exército
-  pedidos: 1362
+  pedidos: 1364
 - orgao: CMAR – Comando da Marinha
   pedidos: 737
 - orgao: COMAER – Comando da Aeronáutica
