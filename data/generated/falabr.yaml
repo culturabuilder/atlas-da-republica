@@ -1,16 +1,16 @@
 # GERADO por etl/falabr.py. Não edite à mão.
-generated_at: '2026-12-26'
+generated_at: '2026-12-27'
 ano: 2026
 fonte: Fala.BR (Lei 12.527/2011), dados abertos da Controladoria-Geral da União
 nota: 'Pedidos de acesso à informação de esfera federal registrados no ano. A taxa de negativa olha só os pedidos que o órgão decidiu sobre informação que
   lhe cabia: ''informação inexistente'' e ''não tem competência'' são contados à parte, porque somá-los inflaria a opacidade de quem apenas recebeu pedido
   endereçado errado. Recurso é atribuído ao órgão reclamado, não a quem julga. Taxa só é calculada com 20 decisões ou mais.'
 resumo:
-  pedidos: 83782
+  pedidos: 83797
   orgaos: 322
   orgaos_casados: 286
   recursos: 11980
-  decididos: 75223
+  decididos: 75238
   pct_negado_ou_parcial_geral: 20.6
   orgaos_com_taxa: 283
 mais_negam:
@@ -52,9 +52,9 @@ mais_negam:
   recursos: 20
 - orgao: ANP – Agência Nacional do Petróleo, Gás Natural e Biocombustíveis
   node: br-anp
-  pedidos: 714
-  decididos: 637
-  pct_negado_ou_parcial: 50.4
+  pedidos: 718
+  decididos: 641
+  pct_negado_ou_parcial: 50.5
   recursos: 84
 - orgao: MRE – Ministério das Relações Exteriores
   node: br-ministerio-das-relacoes-exteriores
@@ -877,23 +877,23 @@ orgaos:
       n: 27
   CMAR – Comando da Marinha:
     node: null
-    pedidos: 737
-    concedido: 606
+    pedidos: 746
+    concedido: 612
     negado: 57
-    parcial: 21
+    parcial: 24
     inexistente: 26
     sem_competencia: 3
     fora_da_lai: 4
     duplicada: 20
     outra: 0
-    prorrogados: 146
+    prorrogados: 155
     recursos: 176
-    decididos: 684
-    pct_negado_ou_parcial: 11.4
-    pct_prorrogado: 19.8
+    decididos: 693
+    pct_negado_ou_parcial: 11.7
+    pct_prorrogado: 20.8
     motivos_top:
     - motivo: "\0"
-      n: 730
+      n: 739
     - motivo: Trata-se de dados pessoais, nos termos do art. 31 da Lei de Acesso à I
       n: 1
     - motivo: 'Prezado(a) Sr(a),  Em atenção à sua manifestação, e após consultada a '
@@ -902,7 +902,7 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Marinha
-      n: 688
+      n: 697
     - assunto: Transparência e acesso à informação
       n: 11
     - assunto: Concursos e processos seletivos
@@ -911,30 +911,30 @@ orgaos:
       n: 5
   ANP – Agência Nacional do Petróleo, Gás Natural e Biocombustíveis:
     node: br-anp
-    pedidos: 714
-    concedido: 316
+    pedidos: 718
+    concedido: 317
     negado: 49
-    parcial: 272
+    parcial: 275
     inexistente: 33
     sem_competencia: 15
     fora_da_lai: 9
     duplicada: 20
     outra: 0
-    prorrogados: 107
+    prorrogados: 108
     recursos: 84
-    decididos: 637
-    pct_negado_ou_parcial: 50.4
+    decididos: 641
+    pct_negado_ou_parcial: 50.5
     pct_prorrogado: 15.0
     motivos_top:
     - motivo: "\0"
-      n: 714
+      n: 718
     assuntos_top:
     - assunto: Transparência e acesso à informação
       n: 244
+    - assunto: Informações processuais
+      n: 112
     - assunto: Petróleo, Gás e Biocombustíveis
       n: 111
-    - assunto: Informações processuais
-      n: 110
     - assunto: Autorização, Regulação e Fiscalização
       n: 57
   CEF – Caixa Econômica Federal:
@@ -1713,8 +1713,8 @@ orgaos:
       n: 8
   MIDR - Ministério da Integração e do Desenvolvimento Regional:
     node: br-ministerio-da-integracao-e-do-desenvolvimento-regional
-    pedidos: 341
-    concedido: 313
+    pedidos: 342
+    concedido: 314
     negado: 2
     parcial: 9
     inexistente: 6
@@ -1724,12 +1724,12 @@ orgaos:
     outra: 0
     prorrogados: 69
     recursos: 35
-    decididos: 324
+    decididos: 325
     pct_negado_ou_parcial: 3.4
     pct_prorrogado: 20.2
     motivos_top:
     - motivo: "\0"
-      n: 341
+      n: 342
     assuntos_top:
     - assunto: Defesa Civil
       n: 116
@@ -1738,7 +1738,7 @@ orgaos:
     - assunto: Água
       n: 38
     - assunto: Calamidades/Desastres
-      n: 23
+      n: 24
   IFPB – Instituto Federal de Educação, Ciência e Tecnologia da Paraíba:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-da-paraiba
     pedidos: 334
@@ -3071,6 +3071,34 @@ orgaos:
       n: 11
     - assunto: Gestão Pública
       n: 7
+  UFS – Fundação Universidade Federal de Sergipe:
+    node: br-fundacao-universidade-federal-de-sergipe
+    pedidos: 177
+    concedido: 128
+    negado: 5
+    parcial: 24
+    inexistente: 10
+    sem_competencia: 0
+    fora_da_lai: 5
+    duplicada: 5
+    outra: 0
+    prorrogados: 47
+    recursos: 25
+    decididos: 157
+    pct_negado_ou_parcial: 18.5
+    pct_prorrogado: 26.6
+    motivos_top:
+    - motivo: "\0"
+      n: 177
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 107
+    - assunto: Estudos e Pesquisas
+      n: 28
+    - assunto: Concursos e processos seletivos
+      n: 18
+    - assunto: Gestão Pública
+      n: 7
   UFRPE – Universidade Federal Rural de Pernambuco:
     node: br-universidade-federal-rural-de-pernambuco
     pedidos: 176
@@ -3099,34 +3127,6 @@ orgaos:
       n: 23
     - assunto: Concursos e processos seletivos
       n: 14
-  UFS – Fundação Universidade Federal de Sergipe:
-    node: br-fundacao-universidade-federal-de-sergipe
-    pedidos: 176
-    concedido: 127
-    negado: 5
-    parcial: 24
-    inexistente: 10
-    sem_competencia: 0
-    fora_da_lai: 5
-    duplicada: 5
-    outra: 0
-    prorrogados: 46
-    recursos: 25
-    decididos: 156
-    pct_negado_ou_parcial: 18.6
-    pct_prorrogado: 26.1
-    motivos_top:
-    - motivo: "\0"
-      n: 176
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 106
-    - assunto: Estudos e Pesquisas
-      n: 28
-    - assunto: Concursos e processos seletivos
-      n: 18
-    - assunto: Gestão Pública
-      n: 7
   UFJF – Universidade Federal de Juiz de Fora:
     node: br-universidade-federal-de-juiz-de-fora
     pedidos: 174
@@ -9449,7 +9449,7 @@ nao_casados:
 - orgao: CEX – Comando do Exército
   pedidos: 1364
 - orgao: CMAR – Comando da Marinha
-  pedidos: 737
+  pedidos: 746
 - orgao: COMAER – Comando da Aeronáutica
   pedidos: 400
 - orgao: TRANSPETRO - Petrobras Transporte S.A
