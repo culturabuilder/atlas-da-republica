@@ -1,16 +1,16 @@
 # GERADO por etl/falabr.py. Não edite à mão.
-generated_at: '2026-12-27'
+generated_at: '2026-12-28'
 ano: 2026
 fonte: Fala.BR (Lei 12.527/2011), dados abertos da Controladoria-Geral da União
 nota: 'Pedidos de acesso à informação de esfera federal registrados no ano. A taxa de negativa olha só os pedidos que o órgão decidiu sobre informação que
   lhe cabia: ''informação inexistente'' e ''não tem competência'' são contados à parte, porque somá-los inflaria a opacidade de quem apenas recebeu pedido
   endereçado errado. Recurso é atribuído ao órgão reclamado, não a quem julga. Taxa só é calculada com 20 decisões ou mais.'
 resumo:
-  pedidos: 83797
+  pedidos: 83803
   orgaos: 322
   orgaos_casados: 286
-  recursos: 11980
-  decididos: 75238
+  recursos: 11982
+  decididos: 75244
   pct_negado_ou_parcial_geral: 20.6
   orgaos_com_taxa: 283
 mais_negam:
@@ -55,7 +55,7 @@ mais_negam:
   pedidos: 718
   decididos: 641
   pct_negado_ou_parcial: 50.5
-  recursos: 84
+  recursos: 85
 - orgao: MRE – Ministério das Relações Exteriores
   node: br-ministerio-das-relacoes-exteriores
   pedidos: 1342
@@ -887,7 +887,7 @@ orgaos:
     duplicada: 20
     outra: 0
     prorrogados: 155
-    recursos: 176
+    recursos: 177
     decididos: 693
     pct_negado_ou_parcial: 11.7
     pct_prorrogado: 20.8
@@ -921,7 +921,7 @@ orgaos:
     duplicada: 20
     outra: 0
     prorrogados: 108
-    recursos: 84
+    recursos: 85
     decididos: 641
     pct_negado_ou_parcial: 50.5
     pct_prorrogado: 15.0
@@ -3333,6 +3333,34 @@ orgaos:
     assuntos_top:
     - assunto: Transparência e acesso à informação
       n: 169
+  UFRR – Fundação Universidade Federal de Roraima:
+    node: br-fundacao-universidade-federal-de-roraima
+    pedidos: 167
+    concedido: 156
+    negado: 4
+    parcial: 1
+    inexistente: 3
+    sem_competencia: 3
+    fora_da_lai: 0
+    duplicada: 0
+    outra: 0
+    prorrogados: 66
+    recursos: 29
+    decididos: 161
+    pct_negado_ou_parcial: 3.1
+    pct_prorrogado: 39.5
+    motivos_top:
+    - motivo: "\0"
+      n: 167
+    assuntos_top:
+    - assunto: Educação Superior
+      n: 62
+    - assunto: Transparência e acesso à informação
+      n: 29
+    - assunto: Estudos e Pesquisas
+      n: 12
+    - assunto: Ações Afirmativas
+      n: 7
   MM - Ministério das Mulheres:
     node: br-ministerio-das-mulheres
     pedidos: 166
@@ -3421,34 +3449,6 @@ orgaos:
       n: 11
     - assunto: Gestão Pública
       n: 8
-  UFRR – Fundação Universidade Federal de Roraima:
-    node: br-fundacao-universidade-federal-de-roraima
-    pedidos: 165
-    concedido: 154
-    negado: 4
-    parcial: 1
-    inexistente: 3
-    sem_competencia: 3
-    fora_da_lai: 0
-    duplicada: 0
-    outra: 0
-    prorrogados: 66
-    recursos: 29
-    decididos: 159
-    pct_negado_ou_parcial: 3.1
-    pct_prorrogado: 40.0
-    motivos_top:
-    - motivo: "\0"
-      n: 165
-    assuntos_top:
-    - assunto: Educação Superior
-      n: 61
-    - assunto: Transparência e acesso à informação
-      n: 29
-    - assunto: Estudos e Pesquisas
-      n: 11
-    - assunto: Ações Afirmativas
-      n: 7
   UFERSA-RN – Universidade Federal Rural do Semi-Árido:
     node: br-universidade-federal-rural-do-semi-arido
     pedidos: 165
@@ -5263,6 +5263,34 @@ orgaos:
       n: 13
     - assunto: Ações Afirmativas
       n: 10
+  UFNT - Universidade Federal do Norte do Tocantins:
+    node: br-universidade-federal-do-norte-do-tocantins
+    pedidos: 107
+    concedido: 96
+    negado: 0
+    parcial: 4
+    inexistente: 3
+    sem_competencia: 0
+    fora_da_lai: 4
+    duplicada: 0
+    outra: 0
+    prorrogados: 12
+    recursos: 10
+    decididos: 100
+    pct_negado_ou_parcial: 4.0
+    pct_prorrogado: 11.2
+    motivos_top:
+    - motivo: "\0"
+      n: 107
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 20
+    - assunto: Educação Superior
+      n: 15
+    - assunto: Ações Afirmativas
+      n: 13
+    - assunto: Estudos e Pesquisas
+      n: 13
   ? EBSERH - CH-UFC - Complexo Hospitalar da Universidade Federal do Ceará - Hospital Universitário Walter Cantídio (HUWC) e Maternidade Escola Assis Chateaubriand
     (MEAC)
   : node: br-ebserh
@@ -5434,34 +5462,6 @@ orgaos:
       n: 10
     - assunto: Racismo e Discriminação
       n: 5
-  UFNT - Universidade Federal do Norte do Tocantins:
-    node: br-universidade-federal-do-norte-do-tocantins
-    pedidos: 103
-    concedido: 92
-    negado: 0
-    parcial: 4
-    inexistente: 3
-    sem_competencia: 0
-    fora_da_lai: 4
-    duplicada: 0
-    outra: 0
-    prorrogados: 12
-    recursos: 10
-    decididos: 96
-    pct_negado_ou_parcial: 4.2
-    pct_prorrogado: 11.7
-    motivos_top:
-    - motivo: "\0"
-      n: 103
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 20
-    - assunto: Educação Superior
-      n: 15
-    - assunto: Ações Afirmativas
-      n: 13
-    - assunto: Estudos e Pesquisas
-      n: 10
   IFAP – Instituto Federal de Educação, Ciência e Tecnologia do Amapá:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-amapa
     pedidos: 103
