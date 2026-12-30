@@ -1,16 +1,16 @@
 # GERADO por etl/falabr.py. Não edite à mão.
-generated_at: '2026-12-29'
+generated_at: '2026-12-30'
 ano: 2026
 fonte: Fala.BR (Lei 12.527/2011), dados abertos da Controladoria-Geral da União
 nota: 'Pedidos de acesso à informação de esfera federal registrados no ano. A taxa de negativa olha só os pedidos que o órgão decidiu sobre informação que
   lhe cabia: ''informação inexistente'' e ''não tem competência'' são contados à parte, porque somá-los inflaria a opacidade de quem apenas recebeu pedido
   endereçado errado. Recurso é atribuído ao órgão reclamado, não a quem julga. Taxa só é calculada com 20 decisões ou mais.'
 resumo:
-  pedidos: 84635
+  pedidos: 85108
   orgaos: 322
   orgaos_casados: 286
-  recursos: 12199
-  decididos: 76005
+  recursos: 12228
+  decididos: 76440
   pct_negado_ou_parcial_geral: 20.7
   orgaos_com_taxa: 283
 mais_negam:
@@ -22,8 +22,8 @@ mais_negam:
   recursos: 212
 - orgao: BB – Banco do Brasil S.A.
   node: br-banco-do-brasil
-  pedidos: 328
-  decididos: 306
+  pedidos: 330
+  decididos: 308
   pct_negado_ou_parcial: 62.7
   recursos: 75
 - orgao: ELETRONUCLEAR S.A.
@@ -40,21 +40,21 @@ mais_negam:
   recursos: 198
 - orgao: SUFRAMA – Superintendência da Zona Franca de Manaus
   node: br-superintendencia-da-zona-franca-de-manaus
-  pedidos: 45
-  decididos: 43
-  pct_negado_ou_parcial: 51.2
+  pedidos: 47
+  decididos: 44
+  pct_negado_ou_parcial: 52.3
   recursos: 4
 - orgao: HEMOBRÁS – Empresa Brasileira de Hemoderivados e Biotecnologia
   node: br-empresa-brasileira-de-hemoderivados-e-biotecnologia
-  pedidos: 149
-  decididos: 132
-  pct_negado_ou_parcial: 50.8
+  pedidos: 150
+  decididos: 133
+  pct_negado_ou_parcial: 51.1
   recursos: 20
 - orgao: ANP – Agência Nacional do Petróleo, Gás Natural e Biocombustíveis
   node: br-anp
-  pedidos: 719
-  decididos: 642
-  pct_negado_ou_parcial: 50.6
+  pedidos: 722
+  decididos: 645
+  pct_negado_ou_parcial: 50.5
   recursos: 85
 - orgao: EBSERH - Filial Complexo Hospitalar da UFRJ (HUCFF, IPPMG, ME)
   node: br-ebserh
@@ -64,9 +64,9 @@ mais_negam:
   recursos: 36
 - orgao: MRE – Ministério das Relações Exteriores
   node: br-ministerio-das-relacoes-exteriores
-  pedidos: 1357
-  decididos: 1207
-  pct_negado_ou_parcial: 49.6
+  pedidos: 1358
+  decididos: 1208
+  pct_negado_ou_parcial: 49.7
   recursos: 337
 - orgao: MD – Ministério da Defesa
   node: br-ministerio-da-defesa
@@ -80,24 +80,24 @@ mais_negam:
   decididos: 195
   pct_negado_ou_parcial: 46.2
   recursos: 44
+- orgao: ANAC – Agência Nacional de Aviação Civil
+  node: br-anac
+  pedidos: 405
+  decididos: 352
+  pct_negado_ou_parcial: 44.9
+  recursos: 69
 - orgao: INCRA – Instituto Nacional de Colonização e Reforma Agrária
   node: br-incra
   pedidos: 89
   decididos: 85
   pct_negado_ou_parcial: 44.7
   recursos: 5
-- orgao: ANAC – Agência Nacional de Aviação Civil
-  node: br-anac
-  pedidos: 396
-  decididos: 343
-  pct_negado_ou_parcial: 44.0
-  recursos: 65
 - orgao: FIOCRUZ – Fundação Oswaldo Cruz
   node: br-fiocruz
-  pedidos: 306
-  decididos: 282
-  pct_negado_ou_parcial: 43.6
-  recursos: 128
+  pedidos: 305
+  decididos: 281
+  pct_negado_ou_parcial: 43.4
+  recursos: 129
 - orgao: GSI-PR – Gabinete de Segurança Institucional da Presidência da República
   node: br-gabinete-de-seguranca-institucional
   pedidos: 154
@@ -106,15 +106,15 @@ mais_negam:
   recursos: 63
 - orgao: MT - Ministério dos Transportes
   node: br-ministerio-dos-transportes
-  pedidos: 567
-  decididos: 495
-  pct_negado_ou_parcial: 42.4
+  pedidos: 569
+  decididos: 496
+  pct_negado_ou_parcial: 42.5
   recursos: 111
 - orgao: MME – Ministério de Minas e Energia
   node: br-ministerio-de-minas-e-energia
-  pedidos: 524
-  decididos: 468
-  pct_negado_ou_parcial: 40.4
+  pedidos: 525
+  decididos: 469
+  pct_negado_ou_parcial: 40.5
   recursos: 61
 - orgao: EBSERH - HUPAA-UFAL - Hospital Universitário Professor Alberto Antunes
   node: br-ebserh
@@ -124,9 +124,9 @@ mais_negam:
   recursos: 4
 - orgao: MDIC - Ministério do Desenvolvimento, Indústria, Comércio e Serviços
   node: br-ministerio-do-desenvolvimento-industria-comercio-e-servicos
-  pedidos: 416
-  decididos: 358
-  pct_negado_ou_parcial: 39.1
+  pedidos: 417
+  decididos: 359
+  pct_negado_ou_parcial: 39.3
   recursos: 47
 - orgao: BNB – Banco do Nordeste do Brasil S.A.
   node: br-banco-do-nordeste-do-brasil-s-a
@@ -137,23 +137,23 @@ mais_negam:
 orgaos:
   MS – Ministério da Saúde:
     node: br-ministerio-da-saude
-    pedidos: 5420
-    concedido: 3800
-    negado: 169
-    parcial: 1052
+    pedidos: 5474
+    concedido: 3831
+    negado: 172
+    parcial: 1071
     inexistente: 139
-    sem_competencia: 110
+    sem_competencia: 111
     fora_da_lai: 51
     duplicada: 99
     outra: 0
-    prorrogados: 3203
-    recursos: 531
-    decididos: 5021
-    pct_negado_ou_parcial: 24.3
+    prorrogados: 3237
+    recursos: 532
+    decididos: 5074
+    pct_negado_ou_parcial: 24.5
     pct_prorrogado: 59.1
     motivos_top:
     - motivo: "\0"
-      n: 5409
+      n: 5463
     - motivo: 'Tendo em vista que as informações pessoais são consideradas de acesso '
       n: 1
     - motivo: A Coordenação-Geral de Provimento Profissional informa que os document
@@ -162,7 +162,7 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 3476
+      n: 3530
     - assunto: Medicamentos, aparelhos e produtos em saúde
       n: 312
     - assunto: Vigilância em Saúde
@@ -171,28 +171,28 @@ orgaos:
       n: 127
   PETROBRAS – Petróleo Brasileiro S.A.:
     node: br-petrobras
-    pedidos: 3516
-    concedido: 2469
-    negado: 776
+    pedidos: 3555
+    concedido: 2498
+    negado: 785
     parcial: 139
     inexistente: 30
     sem_competencia: 10
     fora_da_lai: 23
-    duplicada: 69
+    duplicada: 70
     outra: 0
-    prorrogados: 635
+    prorrogados: 641
     recursos: 395
-    decididos: 3384
+    decididos: 3422
     pct_negado_ou_parcial: 27.0
-    pct_prorrogado: 18.1
+    pct_prorrogado: 18.0
     motivos_top:
     - motivo: "\0"
-      n: 3515
+      n: 3554
     - motivo: 1) Lei nª 12.527/2011 - LAI art. 31 - impossibilitada por se tratar de
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 3124
+      n: 3163
     - assunto: Cadastros e Documentação
       n: 85
     - assunto: Petróleo, Gás e Biocombustíveis
@@ -201,30 +201,30 @@ orgaos:
       n: 36
   ANVISA – Agência Nacional de Vigilância Sanitária:
     node: br-anvisa
-    pedidos: 2867
-    concedido: 2269
+    pedidos: 2873
+    concedido: 2274
     negado: 175
     parcial: 112
     inexistente: 69
     sem_competencia: 36
-    fora_da_lai: 195
+    fora_da_lai: 196
     duplicada: 11
     outra: 0
     prorrogados: 406
-    recursos: 487
-    decididos: 2556
+    recursos: 489
+    decididos: 2561
     pct_negado_ou_parcial: 11.2
-    pct_prorrogado: 14.2
+    pct_prorrogado: 14.1
     motivos_top:
     - motivo: "\0"
-      n: 2865
+      n: 2871
     - motivo: Por questões de confidencialidade, não podemos divulgar as informações
       n: 1
     - motivo: A informação solicitada se refere a um dado pessoal por se tratar de i
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 1665
+      n: 1670
     - assunto: Autorização, Regulação e Fiscalização
       n: 310
     - assunto: Medicamentos, aparelhos e produtos em saúde
@@ -233,28 +233,28 @@ orgaos:
       n: 156
   MF - Ministério da Fazenda:
     node: br-ministerio-da-fazenda
-    pedidos: 2771
-    concedido: 1526
+    pedidos: 2789
+    concedido: 1539
     negado: 269
-    parcial: 643
-    inexistente: 100
-    sem_competencia: 76
+    parcial: 645
+    inexistente: 101
+    sem_competencia: 77
     fora_da_lai: 73
-    duplicada: 84
+    duplicada: 85
     outra: 0
-    prorrogados: 1031
-    recursos: 454
-    decididos: 2438
-    pct_negado_ou_parcial: 37.4
-    pct_prorrogado: 37.2
+    prorrogados: 1036
+    recursos: 459
+    decididos: 2453
+    pct_negado_ou_parcial: 37.3
+    pct_prorrogado: 37.1
     motivos_top:
     - motivo: "\0"
-      n: 2770
+      n: 2788
     - motivo: Dessa forma, conclui-se pela impossibilidade de fornecimento das infor
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 2761
+      n: 2779
     - assunto: Informações processuais
       n: 2
     - assunto: Economia e Finanças
@@ -263,8 +263,8 @@ orgaos:
       n: 1
   BACEN – Banco Central do Brasil:
     node: br-banco-central-do-brasil
-    pedidos: 2358
-    concedido: 1719
+    pedidos: 2367
+    concedido: 1728
     negado: 173
     parcial: 189
     inexistente: 76
@@ -272,42 +272,42 @@ orgaos:
     fora_da_lai: 105
     duplicada: 17
     outra: 0
-    prorrogados: 249
+    prorrogados: 251
     recursos: 189
-    decididos: 2081
-    pct_negado_ou_parcial: 17.4
+    decididos: 2090
+    pct_negado_ou_parcial: 17.3
     pct_prorrogado: 10.6
     motivos_top:
     - motivo: "\0"
-      n: 2358
+      n: 2367
     assuntos_top:
     - assunto: Economia e Finanças
-      n: 1741
+      n: 1748
     - assunto: Normas e Fiscalização
-      n: 361
+      n: 362
     - assunto: Autorização, Regulação e Fiscalização
       n: 72
     - assunto: Gestão de Pessoas
       n: 58
   MEC – Ministério da Educação:
     node: br-ministerio-da-educacao
-    pedidos: 2222
-    concedido: 1650
-    negado: 108
-    parcial: 312
+    pedidos: 2249
+    concedido: 1669
+    negado: 109
+    parcial: 314
     inexistente: 45
     sem_competencia: 55
     fora_da_lai: 22
-    duplicada: 30
+    duplicada: 35
     outra: 0
-    prorrogados: 693
-    recursos: 390
-    decididos: 2070
-    pct_negado_ou_parcial: 20.3
+    prorrogados: 701
+    recursos: 392
+    decididos: 2092
+    pct_negado_ou_parcial: 20.2
     pct_prorrogado: 31.2
     motivos_top:
     - motivo: "\0"
-      n: 2202
+      n: 2229
     - motivo: Enunciado CGU nº 1/2024
       n: 7
     - motivo: LGPD
@@ -316,32 +316,32 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Educação Superior
-      n: 1139
+      n: 1147
     - assunto: Controle Social
-      n: 284
+      n: 288
     - assunto: Educação Básica
-      n: 243
+      n: 245
     - assunto: Programas e Benefícios Sociais
-      n: 233
+      n: 235
   DNIT – Departamento Nacional de Infraestrutura de Transportes:
     node: br-dnit
-    pedidos: 2139
-    concedido: 1607
-    negado: 174
-    parcial: 151
+    pedidos: 2143
+    concedido: 1608
+    negado: 175
+    parcial: 152
     inexistente: 51
     sem_competencia: 106
     fora_da_lai: 1
-    duplicada: 49
+    duplicada: 50
     outra: 0
-    prorrogados: 257
-    recursos: 83
-    decididos: 1932
-    pct_negado_ou_parcial: 16.8
-    pct_prorrogado: 12.0
+    prorrogados: 259
+    recursos: 84
+    decididos: 1935
+    pct_negado_ou_parcial: 16.9
+    pct_prorrogado: 12.1
     motivos_top:
     - motivo: "\0"
-      n: 2135
+      n: 2139
     - motivo: Não comprovou vinculo com a empresa.
       n: 1
     - motivo: Solicitante não comprovou que tem direitos sobre a empresa, como por e
@@ -350,7 +350,7 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 1333
+      n: 1336
     - assunto: Informações processuais
       n: 256
     - assunto: Condições Rodovia
@@ -359,23 +359,23 @@ orgaos:
       n: 64
   MGI - Ministério da Gestão e da Inovação em Serviços Públicos:
     node: br-ministerio-da-gestao
-    pedidos: 1958
-    concedido: 1234
-    negado: 104
+    pedidos: 1969
+    concedido: 1243
+    negado: 105
     parcial: 481
     inexistente: 50
     sem_competencia: 40
     fora_da_lai: 19
-    duplicada: 30
+    duplicada: 31
     outra: 0
-    prorrogados: 490
+    prorrogados: 498
     recursos: 339
-    decididos: 1819
-    pct_negado_ou_parcial: 32.2
-    pct_prorrogado: 25.0
+    decididos: 1829
+    pct_negado_ou_parcial: 32.0
+    pct_prorrogado: 25.3
     motivos_top:
     - motivo: "\0"
-      n: 1950
+      n: 1961
     - motivo: 'Conforme o disposto no inciso II, do art. 19 do Decreto n.º 7.724, de '
       n: 2
     - motivo: Com base na  Lei nº 12.527, de 18 de novembro de 2011 (Lei de Acesso à
@@ -384,32 +384,32 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 415
+      n: 416
     - assunto: Gestão de Pessoas
-      n: 410
+      n: 411
     - assunto: Concursos e processos seletivos
-      n: 368
+      n: 369
     - assunto: Patrimônio Público
-      n: 206
+      n: 211
   PF – Polícia Federal:
     node: br-policia-federal
-    pedidos: 1587
-    concedido: 927
-    negado: 257
+    pedidos: 1594
+    concedido: 930
+    negado: 258
     parcial: 63
     inexistente: 48
     sem_competencia: 32
-    fora_da_lai: 239
+    fora_da_lai: 242
     duplicada: 21
     outra: 0
     prorrogados: 390
     recursos: 108
-    decididos: 1247
+    decididos: 1251
     pct_negado_ou_parcial: 25.7
-    pct_prorrogado: 24.6
+    pct_prorrogado: 24.5
     motivos_top:
     - motivo: "\0"
-      n: 1569
+      n: 1576
     - motivo: Dados pessoais
       n: 3
     - motivo: Não comprovou vinculo
@@ -418,32 +418,32 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Informações processuais
-      n: 581
+      n: 582
     - assunto: Serviços para Estrangeiros
-      n: 336
+      n: 340
     - assunto: Defesa Nacional
-      n: 263
+      n: 264
     - assunto: Relações internacionais
       n: 134
   ANEEL – Agência Nacional de Energia Elétrica:
     node: br-aneel
-    pedidos: 1515
-    concedido: 1048
+    pedidos: 1519
+    concedido: 1051
     negado: 184
-    parcial: 100
+    parcial: 101
     inexistente: 82
     sem_competencia: 22
     fora_da_lai: 64
     duplicada: 15
     outra: 0
-    prorrogados: 153
+    prorrogados: 154
     recursos: 99
-    decididos: 1332
+    decididos: 1336
     pct_negado_ou_parcial: 21.3
     pct_prorrogado: 10.1
     motivos_top:
     - motivo: "\0"
-      n: 1495
+      n: 1499
     - motivo: 'Base Legal desta resposta: art. 7º, § 3º, da LAI, art. 3º e art. 55 do'
       n: 4
     - motivo: Dados pessoais.
@@ -452,32 +452,32 @@ orgaos:
       n: 2
     assuntos_top:
     - assunto: Energia
-      n: 611
+      n: 612
     - assunto: Informações processuais
-      n: 399
+      n: 402
     - assunto: Transparência e acesso à informação
       n: 254
     - assunto: Autorização, Regulação e Fiscalização
       n: 54
   MTE - Ministério do Trabalho e Emprego:
     node: br-ministerio-do-trabalho-e-emprego
-    pedidos: 1376
-    concedido: 853
-    negado: 145
+    pedidos: 1381
+    concedido: 856
+    negado: 146
     parcial: 164
-    inexistente: 116
+    inexistente: 117
     sem_competencia: 20
     fora_da_lai: 10
     duplicada: 68
     outra: 0
-    prorrogados: 285
-    recursos: 205
-    decididos: 1162
+    prorrogados: 287
+    recursos: 206
+    decididos: 1166
     pct_negado_ou_parcial: 26.6
-    pct_prorrogado: 20.7
+    pct_prorrogado: 20.8
     motivos_top:
     - motivo: "\0"
-      n: 1362
+      n: 1367
     - motivo: Em resposta ao Pedido de Acesso à Informação, registrado na Plataforma
       n: 5
     - motivo: Segundo o art. 55 do Decreto nº 7.724/2012, que regulamenta a Lei de A
@@ -488,9 +488,9 @@ orgaos:
     - assunto: Fiscalização do Estado
       n: 386
     - assunto: Estudos e Pesquisas
-      n: 272
+      n: 273
     - assunto: Cadastros e Documentação
-      n: 241
+      n: 242
     - assunto: Gestão Pública
       n: 199
   CEX – Comando do Exército:
@@ -523,23 +523,23 @@ orgaos:
       n: 1375
   MRE – Ministério das Relações Exteriores:
     node: br-ministerio-das-relacoes-exteriores
-    pedidos: 1357
+    pedidos: 1358
     concedido: 608
-    negado: 466
+    negado: 467
     parcial: 133
     inexistente: 91
     sem_competencia: 19
     fora_da_lai: 6
     duplicada: 34
     outra: 0
-    prorrogados: 708
+    prorrogados: 709
     recursos: 337
-    decididos: 1207
-    pct_negado_ou_parcial: 49.6
+    decididos: 1208
+    pct_negado_ou_parcial: 49.7
     pct_prorrogado: 52.2
     motivos_top:
     - motivo: "\0"
-      n: 1343
+      n: 1344
     - motivo: 'Nos termos  do art. 31, § 1º, da Lei nº 12.527/2011 – Lei de Acesso à '
       n: 1
     - motivo: Nos termos do art. 31, § 1º, da Lei nº 12.527/2011 - Lei de Acesso à I
@@ -550,15 +550,15 @@ orgaos:
     - assunto: Relações internacionais
       n: 660
     - assunto: Transparência e acesso à informação
-      n: 501
+      n: 502
     - assunto: Meio ambiente
       n: 39
     - assunto: Cadastros e Documentação
       n: 20
   FUNAI – Fundação Nacional dos Povos Indígenas:
     node: br-funai
-    pedidos: 1170
-    concedido: 844
+    pedidos: 1179
+    concedido: 853
     negado: 92
     parcial: 43
     inexistente: 21
@@ -566,14 +566,14 @@ orgaos:
     fora_da_lai: 80
     duplicada: 80
     outra: 0
-    prorrogados: 138
+    prorrogados: 143
     recursos: 81
-    decididos: 979
-    pct_negado_ou_parcial: 13.8
-    pct_prorrogado: 11.8
+    decididos: 988
+    pct_negado_ou_parcial: 13.7
+    pct_prorrogado: 12.1
     motivos_top:
     - motivo: "\0"
-      n: 1163
+      n: 1172
     - motivo: o processo contém informações pessoais de servidores e indígenas, de m
       n: 1
     - motivo: 'Em resposta, informa-se que referido processo foi reclassificado como '
@@ -582,7 +582,7 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 1160
+      n: 1169
     - assunto: Informações processuais
       n: 6
     - assunto: Certidões e Declarações
@@ -591,8 +591,8 @@ orgaos:
       n: 1
   IBGE – Fundação Instituto Brasileiro de Geografia e Estatística:
     node: br-ibge
-    pedidos: 1117
-    concedido: 930
+    pedidos: 1126
+    concedido: 939
     negado: 44
     parcial: 36
     inexistente: 58
@@ -600,14 +600,14 @@ orgaos:
     fora_da_lai: 7
     duplicada: 19
     outra: 0
-    prorrogados: 288
+    prorrogados: 290
     recursos: 133
-    decididos: 1010
+    decididos: 1019
     pct_negado_ou_parcial: 7.9
     pct_prorrogado: 25.8
     motivos_top:
     - motivo: "\0"
-      n: 1115
+      n: 1124
     - motivo: O processo solicitado contém informações de caráter pessoal, inclusive
       n: 1
     - motivo: 'Prezado (a),  Inicialmente, cabe observar que a solicitação envolve a '
@@ -616,7 +616,7 @@ orgaos:
     - assunto: Transparência e acesso à informação
       n: 473
     - assunto: Concursos e processos seletivos
-      n: 114
+      n: 118
     - assunto: Certidões e Declarações
       n: 97
     - assunto: Estudos e Pesquisas
@@ -683,68 +683,68 @@ orgaos:
       n: 15
     - assunto: Concursos e processos seletivos
       n: 14
+  CGU – Controladoria-Geral da União:
+    node: br-controladoria-geral-da-uniao
+    pedidos: 1010
+    concedido: 530
+    negado: 91
+    parcial: 180
+    inexistente: 60
+    sem_competencia: 74
+    fora_da_lai: 50
+    duplicada: 25
+    outra: 0
+    prorrogados: 259
+    recursos: 76
+    decididos: 801
+    pct_negado_ou_parcial: 33.8
+    pct_prorrogado: 25.6
+    motivos_top:
+    - motivo: "\0"
+      n: 1009
+    - motivo: CPF constitui dado pessoal, nos termos do art. 5º, I, da Lei nº 13.709
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 342
+    - assunto: Informações processuais
+      n: 123
+    - assunto: Gestão de Pessoas
+      n: 77
+    - assunto: Tecnologia da Informação e Sistemas
+      n: 76
   INEP – Instituto Nacional de Estudos e Pesquisas Educacionais Anísio Teixeira:
     node: br-inep
-    pedidos: 988
-    concedido: 853
+    pedidos: 1003
+    concedido: 864
     negado: 75
-    parcial: 27
-    inexistente: 20
+    parcial: 30
+    inexistente: 21
     sem_competencia: 1
     fora_da_lai: 2
     duplicada: 10
     outra: 0
-    prorrogados: 456
+    prorrogados: 471
     recursos: 48
-    decididos: 955
-    pct_negado_ou_parcial: 10.7
-    pct_prorrogado: 46.2
+    decididos: 969
+    pct_negado_ou_parcial: 10.8
+    pct_prorrogado: 47.0
     motivos_top:
     - motivo: "\0"
-      n: 976
+      n: 991
     - motivo: A Lei de Acesso à Informação, Lei nº 12.527/2011, estabelece diretrize
       n: 11
     - motivo: Prezado(a) Senhor(a),  Em atendimento ao pedido de acesso à informação
       n: 1
     assuntos_top:
     - assunto: Educação Básica
-      n: 613
+      n: 622
     - assunto: Educação Superior
-      n: 297
+      n: 303
     - assunto: Gestão escolar e administrativa
       n: 40
     - assunto: Atendimento ao público
       n: 18
-  CGU – Controladoria-Geral da União:
-    node: br-controladoria-geral-da-uniao
-    pedidos: 988
-    concedido: 510
-    negado: 90
-    parcial: 179
-    inexistente: 60
-    sem_competencia: 74
-    fora_da_lai: 50
-    duplicada: 25
-    outra: 0
-    prorrogados: 255
-    recursos: 75
-    decididos: 779
-    pct_negado_ou_parcial: 34.5
-    pct_prorrogado: 25.8
-    motivos_top:
-    - motivo: "\0"
-      n: 987
-    - motivo: CPF constitui dado pessoal, nos termos do art. 5º, I, da Lei nº 13.709
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 336
-    - assunto: Informações processuais
-      n: 108
-    - assunto: Tecnologia da Informação e Sistemas
-      n: 76
-    - assunto: Gestão de Pessoas
-      n: 76
   ANTT – Agência Nacional de Transportes Terrestres:
     node: br-antt
     pedidos: 901
@@ -757,7 +757,7 @@ orgaos:
     duplicada: 29
     outra: 0
     prorrogados: 137
-    recursos: 108
+    recursos: 109
     decididos: 826
     pct_negado_ou_parcial: 27.1
     pct_prorrogado: 15.2
@@ -781,23 +781,23 @@ orgaos:
       n: 77
   IBAMA – Instituto Brasileiro do Meio Ambiente e dos Recursos Naturais Renováveis:
     node: br-ibama
-    pedidos: 883
-    concedido: 612
-    negado: 67
-    parcial: 88
+    pedidos: 892
+    concedido: 619
+    negado: 68
+    parcial: 89
     inexistente: 24
     sem_competencia: 26
     fora_da_lai: 39
     duplicada: 27
     outra: 0
-    prorrogados: 154
+    prorrogados: 161
     recursos: 73
-    decididos: 767
+    decididos: 776
     pct_negado_ou_parcial: 20.2
-    pct_prorrogado: 17.4
+    pct_prorrogado: 18.0
     motivos_top:
     - motivo: "\0"
-      n: 879
+      n: 888
     - motivo: Preservação de identidade de servidores que atuam diretamente em ativi
       n: 1
     - motivo: Requerente deseja acesso a documentos pessoais de servidor falecido. N
@@ -806,35 +806,35 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Meio ambiente
-      n: 306
+      n: 308
     - assunto: Proteção ambiental
-      n: 179
+      n: 182
     - assunto: Biodiversidade
-      n: 145
+      n: 148
     - assunto: Transparência e acesso à informação
       n: 100
   MAPA - Ministério da Agricultura e Pecuária:
     node: br-ministerio-da-agricultura-e-pecuaria
-    pedidos: 881
+    pedidos: 882
     concedido: 596
-    negado: 90
+    negado: 91
     parcial: 105
     inexistente: 22
     sem_competencia: 21
     fora_da_lai: 11
     duplicada: 36
     outra: 0
-    prorrogados: 171
+    prorrogados: 172
     recursos: 163
-    decididos: 791
+    decididos: 792
     pct_negado_ou_parcial: 24.7
-    pct_prorrogado: 19.4
+    pct_prorrogado: 19.5
     motivos_top:
     - motivo: "\0"
-      n: 881
+      n: 882
     assuntos_top:
     - assunto: Saúde Animal e Sanidade vegetal
-      n: 208
+      n: 209
     - assunto: Meteorologia
       n: 132
     - assunto: Produção Agropecuária
@@ -843,23 +843,23 @@ orgaos:
       n: 85
   FNDE – Fundo Nacional de Desenvolvimento da Educação:
     node: br-fnde
-    pedidos: 859
-    concedido: 560
-    negado: 48
-    parcial: 161
+    pedidos: 865
+    concedido: 561
+    negado: 49
+    parcial: 164
     inexistente: 26
-    sem_competencia: 35
+    sem_competencia: 36
     fora_da_lai: 2
     duplicada: 27
     outra: 0
-    prorrogados: 145
-    recursos: 122
-    decididos: 769
-    pct_negado_ou_parcial: 27.2
+    prorrogados: 146
+    recursos: 124
+    decididos: 774
+    pct_negado_ou_parcial: 27.5
     pct_prorrogado: 16.9
     motivos_top:
     - motivo: "\0"
-      n: 851
+      n: 857
     - motivo: 'Informamos que não é possível conceder acesso completo aos autos, uma '
       n: 2
     - motivo: A Lei de Acesso à Informação estabelece que, para o acesso a documento
@@ -868,17 +868,17 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Educação Básica
-      n: 461
+      n: 463
     - assunto: Educação Superior
-      n: 208
+      n: 210
     - assunto: Transparência e acesso à informação
-      n: 92
+      n: 94
     - assunto: Tecnologia da Informação e Sistemas
       n: 28
   CMAR – Comando da Marinha:
     node: null
-    pedidos: 746
-    concedido: 612
+    pedidos: 747
+    concedido: 613
     negado: 57
     parcial: 24
     inexistente: 26
@@ -886,14 +886,14 @@ orgaos:
     fora_da_lai: 4
     duplicada: 20
     outra: 0
-    prorrogados: 155
+    prorrogados: 156
     recursos: 178
-    decididos: 693
+    decididos: 694
     pct_negado_ou_parcial: 11.7
-    pct_prorrogado: 20.8
+    pct_prorrogado: 20.9
     motivos_top:
     - motivo: "\0"
-      n: 739
+      n: 740
     - motivo: Trata-se de dados pessoais, nos termos do art. 31 da Lei de Acesso à I
       n: 1
     - motivo: 'Prezado(a) Sr(a),  Em atenção à sua manifestação, e após consultada a '
@@ -902,7 +902,7 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Marinha
-      n: 697
+      n: 698
     - assunto: Transparência e acesso à informação
       n: 11
     - assunto: Concursos e processos seletivos
@@ -911,23 +911,23 @@ orgaos:
       n: 5
   ANP – Agência Nacional do Petróleo, Gás Natural e Biocombustíveis:
     node: br-anp
-    pedidos: 719
-    concedido: 317
+    pedidos: 722
+    concedido: 319
     negado: 49
-    parcial: 276
+    parcial: 277
     inexistente: 33
     sem_competencia: 15
     fora_da_lai: 9
     duplicada: 20
     outra: 0
-    prorrogados: 109
+    prorrogados: 110
     recursos: 85
-    decididos: 642
-    pct_negado_ou_parcial: 50.6
+    decididos: 645
+    pct_negado_ou_parcial: 50.5
     pct_prorrogado: 15.2
     motivos_top:
     - motivo: "\0"
-      n: 719
+      n: 722
     assuntos_top:
     - assunto: Transparência e acesso à informação
       n: 244
@@ -936,12 +936,12 @@ orgaos:
     - assunto: Petróleo, Gás e Biocombustíveis
       n: 111
     - assunto: Autorização, Regulação e Fiscalização
-      n: 58
+      n: 60
   CEF – Caixa Econômica Federal:
     node: br-caixa-economica-federal
-    pedidos: 710
-    concedido: 501
-    negado: 87
+    pedidos: 712
+    concedido: 502
+    negado: 88
     parcial: 66
     inexistente: 17
     sem_competencia: 9
@@ -950,27 +950,27 @@ orgaos:
     outra: 0
     prorrogados: 119
     recursos: 63
-    decididos: 654
-    pct_negado_ou_parcial: 23.4
-    pct_prorrogado: 16.8
+    decididos: 656
+    pct_negado_ou_parcial: 23.5
+    pct_prorrogado: 16.7
     motivos_top:
     - motivo: "\0"
-      n: 710
+      n: 712
     assuntos_top:
     - assunto: Canais de atendimento
-      n: 119
+      n: 120
     - assunto: Transparência e acesso à informação
-      n: 106
+      n: 107
     - assunto: Benefícios e serviços
       n: 71
     - assunto: Cadastros e Documentação
       n: 67
   MDS - Ministério do Desenvolvimento e Assistência Social, Família e Combate à Fome:
     node: br-ministerio-do-desenvolvimento-social
-    pedidos: 681
+    pedidos: 683
     concedido: 466
-    negado: 46
-    parcial: 115
+    negado: 47
+    parcial: 116
     inexistente: 34
     sem_competencia: 1
     fora_da_lai: 4
@@ -978,12 +978,12 @@ orgaos:
     outra: 0
     prorrogados: 280
     recursos: 97
-    decididos: 627
-    pct_negado_ou_parcial: 25.7
-    pct_prorrogado: 41.1
+    decididos: 629
+    pct_negado_ou_parcial: 25.9
+    pct_prorrogado: 41.0
     motivos_top:
     - motivo: "\0"
-      n: 664
+      n: 666
     - motivo: não possui identidade digital nível  prata  ou  ouro
       n: 6
     - motivo: Dados pessoais
@@ -992,7 +992,7 @@ orgaos:
       n: 2
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 476
+      n: 478
     - assunto: Programas e Benefícios Sociais
       n: 46
     - assunto: Benefícios e serviços
@@ -1001,8 +1001,8 @@ orgaos:
       n: 31
   IPHAN – Instituto do Patrimônio Histórico e Artístico Nacional:
     node: br-iphan
-    pedidos: 639
-    concedido: 506
+    pedidos: 640
+    concedido: 507
     negado: 26
     parcial: 44
     inexistente: 31
@@ -1012,12 +1012,12 @@ orgaos:
     outra: 0
     prorrogados: 98
     recursos: 59
-    decididos: 576
-    pct_negado_ou_parcial: 12.2
+    decididos: 577
+    pct_negado_ou_parcial: 12.1
     pct_prorrogado: 15.3
     motivos_top:
     - motivo: "\0"
-      n: 636
+      n: 637
     - motivo: O pedido foi indeferido parcialmente porque envolve a divulgação de re
       n: 1
     - motivo: Em atenção à manifestação encaminhada por meio da Ouvidoria, referente
@@ -1026,7 +1026,7 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Patrimônio histórico, artístico e cultural
-      n: 428
+      n: 429
     - assunto: Transparência e acesso à informação
       n: 192
     - assunto: Informações processuais
@@ -1045,7 +1045,7 @@ orgaos:
     duplicada: 10
     outra: 0
     prorrogados: 71
-    recursos: 105
+    recursos: 107
     decididos: 602
     pct_negado_ou_parcial: 27.1
     pct_prorrogado: 11.2
@@ -1063,23 +1063,23 @@ orgaos:
       n: 35
   ICMBio – Instituto Chico Mendes de Conservação da Biodiversidade:
     node: br-icmbio
-    pedidos: 628
-    concedido: 485
+    pedidos: 631
+    concedido: 487
     negado: 51
     parcial: 40
-    inexistente: 16
+    inexistente: 17
     sem_competencia: 15
     fora_da_lai: 4
     duplicada: 17
     outra: 0
     prorrogados: 156
     recursos: 59
-    decididos: 576
-    pct_negado_ou_parcial: 15.8
-    pct_prorrogado: 24.8
+    decididos: 578
+    pct_negado_ou_parcial: 15.7
+    pct_prorrogado: 24.7
     motivos_top:
     - motivo: "\0"
-      n: 625
+      n: 628
     - motivo: 'O acesso a tais informações encontra restrição nos termos do art. 31  '
       n: 1
     - motivo: Inexistência de procuração outorgada pelo interessado, considerada ind
@@ -1088,28 +1088,28 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 627
+      n: 630
     - assunto: Dados Pessoais - LGPD
       n: 1
   MMA – Ministério do Meio Ambiente e Mudança do Clima:
     node: br-ministerio-do-meio-ambiente-e-mudanca-do-clima
-    pedidos: 591
+    pedidos: 592
     concedido: 372
     negado: 11
-    parcial: 159
+    parcial: 160
     inexistente: 29
     sem_competencia: 16
     fora_da_lai: 4
     duplicada: 0
     outra: 0
-    prorrogados: 178
+    prorrogados: 179
     recursos: 87
-    decididos: 542
-    pct_negado_ou_parcial: 31.4
-    pct_prorrogado: 30.1
+    decididos: 543
+    pct_negado_ou_parcial: 31.5
+    pct_prorrogado: 30.2
     motivos_top:
     - motivo: "\0"
-      n: 591
+      n: 592
     assuntos_top:
     - assunto: Clima
       n: 111
@@ -1118,26 +1118,26 @@ orgaos:
     - assunto: Proteção ambiental
       n: 94
     - assunto: Meio ambiente
-      n: 79
+      n: 80
   MT - Ministério dos Transportes:
     node: br-ministerio-dos-transportes
-    pedidos: 567
+    pedidos: 569
     concedido: 285
     negado: 33
-    parcial: 177
-    inexistente: 32
+    parcial: 178
+    inexistente: 33
     sem_competencia: 13
     fora_da_lai: 8
     duplicada: 19
     outra: 0
     prorrogados: 117
     recursos: 111
-    decididos: 495
-    pct_negado_ou_parcial: 42.4
+    decididos: 496
+    pct_negado_ou_parcial: 42.5
     pct_prorrogado: 20.6
     motivos_top:
     - motivo: "\0"
-      n: 562
+      n: 564
     - motivo: 'As informações solicitadas possuem caráter pessoal, uma vez que estão '
       n: 1
     - motivo: A informação solicitada refere-se à identificação do proprietário de v
@@ -1146,17 +1146,17 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Trânsito e mobilidade
-      n: 519
+      n: 520
     - assunto: Transparência e acesso à informação
-      n: 17
+      n: 18
     - assunto: Transporte Ferroviário
       n: 13
     - assunto: Transporte Rodoviário
       n: 11
   ANS – Agência Nacional de Saúde Suplementar:
     node: br-ans
-    pedidos: 551
-    concedido: 430
+    pedidos: 552
+    concedido: 431
     negado: 16
     parcial: 54
     inexistente: 14
@@ -1166,29 +1166,29 @@ orgaos:
     outra: 0
     prorrogados: 150
     recursos: 46
-    decididos: 500
+    decididos: 501
     pct_negado_ou_parcial: 14.0
     pct_prorrogado: 27.2
     motivos_top:
     - motivo: "\0"
-      n: 550
+      n: 551
     - motivo: 'Art. 31, parágrafo 1°, inciso I, da Lei nº 12.527/2011 (Lei de Acesso '
       n: 1
     assuntos_top:
     - assunto: Planos de saúde
       n: 238
     - assunto: Transparência e acesso à informação
-      n: 203
+      n: 204
     - assunto: Medicamentos, aparelhos e produtos em saúde
       n: 25
     - assunto: Autorização, Regulação e Fiscalização
       n: 17
   MME – Ministério de Minas e Energia:
     node: br-ministerio-de-minas-e-energia
-    pedidos: 524
+    pedidos: 525
     concedido: 279
     negado: 73
-    parcial: 116
+    parcial: 117
     inexistente: 40
     sem_competencia: 7
     fora_da_lai: 2
@@ -1196,25 +1196,25 @@ orgaos:
     outra: 0
     prorrogados: 101
     recursos: 61
-    decididos: 468
-    pct_negado_ou_parcial: 40.4
-    pct_prorrogado: 19.3
+    decididos: 469
+    pct_negado_ou_parcial: 40.5
+    pct_prorrogado: 19.2
     motivos_top:
     - motivo: "\0"
-      n: 524
+      n: 525
     assuntos_top:
     - assunto: Energia
       n: 308
     - assunto: Petróleo, Gás e Biocombustíveis
-      n: 75
+      n: 76
     - assunto: Transparência e acesso à informação
       n: 50
     - assunto: Mineração
       n: 48
   ANTAQ – Agência Nacional de Transportes Aquaviários:
     node: br-antaq
-    pedidos: 517
-    concedido: 432
+    pedidos: 518
+    concedido: 433
     negado: 20
     parcial: 28
     inexistente: 12
@@ -1224,21 +1224,49 @@ orgaos:
     outra: 0
     prorrogados: 63
     recursos: 35
-    decididos: 480
+    decididos: 481
     pct_negado_ou_parcial: 10.0
     pct_prorrogado: 12.2
     motivos_top:
     - motivo: "\0"
-      n: 517
+      n: 518
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 216
+      n: 217
     - assunto: Transporte aquaviário
       n: 215
     - assunto: Autorização, Regulação e Fiscalização
       n: 14
     - assunto: Informações processuais
       n: 14
+  MinC - Ministério da Cultura:
+    node: br-ministerio-da-cultura
+    pedidos: 516
+    concedido: 451
+    negado: 12
+    parcial: 26
+    inexistente: 9
+    sem_competencia: 8
+    fora_da_lai: 1
+    duplicada: 9
+    outra: 0
+    prorrogados: 213
+    recursos: 89
+    decididos: 489
+    pct_negado_ou_parcial: 7.8
+    pct_prorrogado: 41.3
+    motivos_top:
+    - motivo: "\0"
+      n: 516
+    assuntos_top:
+    - assunto: Cultura
+      n: 426
+    - assunto: Transparência e acesso à informação
+      n: 43
+    - assunto: Cinema e audiovisual
+      n: 33
+    - assunto: Bibliotecas e Acervos Públicos
+      n: 4
   INPI – Instituto Nacional da Propriedade Industrial:
     node: br-instituto-nacional-da-propriedade-industrial
     pedidos: 516
@@ -1265,13 +1293,13 @@ orgaos:
       n: 5
   BNDES – Banco Nacional de Desenvolvimento Econômico e Social:
     node: br-bndes
-    pedidos: 514
+    pedidos: 515
     concedido: 398
     negado: 17
     parcial: 89
     inexistente: 1
     sem_competencia: 4
-    fora_da_lai: 3
+    fora_da_lai: 4
     duplicada: 2
     outra: 0
     prorrogados: 49
@@ -1281,68 +1309,70 @@ orgaos:
     pct_prorrogado: 9.5
     motivos_top:
     - motivo: "\0"
-      n: 514
+      n: 515
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 514
-  MinC - Ministério da Cultura:
-    node: br-ministerio-da-cultura
-    pedidos: 508
-    concedido: 443
-    negado: 12
-    parcial: 26
-    inexistente: 9
-    sem_competencia: 8
-    fora_da_lai: 1
-    duplicada: 9
-    outra: 0
-    prorrogados: 208
-    recursos: 89
-    decididos: 481
-    pct_negado_ou_parcial: 7.9
-    pct_prorrogado: 40.9
-    motivos_top:
-    - motivo: "\0"
-      n: 508
-    assuntos_top:
-    - assunto: Cultura
-      n: 419
-    - assunto: Transparência e acesso à informação
-      n: 42
-    - assunto: Cinema e audiovisual
-      n: 33
-    - assunto: Bibliotecas e Acervos Públicos
-      n: 4
+      n: 515
   SUSEP – Superintendência de Seguros Privados:
     node: br-superintendencia-de-seguros-privados
-    pedidos: 503
-    concedido: 413
+    pedidos: 508
+    concedido: 416
     negado: 11
-    parcial: 2
-    inexistente: 47
+    parcial: 3
+    inexistente: 48
     sem_competencia: 11
     fora_da_lai: 8
     duplicada: 11
     outra: 0
-    prorrogados: 30
+    prorrogados: 31
     recursos: 52
-    decididos: 426
-    pct_negado_ou_parcial: 3.1
-    pct_prorrogado: 6.0
+    decididos: 430
+    pct_negado_ou_parcial: 3.3
+    pct_prorrogado: 6.1
     motivos_top:
     - motivo: "\0"
-      n: 502
+      n: 507
     - motivo: Trata de solicitação de pareceres técnicos que estão vinculados a peti
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 234
+      n: 238
     - assunto: Atendimento ao público
-      n: 196
+      n: 197
     - assunto: Cadastros e Documentação
       n: 62
     - assunto: Tecnologia da Informação e Sistemas
       n: 5
+  MCTI – Ministério da Ciência, Tecnologia, Inovações:
+    node: br-ministerio-da-ciencia-tecnologia-e-inovacao
+    pedidos: 496
+    concedido: 421
+    negado: 11
+    parcial: 23
+    inexistente: 17
+    sem_competencia: 9
+    fora_da_lai: 0
+    duplicada: 15
+    outra: 0
+    prorrogados: 82
+    recursos: 68
+    decididos: 455
+    pct_negado_ou_parcial: 7.5
+    pct_prorrogado: 16.5
+    motivos_top:
+    - motivo: "\0"
+      n: 495
+    - motivo: Inicialmente, constatou-se a existência de dados pessoais de pessoas n
+      n: 1
+    assuntos_top:
+    - assunto: Controle Social
+      n: 155
+    - assunto: Ciência, tecnologia e inovação
+      n: 95
+    - assunto: Transparência e acesso à informação
+      n: 78
+    - assunto: Clima
+      n: 71
   MDHC - Ministério dos Direitos Humanos e da Cidadania:
     node: br-ministerio-dos-direitos-humanos-e-da-cidadania
     pedidos: 495
@@ -1377,36 +1407,6 @@ orgaos:
       n: 63
     - assunto: Denúncia Crime
       n: 49
-  MCTI – Ministério da Ciência, Tecnologia, Inovações:
-    node: br-ministerio-da-ciencia-tecnologia-e-inovacao
-    pedidos: 494
-    concedido: 420
-    negado: 11
-    parcial: 22
-    inexistente: 17
-    sem_competencia: 9
-    fora_da_lai: 0
-    duplicada: 15
-    outra: 0
-    prorrogados: 82
-    recursos: 68
-    decididos: 453
-    pct_negado_ou_parcial: 7.3
-    pct_prorrogado: 16.6
-    motivos_top:
-    - motivo: "\0"
-      n: 493
-    - motivo: Inicialmente, constatou-se a existência de dados pessoais de pessoas n
-      n: 1
-    assuntos_top:
-    - assunto: Controle Social
-      n: 155
-    - assunto: Ciência, tecnologia e inovação
-      n: 94
-    - assunto: Transparência e acesso à informação
-      n: 78
-    - assunto: Clima
-      n: 70
   MESP - Ministério do Esporte:
     node: br-ministerio-do-esporte
     pedidos: 442
@@ -1497,8 +1497,8 @@ orgaos:
       n: 19
   MCID - Ministério das Cidades:
     node: br-ministerio-das-cidades
-    pedidos: 430
-    concedido: 329
+    pedidos: 431
+    concedido: 330
     negado: 4
     parcial: 75
     inexistente: 4
@@ -1508,28 +1508,28 @@ orgaos:
     outra: 0
     prorrogados: 110
     recursos: 44
-    decididos: 408
-    pct_negado_ou_parcial: 19.4
-    pct_prorrogado: 25.6
+    decididos: 409
+    pct_negado_ou_parcial: 19.3
+    pct_prorrogado: 25.5
     motivos_top:
     - motivo: "\0"
-      n: 429
+      n: 430
     - motivo: Referente à solicitação de envio da relação nominal e de endereços dos
       n: 1
     assuntos_top:
     - assunto: Minha Casa, Minha Vida e outras ações de habit
       n: 201
     - assunto: Infraestrutura rural e urbana
-      n: 90
+      n: 91
     - assunto: Saneamento ambiental
       n: 74
     - assunto: Gestão Pública
       n: 25
   MDIC - Ministério do Desenvolvimento, Indústria, Comércio e Serviços:
     node: br-ministerio-do-desenvolvimento-industria-comercio-e-servicos
-    pedidos: 416
+    pedidos: 417
     concedido: 218
-    negado: 53
+    negado: 54
     parcial: 87
     inexistente: 35
     sem_competencia: 4
@@ -1538,15 +1538,15 @@ orgaos:
     outra: 0
     prorrogados: 73
     recursos: 47
-    decididos: 358
-    pct_negado_ou_parcial: 39.1
+    decididos: 359
+    pct_negado_ou_parcial: 39.3
     pct_prorrogado: 17.5
     motivos_top:
     - motivo: "\0"
-      n: 416
+      n: 417
     assuntos_top:
     - assunto: Comércio Exterior
-      n: 189
+      n: 190
     - assunto: Transparência e acesso à informação
       n: 98
     - assunto: Desenvolvimento da indústria, do comércio e do
@@ -1555,8 +1555,8 @@ orgaos:
       n: 11
   COMAER – Comando da Aeronáutica:
     node: null
-    pedidos: 402
-    concedido: 348
+    pedidos: 407
+    concedido: 353
     negado: 14
     parcial: 2
     inexistente: 15
@@ -1564,14 +1564,14 @@ orgaos:
     fora_da_lai: 2
     duplicada: 19
     outra: 0
-    prorrogados: 228
+    prorrogados: 233
     recursos: 88
-    decididos: 364
-    pct_negado_ou_parcial: 4.4
-    pct_prorrogado: 56.7
+    decididos: 369
+    pct_negado_ou_parcial: 4.3
+    pct_prorrogado: 57.2
     motivos_top:
     - motivo: "\0"
-      n: 398
+      n: 403
     - motivo: MINISTÉRIO DA DEFESA COMANDO DA AERONÁUTICA Centro de Comunicação Soci
       n: 1
     - motivo: Diante do exposto, o acesso fora negado, nos termos do art. 13, inciso
@@ -1580,7 +1580,7 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Aeronáutica
-      n: 193
+      n: 198
     - assunto: Transparência e acesso à informação
       n: 112
     - assunto: Concursos e processos seletivos
@@ -1589,49 +1589,49 @@ orgaos:
       n: 13
   ANAC – Agência Nacional de Aviação Civil:
     node: br-anac
-    pedidos: 396
-    concedido: 192
-    negado: 9
-    parcial: 142
+    pedidos: 405
+    concedido: 194
+    negado: 10
+    parcial: 148
     inexistente: 29
     sem_competencia: 7
     fora_da_lai: 2
     duplicada: 15
     outra: 0
     prorrogados: 30
-    recursos: 65
-    decididos: 343
-    pct_negado_ou_parcial: 44.0
-    pct_prorrogado: 7.6
+    recursos: 69
+    decididos: 352
+    pct_negado_ou_parcial: 44.9
+    pct_prorrogado: 7.4
     motivos_top:
     - motivo: "\0"
-      n: 396
+      n: 405
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 388
+      n: 397
     - assunto: Transporte Aéreo
       n: 7
     - assunto: Cadastros e Documentação
       n: 1
   MPS - Ministério da Previdência Social:
     node: br-ministerio-da-previdencia-social
-    pedidos: 390
+    pedidos: 391
     concedido: 260
     negado: 27
-    parcial: 71
+    parcial: 72
     inexistente: 15
     sem_competencia: 5
     fora_da_lai: 2
     duplicada: 10
     outra: 0
-    prorrogados: 196
+    prorrogados: 197
     recursos: 77
-    decididos: 358
-    pct_negado_ou_parcial: 27.4
-    pct_prorrogado: 50.3
+    decididos: 359
+    pct_negado_ou_parcial: 27.6
+    pct_prorrogado: 50.4
     motivos_top:
     - motivo: "\0"
-      n: 383
+      n: 384
     - motivo: O requerente não possui o selo adequado.
       n: 1
     - motivo: 'Diante do exposto nos itens anteriores, entende-se que o fornecimento '
@@ -1642,15 +1642,15 @@ orgaos:
     - assunto: Transparência e acesso à informação
       n: 203
     - assunto: Gestão Pública
-      n: 138
+      n: 139
     - assunto: Regime de Previdência Próprio e Complementar
       n: 23
     - assunto: Concursos e processos seletivos
       n: 18
   CAPES – Coordenação de Aperfeiçoamento de Pessoal de Nível Superior:
     node: br-capes
-    pedidos: 375
-    concedido: 275
+    pedidos: 382
+    concedido: 282
     negado: 14
     parcial: 42
     inexistente: 14
@@ -1660,25 +1660,25 @@ orgaos:
     outra: 0
     prorrogados: 94
     recursos: 50
-    decididos: 331
-    pct_negado_ou_parcial: 16.9
-    pct_prorrogado: 25.1
+    decididos: 338
+    pct_negado_ou_parcial: 16.6
+    pct_prorrogado: 24.6
     motivos_top:
     - motivo: "\0"
-      n: 373
+      n: 380
     - motivo: Corresponde à informação pessoal de privacidade, honra e imagem.
       n: 1
     - motivo: Pedido registrado com identificação preservada, o que impede a verific
       n: 1
     assuntos_top:
     - assunto: Educação Superior
-      n: 219
+      n: 223
     - assunto: Transparência e acesso à informação
       n: 43
     - assunto: Certidões e Declarações
       n: 29
     - assunto: Relações internacionais
-      n: 24
+      n: 25
   UFPI – Fundação Universidade Federal do Piauí:
     node: br-fundacao-universidade-federal-do-piaui
     pedidos: 347
@@ -1741,11 +1741,11 @@ orgaos:
       n: 24
   IFPB – Instituto Federal de Educação, Ciência e Tecnologia da Paraíba:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-da-paraiba
-    pedidos: 336
+    pedidos: 337
     concedido: 297
     negado: 12
     parcial: 7
-    inexistente: 2
+    inexistente: 3
     sem_competencia: 8
     fora_da_lai: 10
     duplicada: 0
@@ -1754,25 +1754,25 @@ orgaos:
     recursos: 52
     decididos: 316
     pct_negado_ou_parcial: 6.0
-    pct_prorrogado: 25.0
+    pct_prorrogado: 24.9
     motivos_top:
     - motivo: "\0"
-      n: 336
+      n: 337
     assuntos_top:
     - assunto: Gestão de Pessoas
       n: 107
     - assunto: Concursos e processos seletivos
       n: 53
     - assunto: Transparência e acesso à informação
-      n: 41
+      n: 42
     - assunto: Gestão Pública
       n: 37
   BB – Banco do Brasil S.A.:
     node: br-banco-do-brasil
-    pedidos: 328
-    concedido: 114
+    pedidos: 330
+    concedido: 115
     negado: 157
-    parcial: 35
+    parcial: 36
     inexistente: 10
     sem_competencia: 5
     fora_da_lai: 1
@@ -1780,17 +1780,17 @@ orgaos:
     outra: 0
     prorrogados: 19
     recursos: 75
-    decididos: 306
+    decididos: 308
     pct_negado_ou_parcial: 62.7
     pct_prorrogado: 5.8
     motivos_top:
     - motivo: "\0"
-      n: 327
+      n: 329
     - motivo: O presente caso, apresenta a hipótese de informação pessoal, nos termo
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 183
+      n: 185
     - assunto: Concursos e processos seletivos
       n: 17
     - assunto: Patrocínio
@@ -1799,8 +1799,8 @@ orgaos:
       n: 15
   MCOM - Ministério das Comunicações:
     node: br-ministerio-das-comunicacoes
-    pedidos: 320
-    concedido: 238
+    pedidos: 321
+    concedido: 239
     negado: 7
     parcial: 38
     inexistente: 11
@@ -1810,12 +1810,12 @@ orgaos:
     outra: 0
     prorrogados: 89
     recursos: 23
-    decididos: 283
-    pct_negado_ou_parcial: 15.9
-    pct_prorrogado: 27.8
+    decididos: 284
+    pct_negado_ou_parcial: 15.8
+    pct_prorrogado: 27.7
     motivos_top:
     - motivo: "\0"
-      n: 320
+      n: 321
     assuntos_top:
     - assunto: TV Radiodifusão e outras mídias
       n: 149
@@ -1824,26 +1824,26 @@ orgaos:
     - assunto: Telecomunicações
       n: 24
     - assunto: Gestão Pública
-      n: 13
+      n: 14
   UFSC – Universidade Federal de Santa Catarina:
     node: br-universidade-federal-de-santa-catarina
-    pedidos: 316
-    concedido: 169
-    negado: 33
+    pedidos: 320
+    concedido: 171
+    negado: 34
     parcial: 71
     inexistente: 12
     sem_competencia: 4
     fora_da_lai: 21
-    duplicada: 6
+    duplicada: 7
     outra: 0
-    prorrogados: 95
-    recursos: 107
-    decididos: 273
-    pct_negado_ou_parcial: 38.1
-    pct_prorrogado: 30.1
+    prorrogados: 96
+    recursos: 108
+    decididos: 276
+    pct_negado_ou_parcial: 38.0
+    pct_prorrogado: 30.0
     motivos_top:
     - motivo: "\0"
-      n: 309
+      n: 313
     - motivo: De acordo com a área técnica consultadda,  [...] o tratamento dos dado
       n: 1
     - motivo: De acordo com a área técnica responsável,  informações relativas à saú
@@ -1852,17 +1852,17 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 133
+      n: 135
     - assunto: Informações processuais
       n: 29
     - assunto: Gestão de Pessoas
-      n: 25
+      n: 26
     - assunto: Concursos e processos seletivos
-      n: 18
+      n: 19
   UFMG – Universidade Federal de Minas Gerais:
     node: br-universidade-federal-de-minas-gerais
-    pedidos: 313
-    concedido: 237
+    pedidos: 314
+    concedido: 238
     negado: 20
     parcial: 22
     inexistente: 11
@@ -1872,12 +1872,12 @@ orgaos:
     outra: 0
     prorrogados: 81
     recursos: 73
-    decididos: 279
-    pct_negado_ou_parcial: 15.1
-    pct_prorrogado: 25.9
+    decididos: 280
+    pct_negado_ou_parcial: 15.0
+    pct_prorrogado: 25.8
     motivos_top:
     - motivo: "\0"
-      n: 306
+      n: 307
     - motivo: O nível de detalhamento das informações fáticas e narrativas pode perm
       n: 2
     - motivo: Fornecer acesso aos textos das manifestações de ouvidoria fere graveme
@@ -1886,7 +1886,7 @@ orgaos:
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 80
+      n: 81
     - assunto: Educação Superior
       n: 70
     - assunto: Concursos e processos seletivos
@@ -1923,38 +1923,38 @@ orgaos:
       n: 10
   FIOCRUZ – Fundação Oswaldo Cruz:
     node: br-fiocruz
-    pedidos: 306
+    pedidos: 305
     concedido: 159
-    negado: 28
+    negado: 27
     parcial: 95
     inexistente: 9
     sem_competencia: 5
     fora_da_lai: 2
     duplicada: 8
     outra: 0
-    prorrogados: 161
-    recursos: 128
-    decididos: 282
-    pct_negado_ou_parcial: 43.6
-    pct_prorrogado: 52.6
+    prorrogados: 160
+    recursos: 129
+    decididos: 281
+    pct_negado_ou_parcial: 43.4
+    pct_prorrogado: 52.5
     motivos_top:
     - motivo: "\0"
-      n: 17
+      n: 16
     - motivo: Em atenção à matéria em análise, registra-se que a proteção ao denunci
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
       n: 103
     - assunto: Gestão de Pessoas
-      n: 70
+      n: 69
     - assunto: Gestão Pública
       n: 35
     - assunto: Concursos e processos seletivos
       n: 27
   UNB – Fundação Universidade de Brasília:
     node: br-fundacao-universidade-de-brasilia
-    pedidos: 299
-    concedido: 256
+    pedidos: 301
+    concedido: 258
     negado: 7
     parcial: 28
     inexistente: 1
@@ -1962,27 +1962,27 @@ orgaos:
     fora_da_lai: 3
     duplicada: 3
     outra: 0
-    prorrogados: 61
+    prorrogados: 62
     recursos: 59
-    decididos: 291
-    pct_negado_ou_parcial: 12.0
-    pct_prorrogado: 20.4
+    decididos: 293
+    pct_negado_ou_parcial: 11.9
+    pct_prorrogado: 20.6
     motivos_top:
     - motivo: "\0"
-      n: 299
+      n: 301
     assuntos_top:
     - assunto: Transparência e acesso à informação
       n: 72
     - assunto: Educação Superior
       n: 68
     - assunto: Gestão de Pessoas
-      n: 42
+      n: 43
     - assunto: Gestão Pública
       n: 28
   IFPE – Instituto Federal de Educação, Ciência e Tecnologia de Pernambuco:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-pernambuco
-    pedidos: 298
-    concedido: 246
+    pedidos: 299
+    concedido: 247
     negado: 15
     parcial: 26
     inexistente: 4
@@ -1992,15 +1992,15 @@ orgaos:
     outra: 0
     prorrogados: 6
     recursos: 35
-    decididos: 287
-    pct_negado_ou_parcial: 14.3
+    decididos: 288
+    pct_negado_ou_parcial: 14.2
     pct_prorrogado: 2.0
     motivos_top:
     - motivo: "\0"
-      n: 298
+      n: 299
     assuntos_top:
     - assunto: Concursos e processos seletivos
-      n: 118
+      n: 119
     - assunto: Gestão de Pessoas
       n: 43
     - assunto: Transparência e acesso à informação
@@ -2009,8 +2009,8 @@ orgaos:
       n: 19
   UFRGS – Universidade Federal do Rio Grande do Sul:
     node: br-universidade-federal-do-rio-grande-do-sul
-    pedidos: 286
-    concedido: 243
+    pedidos: 287
+    concedido: 244
     negado: 9
     parcial: 8
     inexistente: 6
@@ -2020,12 +2020,12 @@ orgaos:
     outra: 0
     prorrogados: 56
     recursos: 66
-    decididos: 260
+    decididos: 261
     pct_negado_ou_parcial: 6.5
-    pct_prorrogado: 19.6
+    pct_prorrogado: 19.5
     motivos_top:
     - motivo: "\0"
-      n: 285
+      n: 286
     - motivo: Conforme a Nota nº 00059/2025/PROCURS/PFUFRGS/PGF/AGU, que ratificou o
       n: 1
     assuntos_top:
@@ -2036,11 +2036,11 @@ orgaos:
     - assunto: Gestão de Pessoas
       n: 44
     - assunto: Concursos e processos seletivos
-      n: 32
+      n: 33
   IFCE – Instituto Federal de Educação, Ciência e Tecnologia do Ceará:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-ceara
-    pedidos: 280
-    concedido: 245
+    pedidos: 281
+    concedido: 246
     negado: 9
     parcial: 3
     inexistente: 7
@@ -2048,21 +2048,21 @@ orgaos:
     fora_da_lai: 8
     duplicada: 4
     outra: 0
-    prorrogados: 123
+    prorrogados: 124
     recursos: 48
-    decididos: 257
+    decididos: 258
     pct_negado_ou_parcial: 4.7
-    pct_prorrogado: 43.9
+    pct_prorrogado: 44.1
     motivos_top:
     - motivo: "\0"
-      n: 280
+      n: 281
     assuntos_top:
     - assunto: Gestão de Pessoas
       n: 69
     - assunto: Transparência e acesso à informação
       n: 67
     - assunto: Concursos e processos seletivos
-      n: 56
+      n: 57
     - assunto: Gestão Pública
       n: 26
   UFRN – Universidade Federal do Rio Grande do Norte:
@@ -2101,28 +2101,28 @@ orgaos:
       n: 16
   PRF – Polícia Rodoviária Federal:
     node: br-policia-rodoviaria-federal
-    pedidos: 270
+    pedidos: 271
     concedido: 196
     negado: 15
     parcial: 39
-    inexistente: 8
+    inexistente: 9
     sem_competencia: 6
     fora_da_lai: 1
     duplicada: 5
     outra: 0
-    prorrogados: 46
+    prorrogados: 47
     recursos: 39
     decididos: 250
     pct_negado_ou_parcial: 21.6
-    pct_prorrogado: 17.0
+    pct_prorrogado: 17.3
     motivos_top:
     - motivo: "\0"
-      n: 269
+      n: 270
     - motivo: 'Ausência de comprovação de legitimidade do requerente para adquirir a '
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 240
+      n: 241
     - assunto: Normas e Fiscalização
       n: 10
     - assunto: Concursos e processos seletivos
@@ -2131,10 +2131,10 @@ orgaos:
       n: 3
   TRANSPETRO - Petrobras Transporte S.A:
     node: null
-    pedidos: 270
+    pedidos: 271
     concedido: 174
     negado: 23
-    parcial: 39
+    parcial: 40
     inexistente: 29
     sem_competencia: 0
     fora_da_lai: 4
@@ -2142,23 +2142,23 @@ orgaos:
     outra: 0
     prorrogados: 112
     recursos: 107
-    decididos: 236
-    pct_negado_ou_parcial: 26.3
-    pct_prorrogado: 41.5
+    decididos: 237
+    pct_negado_ou_parcial: 26.6
+    pct_prorrogado: 41.3
     motivos_top:
     - motivo: "\0"
-      n: 270
+      n: 271
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 268
+      n: 269
     - assunto: Patrocínio
       n: 1
     - assunto: Registro e Cadastro de Empresas
       n: 1
   UFMA – Fundação Universidade Federal do Maranhão:
     node: br-fundacao-universidade-federal-do-maranhao
-    pedidos: 267
-    concedido: 254
+    pedidos: 269
+    concedido: 256
     negado: 3
     parcial: 1
     inexistente: 2
@@ -2168,15 +2168,15 @@ orgaos:
     outra: 0
     prorrogados: 76
     recursos: 30
-    decididos: 258
-    pct_negado_ou_parcial: 1.6
-    pct_prorrogado: 28.5
+    decididos: 260
+    pct_negado_ou_parcial: 1.5
+    pct_prorrogado: 28.3
     motivos_top:
     - motivo: "\0"
-      n: 267
+      n: 269
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 203
+      n: 205
     - assunto: Concursos e processos seletivos
       n: 22
     - assunto: Gestão Pública
@@ -2185,10 +2185,10 @@ orgaos:
       n: 9
   ANATEL – Agência Nacional de Telecomunicações:
     node: br-anatel
-    pedidos: 266
-    concedido: 150
+    pedidos: 268
+    concedido: 151
     negado: 4
-    parcial: 67
+    parcial: 68
     inexistente: 22
     sem_competencia: 20
     fora_da_lai: 1
@@ -2196,21 +2196,53 @@ orgaos:
     outra: 0
     prorrogados: 27
     recursos: 19
-    decididos: 221
-    pct_negado_ou_parcial: 32.1
-    pct_prorrogado: 10.2
+    decididos: 223
+    pct_negado_ou_parcial: 32.3
+    pct_prorrogado: 10.1
     motivos_top:
     - motivo: "\0"
-      n: 266
+      n: 268
     assuntos_top:
     - assunto: Telecomunicações
-      n: 262
+      n: 264
     - assunto: Transparência e acesso à informação
       n: 2
     - assunto: Cadastros e Documentação
       n: 1
     - assunto: Gestão de Pessoas
       n: 1
+  UFC – Universidade Federal do Ceará:
+    node: br-universidade-federal-do-ceara
+    pedidos: 264
+    concedido: 216
+    negado: 16
+    parcial: 12
+    inexistente: 5
+    sem_competencia: 6
+    fora_da_lai: 2
+    duplicada: 7
+    outra: 0
+    prorrogados: 49
+    recursos: 36
+    decididos: 244
+    pct_negado_ou_parcial: 11.5
+    pct_prorrogado: 18.6
+    motivos_top:
+    - motivo: "\0"
+      n: 262
+    - motivo: O manifestante solicita dados pessoais, mas não possui conta ´GOV.BR d
+      n: 1
+    - motivo: 'A Lei Geral de Proteção de Dados (LGPD) em seu artigo 6º expressa que '
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 87
+    - assunto: Gestão de Pessoas
+      n: 57
+    - assunto: Educação Superior
+      n: 48
+    - assunto: Gestão escolar e administrativa
+      n: 41
   UFPB – Universidade Federal da Paraíba:
     node: br-universidade-federal-da-paraiba
     pedidos: 263
@@ -2241,38 +2273,34 @@ orgaos:
       n: 2
     - assunto: Educação Superior
       n: 2
-  UFC – Universidade Federal do Ceará:
-    node: br-universidade-federal-do-ceara
+  ANA – Agência Nacional de Águas:
+    node: br-ana
     pedidos: 263
-    concedido: 215
-    negado: 16
-    parcial: 12
+    concedido: 243
+    negado: 0
+    parcial: 4
     inexistente: 5
-    sem_competencia: 6
-    fora_da_lai: 2
-    duplicada: 7
+    sem_competencia: 7
+    fora_da_lai: 4
+    duplicada: 0
     outra: 0
-    prorrogados: 49
-    recursos: 36
-    decididos: 243
-    pct_negado_ou_parcial: 11.5
-    pct_prorrogado: 18.6
+    prorrogados: 7
+    recursos: 23
+    decididos: 247
+    pct_negado_ou_parcial: 1.6
+    pct_prorrogado: 2.7
     motivos_top:
     - motivo: "\0"
-      n: 261
-    - motivo: O manifestante solicita dados pessoais, mas não possui conta ´GOV.BR d
-      n: 1
-    - motivo: 'A Lei Geral de Proteção de Dados (LGPD) em seu artigo 6º expressa que '
-      n: 1
+      n: 263
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 87
-    - assunto: Gestão de Pessoas
-      n: 56
-    - assunto: Educação Superior
-      n: 48
-    - assunto: Gestão escolar e administrativa
-      n: 41
+      n: 72
+    - assunto: Informações processuais
+      n: 26
+    - assunto: Água
+      n: 23
+    - assunto: Estudos e Pesquisas
+      n: 17
   UFPE – Universidade Federal de Pernambuco:
     node: br-universidade-federal-de-pernambuco
     pedidos: 262
@@ -2301,38 +2329,10 @@ orgaos:
       n: 32
     - assunto: Transparência e acesso à informação
       n: 24
-  ANA – Agência Nacional de Águas:
-    node: br-ana
-    pedidos: 260
-    concedido: 240
-    negado: 0
-    parcial: 4
-    inexistente: 5
-    sem_competencia: 7
-    fora_da_lai: 4
-    duplicada: 0
-    outra: 0
-    prorrogados: 7
-    recursos: 23
-    decididos: 244
-    pct_negado_ou_parcial: 1.6
-    pct_prorrogado: 2.7
-    motivos_top:
-    - motivo: "\0"
-      n: 260
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 72
-    - assunto: Informações processuais
-      n: 26
-    - assunto: Água
-      n: 22
-    - assunto: Cadastros e Documentação
-      n: 15
   UFRJ – Universidade Federal do Rio de Janeiro:
     node: br-universidade-federal-do-rio-de-janeiro
-    pedidos: 257
-    concedido: 143
+    pedidos: 258
+    concedido: 144
     negado: 22
     parcial: 35
     inexistente: 40
@@ -2342,17 +2342,17 @@ orgaos:
     outra: 0
     prorrogados: 103
     recursos: 69
-    decididos: 200
-    pct_negado_ou_parcial: 28.5
-    pct_prorrogado: 40.1
+    decididos: 201
+    pct_negado_ou_parcial: 28.4
+    pct_prorrogado: 39.9
     motivos_top:
     - motivo: "\0"
-      n: 256
+      n: 257
     - motivo: Em atenção à sua solicitação, informamos que os dados relativos à vida
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 109
+      n: 110
     - assunto: Concursos e processos seletivos
       n: 30
     - assunto: Gestão de Pessoas
@@ -2409,6 +2409,64 @@ orgaos:
       n: 34
     - assunto: Transparência e acesso à informação
       n: 23
+  EMBRAPA – Empresa Brasileira de Pesquisa Agropecuária:
+    node: br-embrapa
+    pedidos: 244
+    concedido: 182
+    negado: 11
+    parcial: 16
+    inexistente: 17
+    sem_competencia: 4
+    fora_da_lai: 10
+    duplicada: 4
+    outra: 0
+    prorrogados: 29
+    recursos: 29
+    decididos: 209
+    pct_negado_ou_parcial: 12.9
+    pct_prorrogado: 11.9
+    motivos_top:
+    - motivo: "\0"
+      n: 243
+    - motivo: No caso em análise, o requerente não figura como titular dos dados sol
+      n: 1
+    assuntos_top:
+    - assunto: Atendimento ao público
+      n: 187
+    - assunto: Transparência e acesso à informação
+      n: 46
+    - assunto: Gestão de Pessoas
+      n: 6
+    - assunto: Assédio moral
+      n: 3
+  UFF – Universidade Federal Fluminense:
+    node: br-universidade-federal-fluminense
+    pedidos: 244
+    concedido: 180
+    negado: 7
+    parcial: 28
+    inexistente: 12
+    sem_competencia: 1
+    fora_da_lai: 12
+    duplicada: 4
+    outra: 0
+    prorrogados: 50
+    recursos: 64
+    decididos: 215
+    pct_negado_ou_parcial: 16.3
+    pct_prorrogado: 20.5
+    motivos_top:
+    - motivo: "\0"
+      n: 244
+    assuntos_top:
+    - assunto: Educação Superior
+      n: 50
+    - assunto: Transparência e acesso à informação
+      n: 36
+    - assunto: Concursos e processos seletivos
+      n: 24
+    - assunto: Gestão de Pessoas
+      n: 19
   UFG – Universidade Federal de Goiás:
     node: br-universidade-federal-de-goias
     pedidos: 243
@@ -2443,40 +2501,40 @@ orgaos:
       n: 16
     - assunto: Gestão Pública
       n: 14
-  EMBRAPA – Empresa Brasileira de Pesquisa Agropecuária:
-    node: br-embrapa
-    pedidos: 241
-    concedido: 179
-    negado: 11
-    parcial: 16
-    inexistente: 17
+  UFPA – Universidade Federal do Pará:
+    node: br-universidade-federal-do-para
+    pedidos: 243
+    concedido: 197
+    negado: 8
+    parcial: 11
+    inexistente: 11
     sem_competencia: 4
     fora_da_lai: 10
-    duplicada: 4
+    duplicada: 2
     outra: 0
-    prorrogados: 29
-    recursos: 29
-    decididos: 206
-    pct_negado_ou_parcial: 13.1
-    pct_prorrogado: 12.0
+    prorrogados: 48
+    recursos: 36
+    decididos: 216
+    pct_negado_ou_parcial: 8.8
+    pct_prorrogado: 19.8
     motivos_top:
     - motivo: "\0"
-      n: 240
-    - motivo: No caso em análise, o requerente não figura como titular dos dados sol
+      n: 242
+    - motivo: Os documentos solicitados contêm informações pessoais constantes do pr
       n: 1
     assuntos_top:
-    - assunto: Atendimento ao público
-      n: 185
+    - assunto: Canais de atendimento
+      n: 57
+    - assunto: Gestão Pública
+      n: 41
     - assunto: Transparência e acesso à informação
-      n: 45
-    - assunto: Gestão de Pessoas
-      n: 6
-    - assunto: Assédio moral
-      n: 3
+      n: 35
+    - assunto: Concursos e processos seletivos
+      n: 30
   MDA - Ministério do Desenvolvimento Agrário e Agricultura Familiar:
     node: br-ministerio-do-desenvolvimento-agrario
-    pedidos: 240
-    concedido: 138
+    pedidos: 241
+    concedido: 139
     negado: 10
     parcial: 66
     inexistente: 16
@@ -2486,17 +2544,17 @@ orgaos:
     outra: 0
     prorrogados: 58
     recursos: 22
-    decididos: 214
-    pct_negado_ou_parcial: 35.5
-    pct_prorrogado: 24.2
+    decididos: 215
+    pct_negado_ou_parcial: 35.3
+    pct_prorrogado: 24.1
     motivos_top:
     - motivo: "\0"
-      n: 239
+      n: 240
     - motivo: Em cumprimento a Lei nº 13.709, de 14 de agosto de 2018 (LGPD) e da Po
       n: 1
     assuntos_top:
     - assunto: Agricultura Familiar
-      n: 123
+      n: 124
     - assunto: Transparência e acesso à informação
       n: 39
     - assunto: Gestão de Pessoas
@@ -2505,8 +2563,8 @@ orgaos:
       n: 8
   IFMG – Instituto Federal de Educação, Ciência e Tecnologia de Minas Gerais:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-minas-gerais
-    pedidos: 238
-    concedido: 217
+    pedidos: 239
+    concedido: 218
     negado: 10
     parcial: 2
     inexistente: 1
@@ -2514,83 +2572,25 @@ orgaos:
     fora_da_lai: 4
     duplicada: 4
     outra: 0
-    prorrogados: 27
+    prorrogados: 28
     recursos: 67
-    decididos: 229
+    decididos: 230
     pct_negado_ou_parcial: 5.2
-    pct_prorrogado: 11.3
+    pct_prorrogado: 11.7
     motivos_top:
     - motivo: "\0"
-      n: 237
+      n: 238
     - motivo: A tipologia da doença (CID-10) é expressamente classificada como infor
       n: 1
     assuntos_top:
     - assunto: Educação Profissional e Tecnológica
-      n: 63
+      n: 64
     - assunto: Concursos e processos seletivos
       n: 36
     - assunto: Gestão de Pessoas
       n: 34
     - assunto: Transparência e acesso à informação
       n: 24
-  UFPA – Universidade Federal do Pará:
-    node: br-universidade-federal-do-para
-    pedidos: 238
-    concedido: 193
-    negado: 8
-    parcial: 11
-    inexistente: 10
-    sem_competencia: 4
-    fora_da_lai: 10
-    duplicada: 2
-    outra: 0
-    prorrogados: 47
-    recursos: 36
-    decididos: 212
-    pct_negado_ou_parcial: 9.0
-    pct_prorrogado: 19.7
-    motivos_top:
-    - motivo: "\0"
-      n: 237
-    - motivo: Os documentos solicitados contêm informações pessoais constantes do pr
-      n: 1
-    assuntos_top:
-    - assunto: Canais de atendimento
-      n: 52
-    - assunto: Gestão Pública
-      n: 41
-    - assunto: Transparência e acesso à informação
-      n: 35
-    - assunto: Concursos e processos seletivos
-      n: 30
-  UFF – Universidade Federal Fluminense:
-    node: br-universidade-federal-fluminense
-    pedidos: 237
-    concedido: 175
-    negado: 7
-    parcial: 28
-    inexistente: 11
-    sem_competencia: 1
-    fora_da_lai: 12
-    duplicada: 3
-    outra: 0
-    prorrogados: 50
-    recursos: 64
-    decididos: 210
-    pct_negado_ou_parcial: 16.7
-    pct_prorrogado: 21.1
-    motivos_top:
-    - motivo: "\0"
-      n: 237
-    assuntos_top:
-    - assunto: Educação Superior
-      n: 47
-    - assunto: Transparência e acesso à informação
-      n: 32
-    - assunto: Concursos e processos seletivos
-      n: 24
-    - assunto: Gestão de Pessoas
-      n: 19
   ANPD - Agência Nacional de Proteção de Dados:
     node: br-anpd
     pedidos: 227
@@ -2616,13 +2616,13 @@ orgaos:
     - assunto: Transparência e acesso à informação
       n: 70
     - assunto: Concursos e processos seletivos
-      n: 17
+      n: 18
     - assunto: Dados Pessoais - LGPD
       n: 9
   UFCG – Universidade Federal de Campina Grande:
     node: br-universidade-federal-de-campina-grande
-    pedidos: 224
-    concedido: 191
+    pedidos: 225
+    concedido: 192
     negado: 12
     parcial: 6
     inexistente: 3
@@ -2632,12 +2632,12 @@ orgaos:
     outra: 0
     prorrogados: 11
     recursos: 61
-    decididos: 209
+    decididos: 210
     pct_negado_ou_parcial: 8.6
     pct_prorrogado: 4.9
     motivos_top:
     - motivo: "\0"
-      n: 222
+      n: 223
     - motivo: A solicitação objeto deste NUP não se trata de pedido de acesso à info
       n: 1
     - motivo: 'Os dados só podem ser liberados com parecer consubstanciado do Comitê '
@@ -2646,15 +2646,15 @@ orgaos:
     - assunto: Transparência e acesso à informação
       n: 74
     - assunto: Concursos e processos seletivos
-      n: 36
+      n: 37
     - assunto: Educação Superior
       n: 19
     - assunto: Gestão de Pessoas
       n: 17
   MTur - Ministério do Turismo:
     node: br-ministerio-do-turismo
-    pedidos: 222
-    concedido: 158
+    pedidos: 224
+    concedido: 160
     negado: 2
     parcial: 36
     inexistente: 12
@@ -2663,20 +2663,20 @@ orgaos:
     duplicada: 9
     outra: 0
     prorrogados: 37
-    recursos: 14
-    decididos: 196
-    pct_negado_ou_parcial: 19.4
-    pct_prorrogado: 16.7
+    recursos: 17
+    decididos: 198
+    pct_negado_ou_parcial: 19.2
+    pct_prorrogado: 16.5
     motivos_top:
     - motivo: "\0"
-      n: 222
+      n: 224
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 118
+      n: 119
     - assunto: Turismo
       n: 61
     - assunto: Gestão Pública
-      n: 30
+      n: 31
     - assunto: Gestão de Pessoas
       n: 5
   UFAL – Universidade Federal de Alagoas:
@@ -2713,6 +2713,40 @@ orgaos:
       n: 11
     - assunto: Gestão de Pessoas
       n: 10
+  UFES – Universidade Federal do Espírito Santo:
+    node: br-universidade-federal-do-espirito-santo
+    pedidos: 218
+    concedido: 173
+    negado: 7
+    parcial: 14
+    inexistente: 4
+    sem_competencia: 2
+    fora_da_lai: 12
+    duplicada: 6
+    outra: 0
+    prorrogados: 64
+    recursos: 60
+    decididos: 194
+    pct_negado_ou_parcial: 10.8
+    pct_prorrogado: 29.4
+    motivos_top:
+    - motivo: "\0"
+      n: 215
+    - motivo: 'O pedido refere-se a informações acadêmicas individualizadas de aluno '
+      n: 1
+    - motivo: A solicitação foi registrada com Identidade Preservada, o que impede a
+      n: 1
+    - motivo: trata-se de informação pessoal referente a terceiro identificado (situ
+      n: 1
+    assuntos_top:
+    - assunto: Controle Social
+      n: 56
+    - assunto: Transparência e acesso à informação
+      n: 33
+    - assunto: Informações processuais
+      n: 28
+    - assunto: Concursos e processos seletivos
+      n: 18
   ANCINE – Agência Nacional do Cinema:
     node: br-ancine
     pedidos: 217
@@ -2743,8 +2777,8 @@ orgaos:
       n: 8
   UFSM – Universidade Federal de Santa Maria:
     node: br-universidade-federal-de-santa-maria
-    pedidos: 215
-    concedido: 185
+    pedidos: 216
+    concedido: 186
     negado: 8
     parcial: 8
     inexistente: 9
@@ -2754,63 +2788,29 @@ orgaos:
     outra: 0
     prorrogados: 62
     recursos: 46
-    decididos: 201
-    pct_negado_ou_parcial: 8.0
-    pct_prorrogado: 28.8
+    decididos: 202
+    pct_negado_ou_parcial: 7.9
+    pct_prorrogado: 28.7
     motivos_top:
     - motivo: "\0"
-      n: 213
+      n: 214
     - motivo: Não é possível fornecer informações acadêmicas a terceiros, sem a devi
       n: 1
     - motivo: Indefere-se o pedido de acesso à informação, nos termos em que formula
       n: 1
     assuntos_top:
     - assunto: Cadastros e Documentação
-      n: 79
+      n: 80
     - assunto: Transparência e acesso à informação
       n: 28
     - assunto: Concursos e processos seletivos
       n: 23
     - assunto: Educação Superior
       n: 12
-  UFES – Universidade Federal do Espírito Santo:
-    node: br-universidade-federal-do-espirito-santo
-    pedidos: 214
-    concedido: 169
-    negado: 7
-    parcial: 14
-    inexistente: 4
-    sem_competencia: 2
-    fora_da_lai: 12
-    duplicada: 6
-    outra: 0
-    prorrogados: 64
-    recursos: 60
-    decididos: 190
-    pct_negado_ou_parcial: 11.1
-    pct_prorrogado: 29.9
-    motivos_top:
-    - motivo: "\0"
-      n: 211
-    - motivo: 'O pedido refere-se a informações acadêmicas individualizadas de aluno '
-      n: 1
-    - motivo: A solicitação foi registrada com Identidade Preservada, o que impede a
-      n: 1
-    - motivo: trata-se de informação pessoal referente a terceiro identificado (situ
-      n: 1
-    assuntos_top:
-    - assunto: Controle Social
-      n: 55
-    - assunto: Transparência e acesso à informação
-      n: 33
-    - assunto: Informações processuais
-      n: 28
-    - assunto: Concursos e processos seletivos
-      n: 17
   UFMT – Fundação Universidade Federal de Mato Grosso:
     node: br-fundacao-universidade-federal-de-mato-grosso
-    pedidos: 211
-    concedido: 154
+    pedidos: 213
+    concedido: 156
     negado: 2
     parcial: 11
     inexistente: 10
@@ -2818,14 +2818,14 @@ orgaos:
     fora_da_lai: 17
     duplicada: 11
     outra: 0
-    prorrogados: 61
+    prorrogados: 62
     recursos: 32
-    decididos: 167
-    pct_negado_ou_parcial: 7.8
-    pct_prorrogado: 28.9
+    decididos: 169
+    pct_negado_ou_parcial: 7.7
+    pct_prorrogado: 29.1
     motivos_top:
     - motivo: "\0"
-      n: 210
+      n: 212
     - motivo: Considerando o Ofício nº 1/2026/SIC/UFMT (8807894), referente ao pedid
       n: 1
     assuntos_top:
@@ -2834,8 +2834,8 @@ orgaos:
     - assunto: Gestão Pública
       n: 33
     - assunto: Concursos e processos seletivos
-      n: 26
-    - assunto: Cadastros e Documentação
+      n: 27
+    - assunto: Educação Superior
       n: 26
   IFPI – Instituto Federal de Educação, Ciência e Tecnologia do Piauí:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-piaui
@@ -2895,26 +2895,26 @@ orgaos:
       n: 12
   UNIR – Fundação Universidade Federal de Rondônia:
     node: br-fundacao-universidade-federal-de-rondonia
-    pedidos: 206
-    concedido: 136
+    pedidos: 208
+    concedido: 137
     negado: 5
-    parcial: 35
+    parcial: 36
     inexistente: 17
     sem_competencia: 0
     fora_da_lai: 13
     duplicada: 0
     outra: 0
-    prorrogados: 52
+    prorrogados: 53
     recursos: 37
-    decididos: 176
-    pct_negado_ou_parcial: 22.7
-    pct_prorrogado: 25.2
+    decididos: 178
+    pct_negado_ou_parcial: 23.0
+    pct_prorrogado: 25.5
     motivos_top:
     - motivo: "\0"
-      n: 206
+      n: 208
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 73
+      n: 75
     - assunto: Ações Afirmativas
       n: 20
     - assunto: Educação Superior
@@ -2953,10 +2953,10 @@ orgaos:
       n: 3
   FINEP – Financiadora de Estudos e Projetos:
     node: br-finep
-    pedidos: 194
-    concedido: 134
+    pedidos: 196
+    concedido: 135
     negado: 17
-    parcial: 30
+    parcial: 31
     inexistente: 7
     sem_competencia: 0
     fora_da_lai: 0
@@ -2964,21 +2964,51 @@ orgaos:
     outra: 0
     prorrogados: 43
     recursos: 16
-    decididos: 181
-    pct_negado_ou_parcial: 26.0
-    pct_prorrogado: 22.2
+    decididos: 183
+    pct_negado_ou_parcial: 26.2
+    pct_prorrogado: 21.9
     motivos_top:
     - motivo: "\0"
-      n: 194
+      n: 196
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 90
+      n: 92
     - assunto: Ciência, tecnologia e inovação
       n: 20
     - assunto: Concursos e processos seletivos
       n: 13
     - assunto: Gestão de Pessoas
       n: 12
+  EBSERH – sede - Empresa Brasileira de Serviços Hospitalares:
+    node: br-ebserh
+    pedidos: 187
+    concedido: 147
+    negado: 14
+    parcial: 11
+    inexistente: 11
+    sem_competencia: 3
+    fora_da_lai: 1
+    duplicada: 0
+    outra: 0
+    prorrogados: 69
+    recursos: 109
+    decididos: 172
+    pct_negado_ou_parcial: 14.5
+    pct_prorrogado: 36.9
+    motivos_top:
+    - motivo: "\0"
+      n: 186
+    - motivo: O acesso foi negado porque os documentos solicitados contêm informaçõe
+      n: 1
+    assuntos_top:
+    - assunto: Concursos e processos seletivos
+      n: 101
+    - assunto: Transparência e acesso à informação
+      n: 62
+    - assunto: Proteção e Benefícios ao Trabalhador
+      n: 9
+    - assunto: Compras públicas
+      n: 5
   DATAPREV – Empresa de Tecnologia e Informações da Previdência:
     node: br-dataprev
     pedidos: 187
@@ -3007,42 +3037,12 @@ orgaos:
       n: 28
     - assunto: Gestão de Pessoas
       n: 15
-  EBSERH – sede - Empresa Brasileira de Serviços Hospitalares:
-    node: br-ebserh
-    pedidos: 186
-    concedido: 146
-    negado: 14
-    parcial: 11
-    inexistente: 11
-    sem_competencia: 3
-    fora_da_lai: 1
-    duplicada: 0
-    outra: 0
-    prorrogados: 68
-    recursos: 109
-    decididos: 171
-    pct_negado_ou_parcial: 14.6
-    pct_prorrogado: 36.6
-    motivos_top:
-    - motivo: "\0"
-      n: 185
-    - motivo: O acesso foi negado porque os documentos solicitados contêm informaçõe
-      n: 1
-    assuntos_top:
-    - assunto: Concursos e processos seletivos
-      n: 101
-    - assunto: Transparência e acesso à informação
-      n: 61
-    - assunto: Proteção e Benefícios ao Trabalhador
-      n: 9
-    - assunto: Compras públicas
-      n: 5
   UFS – Fundação Universidade Federal de Sergipe:
     node: br-fundacao-universidade-federal-de-sergipe
-    pedidos: 183
-    concedido: 132
+    pedidos: 185
+    concedido: 133
     negado: 5
-    parcial: 25
+    parcial: 26
     inexistente: 11
     sem_competencia: 0
     fora_da_lai: 5
@@ -3050,15 +3050,15 @@ orgaos:
     outra: 0
     prorrogados: 49
     recursos: 27
-    decididos: 162
-    pct_negado_ou_parcial: 18.5
-    pct_prorrogado: 26.8
+    decididos: 164
+    pct_negado_ou_parcial: 18.9
+    pct_prorrogado: 26.5
     motivos_top:
     - motivo: "\0"
-      n: 183
+      n: 185
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 112
+      n: 114
     - assunto: Estudos e Pesquisas
       n: 29
     - assunto: Concursos e processos seletivos
@@ -3067,8 +3067,8 @@ orgaos:
       n: 7
   UFRPE – Universidade Federal Rural de Pernambuco:
     node: br-universidade-federal-rural-de-pernambuco
-    pedidos: 180
-    concedido: 143
+    pedidos: 181
+    concedido: 144
     negado: 12
     parcial: 12
     inexistente: 0
@@ -3078,12 +3078,12 @@ orgaos:
     outra: 0
     prorrogados: 50
     recursos: 18
-    decididos: 167
-    pct_negado_ou_parcial: 14.4
-    pct_prorrogado: 27.8
+    decididos: 168
+    pct_negado_ou_parcial: 14.3
+    pct_prorrogado: 27.6
     motivos_top:
     - motivo: "\0"
-      n: 180
+      n: 181
     assuntos_top:
     - assunto: Estudos e Pesquisas
       n: 73
@@ -3095,8 +3095,8 @@ orgaos:
       n: 14
   MPA - Ministério da Pesca e Aquicultura:
     node: br-ministerio-da-pesca-e-aquicultura
-    pedidos: 180
-    concedido: 115
+    pedidos: 181
+    concedido: 116
     negado: 5
     parcial: 34
     inexistente: 17
@@ -3106,12 +3106,12 @@ orgaos:
     outra: 0
     prorrogados: 66
     recursos: 23
-    decididos: 154
-    pct_negado_ou_parcial: 25.3
-    pct_prorrogado: 36.7
+    decididos: 155
+    pct_negado_ou_parcial: 25.2
+    pct_prorrogado: 36.5
     motivos_top:
     - motivo: "\0"
-      n: 177
+      n: 178
     - motivo: Dessa forma, as informações solicitadas envolvem dados pessoais e info
       n: 1
     - motivo: Nos termos da Lei nº 13.709/2018 (Lei Geral de Proteção de Dados Pesso
@@ -3122,7 +3122,7 @@ orgaos:
     - assunto: Pesca e Aquicultura
       n: 78
     - assunto: Transparência e acesso à informação
-      n: 74
+      n: 75
     - assunto: Concursos e processos seletivos
       n: 11
     - assunto: Gestão Pública
@@ -3191,6 +3191,36 @@ orgaos:
       n: 17
     - assunto: Concursos e processos seletivos
       n: 16
+  UFT – Fundação Universidade Federal do Tocantins:
+    node: br-fundacao-universidade-federal-do-tocantins
+    pedidos: 174
+    concedido: 139
+    negado: 14
+    parcial: 5
+    inexistente: 2
+    sem_competencia: 2
+    fora_da_lai: 11
+    duplicada: 1
+    outra: 0
+    prorrogados: 20
+    recursos: 38
+    decididos: 158
+    pct_negado_ou_parcial: 12.0
+    pct_prorrogado: 11.5
+    motivos_top:
+    - motivo: "\0"
+      n: 173
+    - motivo: A demandante não comprovou por meio de documento pessoal ser a solicit
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 103
+    - assunto: Concursos e processos seletivos
+      n: 11
+    - assunto: Educação Superior
+      n: 10
+    - assunto: Ações Afirmativas
+      n: 8
   UFOB - Universidade Federal do Oeste da Bahia:
     node: br-universidade-federal-do-oeste-da-bahia
     pedidos: 173
@@ -3305,36 +3335,120 @@ orgaos:
     assuntos_top:
     - assunto: Transparência e acesso à informação
       n: 170
-  UFT – Fundação Universidade Federal do Tocantins:
-    node: br-fundacao-universidade-federal-do-tocantins
-    pedidos: 170
-    concedido: 136
-    negado: 13
-    parcial: 5
-    inexistente: 2
-    sem_competencia: 2
-    fora_da_lai: 11
-    duplicada: 1
+  UFSB - Universidade Federal do Sul da Bahia:
+    node: br-universidade-federal-do-sul-da-bahia
+    pedidos: 169
+    concedido: 139
+    negado: 1
+    parcial: 12
+    inexistente: 14
+    sem_competencia: 0
+    fora_da_lai: 1
+    duplicada: 2
     outra: 0
-    prorrogados: 20
-    recursos: 38
-    decididos: 154
-    pct_negado_ou_parcial: 11.7
-    pct_prorrogado: 11.8
+    prorrogados: 17
+    recursos: 67
+    decididos: 152
+    pct_negado_ou_parcial: 8.6
+    pct_prorrogado: 10.1
     motivos_top:
     - motivo: "\0"
       n: 169
-    - motivo: A demandante não comprovou por meio de documento pessoal ser a solicit
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 96
+    - assunto: Concursos e processos seletivos
+      n: 26
+    - assunto: Ações Afirmativas
+      n: 11
+    - assunto: Gestão Pública
+      n: 8
+  UFRR – Fundação Universidade Federal de Roraima:
+    node: br-fundacao-universidade-federal-de-roraima
+    pedidos: 169
+    concedido: 158
+    negado: 4
+    parcial: 1
+    inexistente: 3
+    sem_competencia: 3
+    fora_da_lai: 0
+    duplicada: 0
+    outra: 0
+    prorrogados: 67
+    recursos: 29
+    decididos: 163
+    pct_negado_ou_parcial: 3.1
+    pct_prorrogado: 39.6
+    motivos_top:
+    - motivo: "\0"
+      n: 169
+    assuntos_top:
+    - assunto: Educação Superior
+      n: 62
+    - assunto: Transparência e acesso à informação
+      n: 29
+    - assunto: Estudos e Pesquisas
+      n: 13
+    - assunto: Ações Afirmativas
+      n: 7
+  IFPA – Instituto Federal de Educação, Ciência e Tecnologia do Pará:
+    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-para
+    pedidos: 168
+    concedido: 155
+    negado: 3
+    parcial: 2
+    inexistente: 5
+    sem_competencia: 0
+    fora_da_lai: 3
+    duplicada: 0
+    outra: 0
+    prorrogados: 39
+    recursos: 50
+    decididos: 160
+    pct_negado_ou_parcial: 3.1
+    pct_prorrogado: 23.2
+    motivos_top:
+    - motivo: "\0"
+      n: 168
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 72
+    - assunto: Concursos e processos seletivos
+      n: 35
+    - assunto: Gestão de Pessoas
+      n: 25
+    - assunto: Pesquisa e Desenvolvimento
+      n: 17
+  UFERSA-RN – Universidade Federal Rural do Semi-Árido:
+    node: br-universidade-federal-rural-do-semi-arido
+    pedidos: 168
+    concedido: 135
+    negado: 5
+    parcial: 22
+    inexistente: 2
+    sem_competencia: 0
+    fora_da_lai: 4
+    duplicada: 0
+    outra: 0
+    prorrogados: 50
+    recursos: 25
+    decididos: 162
+    pct_negado_ou_parcial: 16.7
+    pct_prorrogado: 29.8
+    motivos_top:
+    - motivo: "\0"
+      n: 167
+    - motivo: Anonimização ou pseudonimização não assegura a proteção das informaçõe
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 99
-    - assunto: Concursos e processos seletivos
-      n: 11
+      n: 89
     - assunto: Educação Superior
+      n: 20
+    - assunto: Gestão de Pessoas
+      n: 14
+    - assunto: Concursos e processos seletivos
       n: 10
-    - assunto: Ações Afirmativas
-      n: 8
   MM - Ministério das Mulheres:
     node: br-ministerio-das-mulheres
     pedidos: 168
@@ -3365,34 +3479,6 @@ orgaos:
       n: 1
     - assunto: Compras públicas
       n: 1
-  UFRR – Fundação Universidade Federal de Roraima:
-    node: br-fundacao-universidade-federal-de-roraima
-    pedidos: 167
-    concedido: 156
-    negado: 4
-    parcial: 1
-    inexistente: 3
-    sem_competencia: 3
-    fora_da_lai: 0
-    duplicada: 0
-    outra: 0
-    prorrogados: 66
-    recursos: 29
-    decididos: 161
-    pct_negado_ou_parcial: 3.1
-    pct_prorrogado: 39.5
-    motivos_top:
-    - motivo: "\0"
-      n: 167
-    assuntos_top:
-    - assunto: Educação Superior
-      n: 62
-    - assunto: Transparência e acesso à informação
-      n: 29
-    - assunto: Estudos e Pesquisas
-      n: 12
-    - assunto: Ações Afirmativas
-      n: 7
   SGM - Serviço Geológico do Brasil:
     node: null
     pedidos: 167
@@ -3423,36 +3509,6 @@ orgaos:
       n: 34
     - assunto: Mineração
       n: 13
-  UFERSA-RN – Universidade Federal Rural do Semi-Árido:
-    node: br-universidade-federal-rural-do-semi-arido
-    pedidos: 166
-    concedido: 133
-    negado: 5
-    parcial: 22
-    inexistente: 2
-    sem_competencia: 0
-    fora_da_lai: 4
-    duplicada: 0
-    outra: 0
-    prorrogados: 50
-    recursos: 25
-    decididos: 160
-    pct_negado_ou_parcial: 16.9
-    pct_prorrogado: 30.1
-    motivos_top:
-    - motivo: "\0"
-      n: 165
-    - motivo: Anonimização ou pseudonimização não assegura a proteção das informaçõe
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 89
-    - assunto: Educação Superior
-      n: 20
-    - assunto: Gestão de Pessoas
-      n: 14
-    - assunto: Concursos e processos seletivos
-      n: 10
   UFAM – Fundação Universidade do Amazonas:
     node: br-fundacao-universidade-do-amazonas
     pedidos: 166
@@ -3511,66 +3567,38 @@ orgaos:
       n: 17
     - assunto: Compras públicas
       n: 7
-  UFSB - Universidade Federal do Sul da Bahia:
-    node: br-universidade-federal-do-sul-da-bahia
+  IFRN – Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte:
+    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-grande-do-norte
     pedidos: 165
-    concedido: 136
-    negado: 1
-    parcial: 11
-    inexistente: 14
-    sem_competencia: 0
-    fora_da_lai: 1
-    duplicada: 2
+    concedido: 115
+    negado: 9
+    parcial: 16
+    inexistente: 4
+    sem_competencia: 1
+    fora_da_lai: 17
+    duplicada: 3
     outra: 0
-    prorrogados: 17
-    recursos: 67
-    decididos: 148
-    pct_negado_ou_parcial: 8.1
-    pct_prorrogado: 10.3
+    prorrogados: 33
+    recursos: 6
+    decididos: 140
+    pct_negado_ou_parcial: 17.9
+    pct_prorrogado: 20.0
     motivos_top:
     - motivo: "\0"
       n: 165
     assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 92
-    - assunto: Concursos e processos seletivos
-      n: 26
-    - assunto: Ações Afirmativas
-      n: 11
-    - assunto: Gestão Pública
-      n: 8
-  IFPA – Instituto Federal de Educação, Ciência e Tecnologia do Pará:
-    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-para
-    pedidos: 163
-    concedido: 151
-    negado: 3
-    parcial: 2
-    inexistente: 4
-    sem_competencia: 0
-    fora_da_lai: 3
-    duplicada: 0
-    outra: 0
-    prorrogados: 36
-    recursos: 50
-    decididos: 156
-    pct_negado_ou_parcial: 3.2
-    pct_prorrogado: 22.1
-    motivos_top:
-    - motivo: "\0"
-      n: 163
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 72
-    - assunto: Concursos e processos seletivos
-      n: 34
     - assunto: Gestão de Pessoas
+      n: 31
+    - assunto: Concursos e processos seletivos
+      n: 24
+    - assunto: Transparência e acesso à informação
       n: 23
-    - assunto: Pesquisa e Desenvolvimento
+    - assunto: Gestão Pública
       n: 15
   CODEVASF – Companhia de Desenvolvimento dos Vales do São Francisco e do Parnaíba:
     node: br-codevasf
-    pedidos: 162
-    concedido: 150
+    pedidos: 165
+    concedido: 153
     negado: 3
     parcial: 4
     inexistente: 2
@@ -3578,19 +3606,19 @@ orgaos:
     fora_da_lai: 1
     duplicada: 1
     outra: 0
-    prorrogados: 54
+    prorrogados: 56
     recursos: 15
-    decididos: 157
-    pct_negado_ou_parcial: 4.5
-    pct_prorrogado: 33.3
+    decididos: 160
+    pct_negado_ou_parcial: 4.4
+    pct_prorrogado: 33.9
     motivos_top:
     - motivo: "\0"
-      n: 161
+      n: 164
     - motivo: O Cidadão não apresentou a documentação necessária para a disponibiliz
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 24
+      n: 26
     - assunto: Informações processuais
       n: 18
     - assunto: Concursos e processos seletivos
@@ -3625,34 +3653,40 @@ orgaos:
       n: 8
     - assunto: Ações Afirmativas
       n: 7
-  IFRN – Instituto Federal de Educação, Ciência e Tecnologia do Rio Grande do Norte:
-    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-grande-do-norte
-    pedidos: 161
-    concedido: 112
-    negado: 9
-    parcial: 16
-    inexistente: 4
-    sem_competencia: 1
-    fora_da_lai: 16
+  UFRRJ – Universidade Federal Rural do Rio de Janeiro:
+    node: br-universidade-federal-rural-do-rio-de-janeiro
+    pedidos: 158
+    concedido: 103
+    negado: 22
+    parcial: 11
+    inexistente: 16
+    sem_competencia: 2
+    fora_da_lai: 1
     duplicada: 3
     outra: 0
-    prorrogados: 33
-    recursos: 6
-    decididos: 137
-    pct_negado_ou_parcial: 18.2
-    pct_prorrogado: 20.5
+    prorrogados: 71
+    recursos: 49
+    decididos: 136
+    pct_negado_ou_parcial: 24.3
+    pct_prorrogado: 44.9
     motivos_top:
     - motivo: "\0"
-      n: 161
+      n: 155
+    - motivo: Em anexo
+      n: 1
+    - motivo: As  informações solicitadas (nome e salário) dizem respeito a empregad
+      n: 1
+    - motivo: As fichas funcionais e os documentos que compõem os assentamentos func
+      n: 1
     assuntos_top:
-    - assunto: Gestão de Pessoas
-      n: 29
-    - assunto: Concursos e processos seletivos
-      n: 24
     - assunto: Transparência e acesso à informação
-      n: 23
-    - assunto: Gestão Pública
-      n: 14
+      n: 39
+    - assunto: Concursos e processos seletivos
+      n: 15
+    - assunto: Ações Afirmativas
+      n: 13
+    - assunto: Gestão de Pessoas
+      n: 11
   UFOPA – Universidade Federal do Oeste do Pará:
     node: br-universidade-federal-do-oeste-do-para
     pedidos: 158
@@ -3711,40 +3745,6 @@ orgaos:
       n: 9
     - assunto: Concursos e processos seletivos
       n: 6
-  UFRRJ – Universidade Federal Rural do Rio de Janeiro:
-    node: br-universidade-federal-rural-do-rio-de-janeiro
-    pedidos: 157
-    concedido: 103
-    negado: 22
-    parcial: 11
-    inexistente: 16
-    sem_competencia: 1
-    fora_da_lai: 1
-    duplicada: 3
-    outra: 0
-    prorrogados: 71
-    recursos: 49
-    decididos: 136
-    pct_negado_ou_parcial: 24.3
-    pct_prorrogado: 45.2
-    motivos_top:
-    - motivo: "\0"
-      n: 154
-    - motivo: Em anexo
-      n: 1
-    - motivo: As  informações solicitadas (nome e salário) dizem respeito a empregad
-      n: 1
-    - motivo: As fichas funcionais e os documentos que compõem os assentamentos func
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 39
-    - assunto: Concursos e processos seletivos
-      n: 15
-    - assunto: Ações Afirmativas
-      n: 13
-    - assunto: Gestão de Pessoas
-      n: 11
   IFPR – Instituto Federal de Educação, Ciência e Tecnologia do Paraná:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-parana
     pedidos: 155
@@ -3773,6 +3773,34 @@ orgaos:
       n: 19
     - assunto: Gestão Pública
       n: 12
+  UNIVASF – Fundação Universidade Federal do Vale do São Francisco:
+    node: br-fundacao-universidade-federal-do-vale-do-sao-francisco
+    pedidos: 155
+    concedido: 142
+    negado: 5
+    parcial: 0
+    inexistente: 0
+    sem_competencia: 2
+    fora_da_lai: 1
+    duplicada: 5
+    outra: 0
+    prorrogados: 39
+    recursos: 14
+    decididos: 147
+    pct_negado_ou_parcial: 3.4
+    pct_prorrogado: 25.2
+    motivos_top:
+    - motivo: "\0"
+      n: 155
+    assuntos_top:
+    - assunto: Gestão de Pessoas
+      n: 29
+    - assunto: Educação Superior
+      n: 22
+    - assunto: Transparência e acesso à informação
+      n: 18
+    - assunto: Gestão Pública
+      n: 18
   UFVJM – Universidade Federal dos Vales do Jequitinhonha e Mucuri:
     node: br-universidade-federal-dos-vales-do-jequitinhonha-e-mucuri
     pedidos: 154
@@ -3801,34 +3829,6 @@ orgaos:
       n: 20
     - assunto: Gestão de Pessoas
       n: 14
-  UNIVASF – Fundação Universidade Federal do Vale do São Francisco:
-    node: br-fundacao-universidade-federal-do-vale-do-sao-francisco
-    pedidos: 154
-    concedido: 141
-    negado: 5
-    parcial: 0
-    inexistente: 0
-    sem_competencia: 2
-    fora_da_lai: 1
-    duplicada: 5
-    outra: 0
-    prorrogados: 39
-    recursos: 14
-    decididos: 146
-    pct_negado_ou_parcial: 3.4
-    pct_prorrogado: 25.3
-    motivos_top:
-    - motivo: "\0"
-      n: 154
-    assuntos_top:
-    - assunto: Gestão de Pessoas
-      n: 29
-    - assunto: Educação Superior
-      n: 22
-    - assunto: Transparência e acesso à informação
-      n: 18
-    - assunto: Gestão Pública
-      n: 18
   GSI-PR – Gabinete de Segurança Institucional da Presidência da República:
     node: br-gabinete-de-seguranca-institucional
     pedidos: 154
@@ -3859,6 +3859,94 @@ orgaos:
       n: 2
     - assunto: Tecnologia da Informação e Sistemas
       n: 2
+  IFSULDEMINAS – Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais:
+    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-sul-de-minas-gerais
+    pedidos: 152
+    concedido: 87
+    negado: 9
+    parcial: 8
+    inexistente: 8
+    sem_competencia: 0
+    fora_da_lai: 2
+    duplicada: 38
+    outra: 0
+    prorrogados: 30
+    recursos: 160
+    decididos: 104
+    pct_negado_ou_parcial: 16.3
+    pct_prorrogado: 19.7
+    motivos_top:
+    - motivo: "\0"
+      n: 150
+    - motivo: Lei 12.527/2011, Art. 31. O tratamento das informações pessoais deve s
+      n: 1
+    - motivo: Quanto às informações solicitadas, verifica-se que a relação pretendid
+      n: 1
+    assuntos_top:
+    - assunto: Benefícios e serviços
+      n: 32
+    - assunto: Transparência e acesso à informação
+      n: 15
+    - assunto: Compras públicas
+      n: 14
+    - assunto: Gestão de Pessoas
+      n: 14
+  UFRB – Universidade Federal do Recôncavo da Bahia:
+    node: br-universidade-federal-do-reconcavo-da-bahia
+    pedidos: 151
+    concedido: 130
+    negado: 4
+    parcial: 4
+    inexistente: 11
+    sem_competencia: 0
+    fora_da_lai: 1
+    duplicada: 1
+    outra: 0
+    prorrogados: 16
+    recursos: 23
+    decididos: 138
+    pct_negado_ou_parcial: 5.8
+    pct_prorrogado: 10.6
+    motivos_top:
+    - motivo: "\0"
+      n: 151
+    assuntos_top:
+    - assunto: Educação Superior
+      n: 31
+    - assunto: Transparência e acesso à informação
+      n: 25
+    - assunto: Concursos e processos seletivos
+      n: 22
+    - assunto: Gestão Pública
+      n: 13
+  HEMOBRÁS – Empresa Brasileira de Hemoderivados e Biotecnologia:
+    node: br-empresa-brasileira-de-hemoderivados-e-biotecnologia
+    pedidos: 150
+    concedido: 65
+    negado: 20
+    parcial: 48
+    inexistente: 11
+    sem_competencia: 0
+    fora_da_lai: 1
+    duplicada: 5
+    outra: 0
+    prorrogados: 5
+    recursos: 20
+    decididos: 133
+    pct_negado_ou_parcial: 51.1
+    pct_prorrogado: 3.3
+    motivos_top:
+    - motivo: "\0"
+      n: 150
+    assuntos_top:
+    - assunto: Concursos e processos seletivos
+      n: 61
+    - assunto: Transparência e acesso à informação
+      n: 47
+    - assunto: Gestão de Pessoas
+      n: 24
+    - assunto: Proteção e Benefícios ao Trabalhador
+      n: 5
   IFSPE – Instituto Federal de Educação, Ciência e Tecnologia do Sertão Pernambucano:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-sertao-pernambucano
     pedidos: 150
@@ -3915,62 +4003,68 @@ orgaos:
       n: 18
     - assunto: Ações Afirmativas
       n: 16
-  HEMOBRÁS – Empresa Brasileira de Hemoderivados e Biotecnologia:
-    node: br-empresa-brasileira-de-hemoderivados-e-biotecnologia
+  UFABC – Fundação Universidade Federal do ABC:
+    node: br-fundacao-universidade-federal-do-abc
     pedidos: 149
-    concedido: 65
-    negado: 20
-    parcial: 47
-    inexistente: 11
-    sem_competencia: 0
-    fora_da_lai: 1
-    duplicada: 5
+    concedido: 132
+    negado: 2
+    parcial: 8
+    inexistente: 2
+    sem_competencia: 1
+    fora_da_lai: 2
+    duplicada: 2
     outra: 0
-    prorrogados: 5
-    recursos: 20
-    decididos: 132
-    pct_negado_ou_parcial: 50.8
-    pct_prorrogado: 3.4
+    prorrogados: 23
+    recursos: 29
+    decididos: 142
+    pct_negado_ou_parcial: 7.0
+    pct_prorrogado: 15.4
     motivos_top:
     - motivo: "\0"
-      n: 149
+      n: 148
+    - motivo: As imagens captadas pelo CFTV contêm, além do momento relatado, o regi
+      n: 1
     assuntos_top:
-    - assunto: Concursos e processos seletivos
-      n: 60
+    - assunto: Gestão Pública
+      n: 35
+    - assunto: Educação Superior
+      n: 22
+    - assunto: Ações Afirmativas
+      n: 17
     - assunto: Transparência e acesso à informação
-      n: 47
-    - assunto: Gestão de Pessoas
-      n: 24
-    - assunto: Proteção e Benefícios ao Trabalhador
-      n: 5
-  UFRB – Universidade Federal do Recôncavo da Bahia:
-    node: br-universidade-federal-do-reconcavo-da-bahia
-    pedidos: 149
-    concedido: 128
-    negado: 4
-    parcial: 4
-    inexistente: 11
+      n: 14
+  UNIFESP – Universidade Federal de São Paulo:
+    node: br-universidade-federal-de-sao-paulo
+    pedidos: 148
+    concedido: 140
+    negado: 2
+    parcial: 3
+    inexistente: 0
     sem_competencia: 0
-    fora_da_lai: 1
+    fora_da_lai: 2
     duplicada: 1
     outra: 0
-    prorrogados: 15
-    recursos: 23
-    decididos: 136
-    pct_negado_ou_parcial: 5.9
-    pct_prorrogado: 10.1
+    prorrogados: 45
+    recursos: 17
+    decididos: 145
+    pct_negado_ou_parcial: 3.4
+    pct_prorrogado: 30.4
     motivos_top:
     - motivo: "\0"
-      n: 149
+      n: 146
+    - motivo: Visa o cumprimento da Lei Geral de Proteção de Dados (LGPD), essa medi
+      n: 1
+    - motivo: Motivação da solicitação.
+      n: 1
     assuntos_top:
-    - assunto: Educação Superior
-      n: 31
+    - assunto: Estudos e Pesquisas
+      n: 24
     - assunto: Transparência e acesso à informação
       n: 23
-    - assunto: Concursos e processos seletivos
-      n: 22
-    - assunto: Gestão Pública
-      n: 13
+    - assunto: Educação Superior
+      n: 21
+    - assunto: Ações Afirmativas
+      n: 14
   UTFPR – Universidade Tecnológica Federal do Paraná:
     node: br-universidade-tecnologica-federal-do-parana
     pedidos: 148
@@ -3999,98 +4093,6 @@ orgaos:
       n: 16
     - assunto: Gestão de Pessoas
       n: 15
-  IFSULDEMINAS – Instituto Federal de Educação, Ciência e Tecnologia do Sul de Minas Gerais:
-    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-sul-de-minas-gerais
-    pedidos: 148
-    concedido: 84
-    negado: 8
-    parcial: 8
-    inexistente: 8
-    sem_competencia: 0
-    fora_da_lai: 2
-    duplicada: 38
-    outra: 0
-    prorrogados: 30
-    recursos: 160
-    decididos: 100
-    pct_negado_ou_parcial: 16.0
-    pct_prorrogado: 20.3
-    motivos_top:
-    - motivo: "\0"
-      n: 147
-    - motivo: Lei 12.527/2011, Art. 31. O tratamento das informações pessoais deve s
-      n: 1
-    assuntos_top:
-    - assunto: Benefícios e serviços
-      n: 32
-    - assunto: Transparência e acesso à informação
-      n: 15
-    - assunto: Compras públicas
-      n: 14
-    - assunto: Gestão de Pessoas
-      n: 14
-  UFABC – Fundação Universidade Federal do ABC:
-    node: br-fundacao-universidade-federal-do-abc
-    pedidos: 147
-    concedido: 131
-    negado: 2
-    parcial: 7
-    inexistente: 2
-    sem_competencia: 1
-    fora_da_lai: 2
-    duplicada: 2
-    outra: 0
-    prorrogados: 21
-    recursos: 29
-    decididos: 140
-    pct_negado_ou_parcial: 6.4
-    pct_prorrogado: 14.3
-    motivos_top:
-    - motivo: "\0"
-      n: 146
-    - motivo: As imagens captadas pelo CFTV contêm, além do momento relatado, o regi
-      n: 1
-    assuntos_top:
-    - assunto: Gestão Pública
-      n: 35
-    - assunto: Educação Superior
-      n: 22
-    - assunto: Ações Afirmativas
-      n: 17
-    - assunto: Transparência e acesso à informação
-      n: 14
-  UNIFESP – Universidade Federal de São Paulo:
-    node: br-universidade-federal-de-sao-paulo
-    pedidos: 146
-    concedido: 138
-    negado: 2
-    parcial: 3
-    inexistente: 0
-    sem_competencia: 0
-    fora_da_lai: 2
-    duplicada: 1
-    outra: 0
-    prorrogados: 43
-    recursos: 17
-    decididos: 143
-    pct_negado_ou_parcial: 3.5
-    pct_prorrogado: 29.5
-    motivos_top:
-    - motivo: "\0"
-      n: 144
-    - motivo: Visa o cumprimento da Lei Geral de Proteção de Dados (LGPD), essa medi
-      n: 1
-    - motivo: Motivação da solicitação.
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 23
-    - assunto: Estudos e Pesquisas
-      n: 23
-    - assunto: Educação Superior
-      n: 21
-    - assunto: Ações Afirmativas
-      n: 14
   UNILAB – Universidade da Integração Internacional da Lusofonia Afro-Brasileira:
     node: br-universidade-da-integracao-internacional-da-lusofonia-afro-brasileira
     pedidos: 145
@@ -4177,6 +4179,38 @@ orgaos:
       n: 21
     - assunto: Concursos e processos seletivos
       n: 16
+  IFAL – Instituto Federal de Educação, Ciência e Tecnologia de Alagoas:
+    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-alagoas
+    pedidos: 142
+    concedido: 117
+    negado: 5
+    parcial: 7
+    inexistente: 4
+    sem_competencia: 2
+    fora_da_lai: 7
+    duplicada: 0
+    outra: 0
+    prorrogados: 30
+    recursos: 24
+    decididos: 129
+    pct_negado_ou_parcial: 9.3
+    pct_prorrogado: 21.1
+    motivos_top:
+    - motivo: "\0"
+      n: 140
+    - motivo: A imagem e a voz capturadas em uma prova didática (um ambiente de alta
+      n: 1
+    - motivo: A solicitação envolve documentos funcionais e cadastrais que podem con
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 75
+    - assunto: Gestão de Pessoas
+      n: 21
+    - assunto: Concursos e processos seletivos
+      n: 18
+    - assunto: Estudos e Pesquisas
+      n: 8
   UNIFAL-MG – Universidade Federal de Alfenas:
     node: br-universidade-federal-de-alfenas
     pedidos: 141
@@ -4233,66 +4267,34 @@ orgaos:
       n: 5
     - assunto: Concursos e processos seletivos
       n: 4
-  IFAL – Instituto Federal de Educação, Ciência e Tecnologia de Alagoas:
-    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-alagoas
-    pedidos: 139
-    concedido: 114
-    negado: 5
-    parcial: 7
-    inexistente: 4
-    sem_competencia: 2
-    fora_da_lai: 7
-    duplicada: 0
-    outra: 0
-    prorrogados: 30
-    recursos: 24
-    decididos: 126
-    pct_negado_ou_parcial: 9.5
-    pct_prorrogado: 21.6
-    motivos_top:
-    - motivo: "\0"
-      n: 137
-    - motivo: A imagem e a voz capturadas em uma prova didática (um ambiente de alta
-      n: 1
-    - motivo: A solicitação envolve documentos funcionais e cadastrais que podem con
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 75
-    - assunto: Gestão de Pessoas
-      n: 20
-    - assunto: Concursos e processos seletivos
-      n: 17
-    - assunto: Estudos e Pesquisas
-      n: 8
   UFPel – Fundação Universidade Federal de Pelotas:
     node: br-fundacao-universidade-federal-de-pelotas
-    pedidos: 137
-    concedido: 120
+    pedidos: 139
+    concedido: 121
     negado: 1
-    parcial: 6
+    parcial: 7
     inexistente: 2
     sem_competencia: 5
     fora_da_lai: 0
     duplicada: 3
     outra: 0
-    prorrogados: 35
+    prorrogados: 37
     recursos: 11
-    decididos: 127
-    pct_negado_ou_parcial: 5.5
-    pct_prorrogado: 25.5
+    decididos: 129
+    pct_negado_ou_parcial: 6.2
+    pct_prorrogado: 26.6
     motivos_top:
     - motivo: "\0"
-      n: 137
+      n: 139
     assuntos_top:
     - assunto: Transparência e acesso à informação
       n: 23
     - assunto: Educação Superior
       n: 22
+    - assunto: Ações Afirmativas
+      n: 15
     - assunto: Gestão Pública
       n: 14
-    - assunto: Gestão de Pessoas
-      n: 13
   UFCAT - Universidade Federal de Catalão:
     node: br-universidade-federal-de-catalao
     pedidos: 137
@@ -4357,10 +4359,10 @@ orgaos:
       n: 4
   UNILA – Universidade Federal da Integração Latino-Americana:
     node: br-universidade-federal-da-integracao-latino-americana
-    pedidos: 132
-    concedido: 115
+    pedidos: 135
+    concedido: 117
     negado: 6
-    parcial: 4
+    parcial: 5
     inexistente: 5
     sem_competencia: 0
     fora_da_lai: 0
@@ -4368,20 +4370,50 @@ orgaos:
     outra: 0
     prorrogados: 16
     recursos: 33
-    decididos: 125
-    pct_negado_ou_parcial: 8.0
-    pct_prorrogado: 12.1
+    decididos: 128
+    pct_negado_ou_parcial: 8.6
+    pct_prorrogado: 11.9
     motivos_top:
     - motivo: "\0"
-      n: 132
+      n: 135
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 111
+      n: 114
     - assunto: Concursos e processos seletivos
       n: 6
     - assunto: Educação Superior
       n: 6
     - assunto: Ações Afirmativas
+      n: 4
+  IFC – Instituto Federal de Educação, Ciência e Tecnologia Catarinense:
+    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-catarinense
+    pedidos: 130
+    concedido: 120
+    negado: 5
+    parcial: 2
+    inexistente: 0
+    sem_competencia: 0
+    fora_da_lai: 3
+    duplicada: 0
+    outra: 0
+    prorrogados: 8
+    recursos: 16
+    decididos: 127
+    pct_negado_ou_parcial: 5.5
+    pct_prorrogado: 6.2
+    motivos_top:
+    - motivo: "\0"
+      n: 129
+    - motivo: '. 1-Privacidade e Imagem: - Informações pessoais que dizem respeito à '
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 85
+    - assunto: Informações processuais
+      n: 8
+    - assunto: Gestão de Pessoas
+      n: 4
+    - assunto: Concursos e processos seletivos
       n: 4
   SERPRO – Serviço Federal de Processamento de Dados:
     node: br-serpro
@@ -4497,36 +4529,6 @@ orgaos:
       n: 14
     - assunto: Concursos e processos seletivos
       n: 11
-  IFC – Instituto Federal de Educação, Ciência e Tecnologia Catarinense:
-    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-catarinense
-    pedidos: 128
-    concedido: 119
-    negado: 5
-    parcial: 1
-    inexistente: 0
-    sem_competencia: 0
-    fora_da_lai: 3
-    duplicada: 0
-    outra: 0
-    prorrogados: 8
-    recursos: 15
-    decididos: 125
-    pct_negado_ou_parcial: 4.8
-    pct_prorrogado: 6.2
-    motivos_top:
-    - motivo: "\0"
-      n: 127
-    - motivo: '. 1-Privacidade e Imagem: - Informações pessoais que dizem respeito à '
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 84
-    - assunto: Informações processuais
-      n: 8
-    - assunto: Gestão de Pessoas
-      n: 4
-    - assunto: Concursos e processos seletivos
-      n: 4
   UFDPar - Universidade Federal do Delta do Parnaíba:
     node: br-universidade-federal-do-delta-do-parnaiba
     pedidos: 128
@@ -4617,8 +4619,8 @@ orgaos:
       n: 7
   IFB – Instituto Federal de Educação, Ciência e Tecnologia de Brasília:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-brasilia
-    pedidos: 127
-    concedido: 119
+    pedidos: 128
+    concedido: 120
     negado: 1
     parcial: 2
     inexistente: 1
@@ -4628,15 +4630,15 @@ orgaos:
     outra: 0
     prorrogados: 21
     recursos: 30
-    decididos: 122
-    pct_negado_ou_parcial: 2.5
-    pct_prorrogado: 16.5
+    decididos: 123
+    pct_negado_ou_parcial: 2.4
+    pct_prorrogado: 16.4
     motivos_top:
     - motivo: "\0"
-      n: 127
+      n: 128
     assuntos_top:
     - assunto: Concursos e processos seletivos
-      n: 24
+      n: 25
     - assunto: Gestão de Pessoas
       n: 17
     - assunto: Estudos e Pesquisas
@@ -4699,6 +4701,36 @@ orgaos:
       n: 15
     - assunto: Compras públicas
       n: 10
+  FCP – Fundação Cultural Palmares:
+    node: br-fundacao-cultural-palmares
+    pedidos: 124
+    concedido: 58
+    negado: 4
+    parcial: 18
+    inexistente: 21
+    sem_competencia: 19
+    fora_da_lai: 2
+    duplicada: 2
+    outra: 0
+    prorrogados: 34
+    recursos: 4
+    decididos: 80
+    pct_negado_ou_parcial: 27.5
+    pct_prorrogado: 27.4
+    motivos_top:
+    - motivo: "\0"
+      n: 123
+    - motivo: Da titularidade da informação. As Atas de Autodefinição são documentos
+      n: 1
+    assuntos_top:
+    - assunto: Informações processuais
+      n: 43
+    - assunto: Quilombolas, povos originários e comunidades t
+      n: 17
+    - assunto: Certidões e Declarações
+      n: 15
+    - assunto: Transparência e acesso à informação
+      n: 10
   IFRJ – Instituto Federal de Educação, Ciência e Tecnologia do Rio de Janeiro:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-rio-de-janeiro
     pedidos: 124
@@ -4727,36 +4759,6 @@ orgaos:
       n: 14
     - assunto: Educação Profissional e Tecnológica
       n: 11
-  FCP – Fundação Cultural Palmares:
-    node: br-fundacao-cultural-palmares
-    pedidos: 123
-    concedido: 58
-    negado: 4
-    parcial: 17
-    inexistente: 21
-    sem_competencia: 19
-    fora_da_lai: 2
-    duplicada: 2
-    outra: 0
-    prorrogados: 33
-    recursos: 4
-    decididos: 79
-    pct_negado_ou_parcial: 26.6
-    pct_prorrogado: 26.8
-    motivos_top:
-    - motivo: "\0"
-      n: 122
-    - motivo: Da titularidade da informação. As Atas de Autodefinição são documentos
-      n: 1
-    assuntos_top:
-    - assunto: Informações processuais
-      n: 42
-    - assunto: Quilombolas, povos originários e comunidades t
-      n: 17
-    - assunto: Certidões e Declarações
-      n: 15
-    - assunto: Transparência e acesso à informação
-      n: 10
   IFS – Instituto Federal de Educação, Ciência e Tecnologia de Sergipe:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-sergipe
     pedidos: 123
@@ -4785,6 +4787,36 @@ orgaos:
       n: 18
     - assunto: Gestão Pública
       n: 7
+  UFLA – Universidade Federal de Lavras:
+    node: br-universidade-federal-de-lavras
+    pedidos: 123
+    concedido: 107
+    negado: 3
+    parcial: 5
+    inexistente: 0
+    sem_competencia: 3
+    fora_da_lai: 4
+    duplicada: 1
+    outra: 0
+    prorrogados: 3
+    recursos: 14
+    decididos: 115
+    pct_negado_ou_parcial: 7.0
+    pct_prorrogado: 2.4
+    motivos_top:
+    - motivo: "\0"
+      n: 122
+    - motivo: A prova didática constitui produção intelectual individualizada do can
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 116
+    - assunto: Ações Afirmativas
+      n: 2
+    - assunto: Gestão de Pessoas
+      n: 2
+    - assunto: Concursos e processos seletivos
+      n: 1
   EPE – Empresa de Pesquisa Energética:
     node: br-empresa-de-pesquisa-energetica
     pedidos: 122
@@ -4815,6 +4847,36 @@ orgaos:
       n: 8
     - assunto: Concursos e processos seletivos
       n: 7
+  IFSC – Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina:
+    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-santa-catarina
+    pedidos: 122
+    concedido: 93
+    negado: 4
+    parcial: 3
+    inexistente: 7
+    sem_competencia: 3
+    fora_da_lai: 10
+    duplicada: 2
+    outra: 0
+    prorrogados: 3
+    recursos: 13
+    decididos: 100
+    pct_negado_ou_parcial: 7.0
+    pct_prorrogado: 2.5
+    motivos_top:
+    - motivo: "\0"
+      n: 121
+    - motivo: O referido processo contém informações pessoais relativas a agentes pú
+      n: 1
+    assuntos_top:
+    - assunto: Concursos e processos seletivos
+      n: 29
+    - assunto: Gestão de Pessoas
+      n: 12
+    - assunto: Estudos e Pesquisas
+      n: 11
+    - assunto: Transparência e acesso à informação
+      n: 9
   IFSP – Instituto Federal de Educação, Ciência e Tecnologia de São Paulo:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-sao-paulo
     pedidos: 122
@@ -4845,66 +4907,34 @@ orgaos:
       n: 17
     - assunto: Gestão Pública
       n: 16
-  IFSC – Instituto Federal de Educação, Ciência e Tecnologia de Santa Catarina:
-    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-santa-catarina
-    pedidos: 121
-    concedido: 92
-    negado: 4
-    parcial: 3
-    inexistente: 7
-    sem_competencia: 3
-    fora_da_lai: 10
-    duplicada: 2
+  CEFET-MG – Centro Federal de Educação Tecnológica de Minas Gerais:
+    node: null
+    pedidos: 120
+    concedido: 85
+    negado: 0
+    parcial: 2
+    inexistente: 10
+    sem_competencia: 8
+    fora_da_lai: 12
+    duplicada: 3
     outra: 0
-    prorrogados: 3
-    recursos: 13
-    decididos: 99
-    pct_negado_ou_parcial: 7.1
-    pct_prorrogado: 2.5
+    prorrogados: 35
+    recursos: 8
+    decididos: 87
+    pct_negado_ou_parcial: 2.3
+    pct_prorrogado: 29.2
     motivos_top:
     - motivo: "\0"
       n: 120
-    - motivo: O referido processo contém informações pessoais relativas a agentes pú
-      n: 1
     assuntos_top:
-    - assunto: Concursos e processos seletivos
+    - assunto: Transparência e acesso à informação
       n: 29
     - assunto: Gestão de Pessoas
-      n: 12
-    - assunto: Estudos e Pesquisas
-      n: 11
-    - assunto: Transparência e acesso à informação
+      n: 10
+    - assunto: Compras públicas
       n: 9
-  UFLA – Universidade Federal de Lavras:
-    node: br-universidade-federal-de-lavras
-    pedidos: 121
-    concedido: 105
-    negado: 3
-    parcial: 5
-    inexistente: 0
-    sem_competencia: 3
-    fora_da_lai: 4
-    duplicada: 1
-    outra: 0
-    prorrogados: 3
-    recursos: 14
-    decididos: 113
-    pct_negado_ou_parcial: 7.1
-    pct_prorrogado: 2.5
-    motivos_top:
-    - motivo: "\0"
-      n: 120
-    - motivo: A prova didática constitui produção intelectual individualizada do can
-      n: 1
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 115
-    - assunto: Ações Afirmativas
-      n: 2
-    - assunto: Gestão de Pessoas
-      n: 2
     - assunto: Concursos e processos seletivos
-      n: 1
+      n: 8
   DNOCS – Departamento Nacional de Obras Contra as Secas:
     node: br-dnocs
     pedidos: 119
@@ -4939,34 +4969,6 @@ orgaos:
       n: 15
     - assunto: Bibliotecas e Acervos Públicos
       n: 5
-  CEFET-MG – Centro Federal de Educação Tecnológica de Minas Gerais:
-    node: null
-    pedidos: 119
-    concedido: 84
-    negado: 0
-    parcial: 2
-    inexistente: 10
-    sem_competencia: 8
-    fora_da_lai: 12
-    duplicada: 3
-    outra: 0
-    prorrogados: 34
-    recursos: 8
-    decididos: 86
-    pct_negado_ou_parcial: 2.3
-    pct_prorrogado: 28.6
-    motivos_top:
-    - motivo: "\0"
-      n: 119
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 29
-    - assunto: Gestão de Pessoas
-      n: 10
-    - assunto: Compras públicas
-      n: 9
-    - assunto: Concursos e processos seletivos
-      n: 8
   FUNRei - Fundação Universidade Federal de São João Del Rei:
     node: br-fundacao-universidade-federal-de-sao-joao-del-rei
     pedidos: 118
@@ -4995,6 +4997,36 @@ orgaos:
       n: 13
     - assunto: Transparência e acesso à informação
       n: 11
+  UNIFEI – Universidade Federal de Itajubá:
+    node: br-universidade-federal-de-itajuba
+    pedidos: 117
+    concedido: 68
+    negado: 5
+    parcial: 9
+    inexistente: 5
+    sem_competencia: 4
+    fora_da_lai: 25
+    duplicada: 1
+    outra: 0
+    prorrogados: 61
+    recursos: 15
+    decididos: 82
+    pct_negado_ou_parcial: 17.1
+    pct_prorrogado: 52.1
+    motivos_top:
+    - motivo: "\0"
+      n: 115
+    - motivo: A LAI assegura o direito de acesso à informação pública, conforme disp
+      n: 2
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 90
+    - assunto: Ações Afirmativas
+      n: 5
+    - assunto: Estudos e Pesquisas
+      n: 5
+    - assunto: Cadastros e Documentação
+      n: 4
   UFCSPA – Fundação Universidade Federal de Ciências da Saúde de Porto Alegre:
     node: br-fundacao-universidade-federal-de-ciencias-da-saude-de-porto-alegre
     pedidos: 115
@@ -5025,36 +5057,36 @@ orgaos:
       n: 12
     - assunto: Educação Superior
       n: 7
-  UNIFEI – Universidade Federal de Itajubá:
-    node: br-universidade-federal-de-itajuba
+  UFGD – Fundação Universidade Federal da Grande Dourados:
+    node: br-fundacao-universidade-federal-da-grande-dourados
     pedidos: 114
-    concedido: 66
-    negado: 5
-    parcial: 9
-    inexistente: 5
-    sem_competencia: 4
-    fora_da_lai: 24
-    duplicada: 1
+    concedido: 103
+    negado: 6
+    parcial: 3
+    inexistente: 1
+    sem_competencia: 0
+    fora_da_lai: 1
+    duplicada: 0
     outra: 0
-    prorrogados: 60
-    recursos: 15
-    decididos: 80
-    pct_negado_ou_parcial: 17.5
-    pct_prorrogado: 52.6
+    prorrogados: 47
+    recursos: 5
+    decididos: 112
+    pct_negado_ou_parcial: 8.0
+    pct_prorrogado: 41.2
     motivos_top:
     - motivo: "\0"
-      n: 112
-    - motivo: A LAI assegura o direito de acesso à informação pública, conforme disp
-      n: 2
+      n: 113
+    - motivo: 'Justificativa do setor:   Em atenção ao pedido de acesso à informação '
+      n: 1
     assuntos_top:
+    - assunto: Controle Social
+      n: 26
     - assunto: Transparência e acesso à informação
-      n: 88
-    - assunto: Ações Afirmativas
-      n: 5
+      n: 13
     - assunto: Estudos e Pesquisas
-      n: 4
-    - assunto: Cadastros e Documentação
-      n: 4
+      n: 13
+    - assunto: Ações Afirmativas
+      n: 11
   UFJ - Universidade Federal de Jataí:
     node: br-universidade-federal-de-jatai
     pedidos: 114
@@ -5119,40 +5151,10 @@ orgaos:
       n: 17
     - assunto: Educação Profissional e Tecnológica
       n: 10
-  UFGD – Fundação Universidade Federal da Grande Dourados:
-    node: br-fundacao-universidade-federal-da-grande-dourados
-    pedidos: 112
-    concedido: 101
-    negado: 6
-    parcial: 3
-    inexistente: 1
-    sem_competencia: 0
-    fora_da_lai: 1
-    duplicada: 0
-    outra: 0
-    prorrogados: 47
-    recursos: 5
-    decididos: 110
-    pct_negado_ou_parcial: 8.2
-    pct_prorrogado: 42.0
-    motivos_top:
-    - motivo: "\0"
-      n: 111
-    - motivo: 'Justificativa do setor:   Em atenção ao pedido de acesso à informação '
-      n: 1
-    assuntos_top:
-    - assunto: Controle Social
-      n: 26
-    - assunto: Transparência e acesso à informação
-      n: 13
-    - assunto: Estudos e Pesquisas
-      n: 13
-    - assunto: Ações Afirmativas
-      n: 11
   IFMA – Instituto Federal de Educação, Ciência e Tecnologia do Maranhão:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-maranhao
-    pedidos: 111
-    concedido: 93
+    pedidos: 112
+    concedido: 94
     negado: 4
     parcial: 7
     inexistente: 1
@@ -5160,23 +5162,79 @@ orgaos:
     fora_da_lai: 4
     duplicada: 2
     outra: 0
-    prorrogados: 15
+    prorrogados: 16
     recursos: 9
-    decididos: 104
-    pct_negado_ou_parcial: 10.6
-    pct_prorrogado: 13.5
+    decididos: 105
+    pct_negado_ou_parcial: 10.5
+    pct_prorrogado: 14.3
     motivos_top:
     - motivo: "\0"
-      n: 111
+      n: 112
     assuntos_top:
     - assunto: Gestão de Pessoas
       n: 24
     - assunto: Concursos e processos seletivos
       n: 20
     - assunto: Ações Afirmativas
-      n: 9
+      n: 10
     - assunto: Gestão Pública
       n: 8
+  UNIRIO – Universidade Federal do Estado do Rio de Janeiro:
+    node: br-universidade-federal-do-estado-do-rio-de-janeiro
+    pedidos: 111
+    concedido: 75
+    negado: 1
+    parcial: 4
+    inexistente: 15
+    sem_competencia: 2
+    fora_da_lai: 6
+    duplicada: 8
+    outra: 0
+    prorrogados: 13
+    recursos: 13
+    decididos: 80
+    pct_negado_ou_parcial: 6.2
+    pct_prorrogado: 11.7
+    motivos_top:
+    - motivo: "\0"
+      n: 111
+    assuntos_top:
+    - assunto: Gestão Pública
+      n: 24
+    - assunto: Gestão de Pessoas
+      n: 20
+    - assunto: Educação Superior
+      n: 16
+    - assunto: Concursos e processos seletivos
+      n: 13
+  UNIPAMPA – Fundação Universidade Federal do Pampa:
+    node: br-fundacao-universidade-federal-do-pampa
+    pedidos: 110
+    concedido: 95
+    negado: 8
+    parcial: 4
+    inexistente: 3
+    sem_competencia: 0
+    fora_da_lai: 0
+    duplicada: 0
+    outra: 0
+    prorrogados: 18
+    recursos: 15
+    decididos: 107
+    pct_negado_ou_parcial: 11.2
+    pct_prorrogado: 16.4
+    motivos_top:
+    - motivo: "\0"
+      n: 110
+    assuntos_top:
+    - assunto: Concursos e processos seletivos
+      n: 27
+    - assunto: Gestão Pública
+      n: 27
+    - assunto: Gestão de Pessoas
+      n: 18
+    - assunto: Educação Superior
+      n: 16
   Autoridade Portuária de Santos S.A.:
     node: br-autoridade-portuaria-de-santos-s-a
     pedidos: 109
@@ -5209,33 +5267,33 @@ orgaos:
       n: 4
     - assunto: Compras públicas
       n: 3
-  UNIRIO – Universidade Federal do Estado do Rio de Janeiro:
-    node: br-universidade-federal-do-estado-do-rio-de-janeiro
+  UFNT - Universidade Federal do Norte do Tocantins:
+    node: br-universidade-federal-do-norte-do-tocantins
     pedidos: 109
-    concedido: 75
-    negado: 1
+    concedido: 98
+    negado: 0
     parcial: 4
-    inexistente: 14
-    sem_competencia: 2
-    fora_da_lai: 6
-    duplicada: 7
+    inexistente: 3
+    sem_competencia: 0
+    fora_da_lai: 4
+    duplicada: 0
     outra: 0
-    prorrogados: 13
-    recursos: 13
-    decididos: 80
-    pct_negado_ou_parcial: 6.2
-    pct_prorrogado: 11.9
+    prorrogados: 12
+    recursos: 10
+    decididos: 102
+    pct_negado_ou_parcial: 3.9
+    pct_prorrogado: 11.0
     motivos_top:
     - motivo: "\0"
       n: 109
     assuntos_top:
-    - assunto: Gestão Pública
-      n: 24
-    - assunto: Gestão de Pessoas
-      n: 19
+    - assunto: Transparência e acesso à informação
+      n: 20
     - assunto: Educação Superior
-      n: 16
-    - assunto: Concursos e processos seletivos
+      n: 15
+    - assunto: Ações Afirmativas
+      n: 14
+    - assunto: Estudos e Pesquisas
       n: 13
   IFES – Instituto Federal de Educação, Ciência e Tecnologia do Espírito Santo:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-espirito-santo
@@ -5265,33 +5323,33 @@ orgaos:
       n: 11
     - assunto: Controle Social
       n: 11
-  UFNT - Universidade Federal do Norte do Tocantins:
-    node: br-universidade-federal-do-norte-do-tocantins
+  CADE – Conselho Administrativo de Defesa Econômica:
+    node: br-cade
     pedidos: 108
-    concedido: 97
-    negado: 0
-    parcial: 4
-    inexistente: 3
-    sem_competencia: 0
-    fora_da_lai: 4
+    concedido: 88
+    negado: 1
+    parcial: 5
+    inexistente: 4
+    sem_competencia: 8
+    fora_da_lai: 2
     duplicada: 0
     outra: 0
-    prorrogados: 12
-    recursos: 10
-    decididos: 101
-    pct_negado_ou_parcial: 4.0
-    pct_prorrogado: 11.1
+    prorrogados: 8
+    recursos: 16
+    decididos: 94
+    pct_negado_ou_parcial: 6.4
+    pct_prorrogado: 7.4
     motivos_top:
     - motivo: "\0"
       n: 108
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 20
-    - assunto: Educação Superior
-      n: 15
-    - assunto: Ações Afirmativas
-      n: 13
-    - assunto: Estudos e Pesquisas
+      n: 27
+    - assunto: Cadastros e Documentação
+      n: 26
+    - assunto: Informações processuais
+      n: 17
+    - assunto: Defesa da concorrência e do consumidor, defesa
       n: 13
   ELETRONUCLEAR S.A.:
     node: br-eletronuclear-s-a
@@ -5352,34 +5410,6 @@ orgaos:
       n: 8
     - assunto: Assistência Hospitalar e Ambulatorial
       n: 3
-  UNIPAMPA – Fundação Universidade Federal do Pampa:
-    node: br-fundacao-universidade-federal-do-pampa
-    pedidos: 107
-    concedido: 92
-    negado: 8
-    parcial: 4
-    inexistente: 3
-    sem_competencia: 0
-    fora_da_lai: 0
-    duplicada: 0
-    outra: 0
-    prorrogados: 18
-    recursos: 15
-    decididos: 104
-    pct_negado_ou_parcial: 11.5
-    pct_prorrogado: 16.8
-    motivos_top:
-    - motivo: "\0"
-      n: 107
-    assuntos_top:
-    - assunto: Concursos e processos seletivos
-      n: 27
-    - assunto: Gestão Pública
-      n: 26
-    - assunto: Gestão de Pessoas
-      n: 18
-    - assunto: Educação Superior
-      n: 14
   UFSCar – Fundação Universidade Federal de São Carlos:
     node: br-fundacao-universidade-federal-de-sao-carlos
     pedidos: 106
@@ -5522,34 +5552,6 @@ orgaos:
       n: 10
     - assunto: Compras públicas
       n: 9
-  CADE – Conselho Administrativo de Defesa Econômica:
-    node: br-cade
-    pedidos: 103
-    concedido: 84
-    negado: 1
-    parcial: 4
-    inexistente: 4
-    sem_competencia: 8
-    fora_da_lai: 2
-    duplicada: 0
-    outra: 0
-    prorrogados: 8
-    recursos: 16
-    decididos: 89
-    pct_negado_ou_parcial: 5.6
-    pct_prorrogado: 7.8
-    motivos_top:
-    - motivo: "\0"
-      n: 103
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 27
-    - assunto: Cadastros e Documentação
-      n: 22
-    - assunto: Informações processuais
-      n: 17
-    - assunto: Defesa da concorrência e do consumidor, defesa
-      n: 12
   IPEA - Instituto de Pesquisa Econômica Aplicada:
     node: br-ipea
     pedidos: 103
@@ -5582,30 +5584,30 @@ orgaos:
       n: 7
   UNIFESSPA – Universidade Federal do Sul e Sudeste do Pará:
     node: br-universidade-federal-do-sul-e-sudeste-do-para
-    pedidos: 101
+    pedidos: 102
     concedido: 71
     negado: 9
     parcial: 9
-    inexistente: 1
+    inexistente: 2
     sem_competencia: 9
     fora_da_lai: 2
     duplicada: 0
     outra: 0
-    prorrogados: 23
+    prorrogados: 24
     recursos: 26
     decididos: 89
     pct_negado_ou_parcial: 20.2
-    pct_prorrogado: 22.8
+    pct_prorrogado: 23.5
     motivos_top:
     - motivo: "\0"
-      n: 101
+      n: 102
     assuntos_top:
     - assunto: Transparência e acesso à informação
       n: 24
     - assunto: Gestão de Pessoas
       n: 13
     - assunto: Ações Afirmativas
-      n: 11
+      n: 12
     - assunto: Gestão Pública
       n: 9
   UFV – Universidade Federal de Viçosa:
@@ -5698,8 +5700,8 @@ orgaos:
       n: 6
   HNSC – Hospital Nossa Senhora da Conceição S.A.:
     node: br-grupo-hospitalar-conceicao-s-a
-    pedidos: 97
-    concedido: 73
+    pedidos: 98
+    concedido: 74
     negado: 2
     parcial: 2
     inexistente: 6
@@ -5707,14 +5709,14 @@ orgaos:
     fora_da_lai: 9
     duplicada: 2
     outra: 0
-    prorrogados: 25
+    prorrogados: 26
     recursos: 20
-    decididos: 77
-    pct_negado_ou_parcial: 5.2
-    pct_prorrogado: 25.8
+    decididos: 78
+    pct_negado_ou_parcial: 5.1
+    pct_prorrogado: 26.5
     motivos_top:
     - motivo: "\0"
-      n: 95
+      n: 96
     - motivo: 'PREZADA,  EM ATENÇÃO À SOLICITAÇÃO ENCAMINHADA POR MEIO DA PLATAFORMA '
       n: 2
     assuntos_top:
@@ -5786,8 +5788,8 @@ orgaos:
       n: 5
   IFNMG – Instituto Federal de Educação, Ciência e Tecnologia do Norte de Minas Gerais:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-norte-de-minas-gerais
-    pedidos: 95
-    concedido: 83
+    pedidos: 96
+    concedido: 84
     negado: 1
     parcial: 5
     inexistente: 3
@@ -5795,14 +5797,14 @@ orgaos:
     fora_da_lai: 1
     duplicada: 2
     outra: 0
-    prorrogados: 19
+    prorrogados: 20
     recursos: 13
-    decididos: 89
+    decididos: 90
     pct_negado_ou_parcial: 6.7
-    pct_prorrogado: 20.0
+    pct_prorrogado: 20.8
     motivos_top:
     - motivo: "\0"
-      n: 95
+      n: 96
     assuntos_top:
     - assunto: Concursos e processos seletivos
       n: 18
@@ -5868,6 +5870,34 @@ orgaos:
       n: 10
     - assunto: Atendimento ao público
       n: 7
+  UFR - Universidade Federal de Rondonópolis:
+    node: br-universidade-federal-de-rondonopolis
+    pedidos: 95
+    concedido: 79
+    negado: 6
+    parcial: 0
+    inexistente: 4
+    sem_competencia: 1
+    fora_da_lai: 4
+    duplicada: 1
+    outra: 0
+    prorrogados: 13
+    recursos: 19
+    decididos: 85
+    pct_negado_ou_parcial: 7.1
+    pct_prorrogado: 13.7
+    motivos_top:
+    - motivo: "\0"
+      n: 95
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 61
+    - assunto: Gestão Pública
+      n: 6
+    - assunto: Ações Afirmativas
+      n: 5
+    - assunto: Educação Superior
+      n: 4
   BNB – Banco do Nordeste do Brasil S.A.:
     node: br-banco-do-nordeste-do-brasil-s-a
     pedidos: 94
@@ -5924,40 +5954,12 @@ orgaos:
       n: 12
     - assunto: Transparência e acesso à informação
       n: 12
-  UFR - Universidade Federal de Rondonópolis:
-    node: br-universidade-federal-de-rondonopolis
-    pedidos: 94
-    concedido: 79
-    negado: 6
-    parcial: 0
-    inexistente: 3
-    sem_competencia: 1
-    fora_da_lai: 4
-    duplicada: 1
-    outra: 0
-    prorrogados: 12
-    recursos: 19
-    decididos: 85
-    pct_negado_ou_parcial: 7.1
-    pct_prorrogado: 12.8
-    motivos_top:
-    - motivo: "\0"
-      n: 94
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 60
-    - assunto: Gestão Pública
-      n: 6
-    - assunto: Ações Afirmativas
-      n: 5
-    - assunto: Educação Superior
-      n: 4
   EBSERH - HU-UFGD – Hospital Universitário de Grande Dourados:
     node: br-ebserh
-    pedidos: 91
+    pedidos: 92
     concedido: 82
     negado: 4
-    parcial: 2
+    parcial: 3
     inexistente: 1
     sem_competencia: 0
     fora_da_lai: 0
@@ -5965,21 +5967,51 @@ orgaos:
     outra: 0
     prorrogados: 14
     recursos: 5
-    decididos: 88
-    pct_negado_ou_parcial: 6.8
-    pct_prorrogado: 15.4
+    decididos: 89
+    pct_negado_ou_parcial: 7.9
+    pct_prorrogado: 15.2
     motivos_top:
     - motivo: "\0"
-      n: 91
+      n: 92
     assuntos_top:
     - assunto: Concursos e processos seletivos
       n: 59
     - assunto: Transparência e acesso à informação
-      n: 22
+      n: 23
     - assunto: Dados Pessoais - LGPD
       n: 3
     - assunto: Controle Social
       n: 3
+  IFRO – Instituto Federal de Educação, Ciência e Tecnologia de Rondônia:
+    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-rondonia
+    pedidos: 90
+    concedido: 62
+    negado: 7
+    parcial: 3
+    inexistente: 10
+    sem_competencia: 1
+    fora_da_lai: 7
+    duplicada: 0
+    outra: 0
+    prorrogados: 14
+    recursos: 7
+    decididos: 72
+    pct_negado_ou_parcial: 13.9
+    pct_prorrogado: 15.6
+    motivos_top:
+    - motivo: "\0"
+      n: 89
+    - motivo: 'Considerando que os dados solicitados envolvem informações de saúde — '
+      n: 1
+    assuntos_top:
+    - assunto: Estudos e Pesquisas
+      n: 14
+    - assunto: Gestão de Pessoas
+      n: 14
+    - assunto: Educação Profissional e Tecnológica
+      n: 14
+    - assunto: Transparência e acesso à informação
+      n: 12
   EBSERH – CHC-UFPR (HC e MVFA) Complexo do Hospital de Clínicas da Universidade Federal do Paraná:
     node: br-ebserh
     pedidos: 89
@@ -6114,36 +6146,6 @@ orgaos:
       n: 10
     - assunto: Transparência e acesso à informação
       n: 7
-  IFRO – Instituto Federal de Educação, Ciência e Tecnologia de Rondônia:
-    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-rondonia
-    pedidos: 88
-    concedido: 60
-    negado: 7
-    parcial: 3
-    inexistente: 10
-    sem_competencia: 1
-    fora_da_lai: 7
-    duplicada: 0
-    outra: 0
-    prorrogados: 14
-    recursos: 7
-    decididos: 70
-    pct_negado_ou_parcial: 14.3
-    pct_prorrogado: 15.9
-    motivos_top:
-    - motivo: "\0"
-      n: 87
-    - motivo: 'Considerando que os dados solicitados envolvem informações de saúde — '
-      n: 1
-    assuntos_top:
-    - assunto: Estudos e Pesquisas
-      n: 14
-    - assunto: Gestão de Pessoas
-      n: 14
-    - assunto: Educação Profissional e Tecnológica
-      n: 14
-    - assunto: Transparência e acesso à informação
-      n: 11
   EBSERH - HUB-UNB - Hospital Universitário de Brasília:
     node: br-ebserh
     pedidos: 85
@@ -6174,6 +6176,36 @@ orgaos:
       n: 10
     - assunto: Dados Pessoais - LGPD
       n: 10
+  INFRAERO – Empresa Brasileira de Infra-Estrutura Aeroportuária:
+    node: br-infraero
+    pedidos: 84
+    concedido: 51
+    negado: 4
+    parcial: 2
+    inexistente: 18
+    sem_competencia: 7
+    fora_da_lai: 2
+    duplicada: 0
+    outra: 0
+    prorrogados: 29
+    recursos: 11
+    decididos: 57
+    pct_negado_ou_parcial: 10.5
+    pct_prorrogado: 34.5
+    motivos_top:
+    - motivo: "\0"
+      n: 83
+    - motivo: A Lei nº 13.709/2018 (LGPD) incide de modo complementar, disciplinando
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 17
+    - assunto: Cadastros e Documentação
+      n: 16
+    - assunto: Transporte Aéreo
+      n: 9
+    - assunto: Estudos e Pesquisas
+      n: 4
   EBSERH - HUAC-UFCG - Hospital Universitário Alcides Carneiro:
     node: br-ebserh
     pedidos: 84
@@ -6258,34 +6290,6 @@ orgaos:
       n: 7
     - assunto: Proteção e Benefícios ao Trabalhador
       n: 5
-  INFRAERO – Empresa Brasileira de Infra-Estrutura Aeroportuária:
-    node: br-infraero
-    pedidos: 81
-    concedido: 49
-    negado: 3
-    parcial: 2
-    inexistente: 18
-    sem_competencia: 7
-    fora_da_lai: 2
-    duplicada: 0
-    outra: 0
-    prorrogados: 26
-    recursos: 11
-    decididos: 54
-    pct_negado_ou_parcial: 9.3
-    pct_prorrogado: 32.1
-    motivos_top:
-    - motivo: "\0"
-      n: 81
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 17
-    - assunto: Cadastros e Documentação
-      n: 13
-    - assunto: Transporte Aéreo
-      n: 9
-    - assunto: Estudos e Pesquisas
-      n: 4
   IFSul – Instituto Federal de Educação, Ciência e Tecnologia Sul-Rio-Grandense:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-sul-rio-grandense
     pedidos: 79
@@ -6318,8 +6322,8 @@ orgaos:
       n: 9
   IFMS – Instituto Federal de Educação, Ciência e Tecnologia do Mato Grosso do Sul:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-mato-grosso-do-sul
-    pedidos: 77
-    concedido: 72
+    pedidos: 78
+    concedido: 73
     negado: 1
     parcial: 2
     inexistente: 0
@@ -6329,17 +6333,17 @@ orgaos:
     outra: 0
     prorrogados: 7
     recursos: 8
-    decididos: 75
-    pct_negado_ou_parcial: 4.0
-    pct_prorrogado: 9.1
+    decididos: 76
+    pct_negado_ou_parcial: 3.9
+    pct_prorrogado: 9.0
     motivos_top:
     - motivo: "\0"
-      n: 76
+      n: 77
     - motivo: 'Quando uma manifestação é encerrada sem gerar procedimento apuratório '
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 32
+      n: 33
     - assunto: Concursos e processos seletivos
       n: 11
     - assunto: Gestão de Pessoas
@@ -6404,8 +6408,8 @@ orgaos:
       n: 6
   IFAC – Instituto Federal de Educação, Ciência e Tecnologia do Acre:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-do-acre
-    pedidos: 74
-    concedido: 56
+    pedidos: 75
+    concedido: 57
     negado: 0
     parcial: 6
     inexistente: 3
@@ -6415,12 +6419,12 @@ orgaos:
     outra: 0
     prorrogados: 18
     recursos: 3
-    decididos: 62
-    pct_negado_ou_parcial: 9.7
-    pct_prorrogado: 24.3
+    decididos: 63
+    pct_negado_ou_parcial: 9.5
+    pct_prorrogado: 24.0
     motivos_top:
     - motivo: "\0"
-      n: 74
+      n: 75
     assuntos_top:
     - assunto: Gestão de Pessoas
       n: 16
@@ -6460,8 +6464,8 @@ orgaos:
       n: 6
   BASA – Banco da Amazônia S.A.:
     node: br-banco-da-amazonia-s-a
-    pedidos: 67
-    concedido: 34
+    pedidos: 68
+    concedido: 35
     negado: 5
     parcial: 13
     inexistente: 7
@@ -6471,21 +6475,51 @@ orgaos:
     outra: 0
     prorrogados: 16
     recursos: 13
-    decididos: 52
-    pct_negado_ou_parcial: 34.6
-    pct_prorrogado: 23.9
+    decididos: 53
+    pct_negado_ou_parcial: 34.0
+    pct_prorrogado: 23.5
     motivos_top:
     - motivo: "\0"
-      n: 67
+      n: 68
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 42
+      n: 43
     - assunto: Cadastros e Documentação
       n: 4
     - assunto: Compras públicas
       n: 3
     - assunto: Tecnologia da Informação e Sistemas
       n: 2
+  SFB – Serviço Florestal Brasileiro:
+    node: null
+    pedidos: 66
+    concedido: 40
+    negado: 1
+    parcial: 5
+    inexistente: 1
+    sem_competencia: 18
+    fora_da_lai: 0
+    duplicada: 1
+    outra: 0
+    prorrogados: 18
+    recursos: 8
+    decididos: 46
+    pct_negado_ou_parcial: 13.0
+    pct_prorrogado: 27.3
+    motivos_top:
+    - motivo: "\0"
+      n: 65
+    - motivo: Impossibilidade de atendimento, com fundamento na Resolução SFB nº 23/
+      n: 1
+    assuntos_top:
+    - assunto: Cadastros e Documentação
+      n: 33
+    - assunto: Meio ambiente
+      n: 12
+    - assunto: Proteção ambiental
+      n: 6
+    - assunto: Transparência e acesso à informação
+      n: 5
   SRI – Secretaria de Relações Institucionais da Presidência da República:
     node: br-secretaria-de-relacoes-institucionais
     pedidos: 66
@@ -6512,36 +6546,38 @@ orgaos:
       n: 3
     - assunto: Emendas Parlamentares
       n: 3
-  SFB – Serviço Florestal Brasileiro:
-    node: null
+  EBSERH - HUSM-UFSM - Hospital Universitário de Santa Maria:
+    node: br-ebserh
     pedidos: 65
-    concedido: 39
-    negado: 1
-    parcial: 5
-    inexistente: 1
-    sem_competencia: 18
+    concedido: 50
+    negado: 4
+    parcial: 1
+    inexistente: 10
+    sem_competencia: 0
     fora_da_lai: 0
-    duplicada: 1
+    duplicada: 0
     outra: 0
-    prorrogados: 18
-    recursos: 8
-    decididos: 45
-    pct_negado_ou_parcial: 13.3
-    pct_prorrogado: 27.7
+    prorrogados: 2
+    recursos: 7
+    decididos: 55
+    pct_negado_ou_parcial: 9.1
+    pct_prorrogado: 3.1
     motivos_top:
     - motivo: "\0"
-      n: 64
-    - motivo: Impossibilidade de atendimento, com fundamento na Resolução SFB nº 23/
+      n: 63
+    - motivo: Nível de acesso ao GOV.BR bronze.
+      n: 1
+    - motivo: Nível de acesso Gov.br bronze.
       n: 1
     assuntos_top:
-    - assunto: Cadastros e Documentação
-      n: 32
-    - assunto: Meio ambiente
-      n: 12
-    - assunto: Proteção ambiental
-      n: 6
+    - assunto: Concursos e processos seletivos
+      n: 42
     - assunto: Transparência e acesso à informação
-      n: 5
+      n: 16
+    - assunto: Dados Pessoais - LGPD
+      n: 4
+    - assunto: Compras públicas
+      n: 1
   EBSERH - HC-UFMG - Hospital das Clínicas da Universidade Federal de Minas Gerais:
     node: br-ebserh
     pedidos: 64
@@ -6570,38 +6606,6 @@ orgaos:
       n: 5
     - assunto: Educação Superior
       n: 4
-  EBSERH - HUSM-UFSM - Hospital Universitário de Santa Maria:
-    node: br-ebserh
-    pedidos: 64
-    concedido: 49
-    negado: 4
-    parcial: 1
-    inexistente: 10
-    sem_competencia: 0
-    fora_da_lai: 0
-    duplicada: 0
-    outra: 0
-    prorrogados: 2
-    recursos: 7
-    decididos: 54
-    pct_negado_ou_parcial: 9.3
-    pct_prorrogado: 3.1
-    motivos_top:
-    - motivo: "\0"
-      n: 62
-    - motivo: Nível de acesso ao GOV.BR bronze.
-      n: 1
-    - motivo: Nível de acesso Gov.br bronze.
-      n: 1
-    assuntos_top:
-    - assunto: Concursos e processos seletivos
-      n: 41
-    - assunto: Transparência e acesso à informação
-      n: 16
-    - assunto: Dados Pessoais - LGPD
-      n: 4
-    - assunto: Compras públicas
-      n: 1
   SGPR – Secretaria-Geral da Presidência da República:
     node: br-secretaria-geral-da-presidencia
     pedidos: 64
@@ -6800,6 +6804,64 @@ orgaos:
       n: 8
     - assunto: Transparência e acesso à informação
       n: 7
+  PREVIC – Superintendência Nacional de Previdência Complementar:
+    node: br-previc
+    pedidos: 59
+    concedido: 32
+    negado: 12
+    parcial: 3
+    inexistente: 10
+    sem_competencia: 2
+    fora_da_lai: 0
+    duplicada: 0
+    outra: 0
+    prorrogados: 17
+    recursos: 6
+    decididos: 47
+    pct_negado_ou_parcial: 31.9
+    pct_prorrogado: 28.8
+    motivos_top:
+    - motivo: "\0"
+      n: 58
+    - motivo: 'LEI  12527  Art. 10. Qualquer interessado poderá apresentar pedido de '
+      n: 1
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 35
+    - assunto: Regime de Previdência Próprio e Complementar
+      n: 12
+    - assunto: Informações processuais
+      n: 4
+    - assunto: Autorização, Regulação e Fiscalização
+      n: 4
+  EBC – Empresa Brasil de Comunicação S.A.:
+    node: br-empresa-brasil-de-comunicacao
+    pedidos: 58
+    concedido: 37
+    negado: 3
+    parcial: 4
+    inexistente: 6
+    sem_competencia: 2
+    fora_da_lai: 1
+    duplicada: 5
+    outra: 0
+    prorrogados: 11
+    recursos: 8
+    decididos: 44
+    pct_negado_ou_parcial: 15.9
+    pct_prorrogado: 19.0
+    motivos_top:
+    - motivo: "\0"
+      n: 58
+    assuntos_top:
+    - assunto: Atendimento ao público
+      n: 11
+    - assunto: Transparência e acesso à informação
+      n: 6
+    - assunto: Telecomunicações
+      n: 6
+    - assunto: Gestão Pública
+      n: 5
   CVM – Comissão de Valores Mobiliários:
     node: br-comissao-de-valores-mobiliarios
     pedidos: 58
@@ -6850,34 +6912,6 @@ orgaos:
       n: 13
     - assunto: Gestão de Pessoas
       n: 7
-  EBC – Empresa Brasil de Comunicação S.A.:
-    node: br-empresa-brasil-de-comunicacao
-    pedidos: 57
-    concedido: 36
-    negado: 3
-    parcial: 4
-    inexistente: 6
-    sem_competencia: 2
-    fora_da_lai: 1
-    duplicada: 5
-    outra: 0
-    prorrogados: 11
-    recursos: 8
-    decididos: 43
-    pct_negado_ou_parcial: 16.3
-    pct_prorrogado: 19.3
-    motivos_top:
-    - motivo: "\0"
-      n: 57
-    assuntos_top:
-    - assunto: Atendimento ao público
-      n: 10
-    - assunto: Transparência e acesso à informação
-      n: 6
-    - assunto: Telecomunicações
-      n: 6
-    - assunto: Gestão Pública
-      n: 5
   EBSERH - HUL-UFS - Hospital Regional de Lagarto:
     node: br-ebserh
     pedidos: 57
@@ -6906,36 +6940,36 @@ orgaos:
       n: 5
     - assunto: Dados Pessoais - LGPD
       n: 2
-  PREVIC – Superintendência Nacional de Previdência Complementar:
-    node: br-previc
-    pedidos: 57
-    concedido: 30
-    negado: 12
+  CDRJ – Companhia Docas do Rio de Janeiro:
+    node: br-companhia-docas-do-rio-de-janeiro
+    pedidos: 55
+    concedido: 43
+    negado: 2
     parcial: 3
-    inexistente: 10
-    sem_competencia: 2
-    fora_da_lai: 0
-    duplicada: 0
+    inexistente: 4
+    sem_competencia: 0
+    fora_da_lai: 1
+    duplicada: 2
     outra: 0
-    prorrogados: 16
-    recursos: 6
-    decididos: 45
-    pct_negado_ou_parcial: 33.3
-    pct_prorrogado: 28.1
+    prorrogados: 10
+    recursos: 5
+    decididos: 48
+    pct_negado_ou_parcial: 10.4
+    pct_prorrogado: 18.2
     motivos_top:
     - motivo: "\0"
-      n: 56
-    - motivo: 'LEI  12527  Art. 10. Qualquer interessado poderá apresentar pedido de '
+      n: 54
+    - motivo: Prezado,   Obrigada por entrar em contato com a Ouvidoria da PortosRio
       n: 1
     assuntos_top:
     - assunto: Transparência e acesso à informação
-      n: 35
-    - assunto: Regime de Previdência Próprio e Complementar
-      n: 10
-    - assunto: Informações processuais
-      n: 4
-    - assunto: Autorização, Regulação e Fiscalização
-      n: 4
+      n: 16
+    - assunto: Gestão de Pessoas
+      n: 8
+    - assunto: Cadastros e Documentação
+      n: 6
+    - assunto: Transporte aquaviário
+      n: 5
   HCPA – Hospital de Clínicas de Porto Alegre:
     node: br-hospital-de-clinicas-de-porto-alegre
     pedidos: 55
@@ -6966,35 +7000,33 @@ orgaos:
       n: 5
     - assunto: Economia e Finanças
       n: 3
-  CDRJ – Companhia Docas do Rio de Janeiro:
-    node: br-companhia-docas-do-rio-de-janeiro
-    pedidos: 54
-    concedido: 42
-    negado: 2
-    parcial: 3
-    inexistente: 4
-    sem_competencia: 0
-    fora_da_lai: 1
-    duplicada: 2
+  IFFAR – Instituto Federal de Educação, Ciência e Tecnologia Farroupilha:
+    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-farroupilha
+    pedidos: 55
+    concedido: 44
+    negado: 0
+    parcial: 2
+    inexistente: 1
+    sem_competencia: 1
+    fora_da_lai: 0
+    duplicada: 7
     outra: 0
-    prorrogados: 10
+    prorrogados: 8
     recursos: 5
-    decididos: 47
-    pct_negado_ou_parcial: 10.6
-    pct_prorrogado: 18.5
+    decididos: 46
+    pct_negado_ou_parcial: 4.3
+    pct_prorrogado: 14.5
     motivos_top:
     - motivo: "\0"
-      n: 53
-    - motivo: Prezado,   Obrigada por entrar em contato com a Ouvidoria da PortosRio
-      n: 1
+      n: 55
     assuntos_top:
-    - assunto: Transparência e acesso à informação
+    - assunto: Estudos e Pesquisas
       n: 16
     - assunto: Gestão de Pessoas
-      n: 8
-    - assunto: Cadastros e Documentação
-      n: 6
-    - assunto: Transporte aquaviário
+      n: 9
+    - assunto: Concursos e processos seletivos
+      n: 7
+    - assunto: Transparência e acesso à informação
       n: 5
   FUNDACENTRO – Fundação Jorge Duprat Figueiredo, de Segurança e Medicina do Trabalho:
     node: br-fundacao-jorge-duprat-figueiredo-de-seguranca-e-medicina-do-trabalho
@@ -7052,34 +7084,6 @@ orgaos:
       n: 11
     - assunto: Educação Básica
       n: 3
-  IFFAR – Instituto Federal de Educação, Ciência e Tecnologia Farroupilha:
-    node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-farroupilha
-    pedidos: 53
-    concedido: 42
-    negado: 0
-    parcial: 2
-    inexistente: 1
-    sem_competencia: 1
-    fora_da_lai: 0
-    duplicada: 7
-    outra: 0
-    prorrogados: 8
-    recursos: 5
-    decididos: 44
-    pct_negado_ou_parcial: 4.5
-    pct_prorrogado: 15.1
-    motivos_top:
-    - motivo: "\0"
-      n: 53
-    assuntos_top:
-    - assunto: Estudos e Pesquisas
-      n: 15
-    - assunto: Gestão de Pessoas
-      n: 9
-    - assunto: Concursos e processos seletivos
-      n: 6
-    - assunto: Transparência e acesso à informação
-      n: 5
   EBSERH - HU-UFJF - Hospital Universitário de Juiz de Fora:
     node: br-ebserh
     pedidos: 52
@@ -7220,6 +7224,34 @@ orgaos:
       n: 3
     - assunto: Atendimento ao público
       n: 2
+  SUFRAMA – Superintendência da Zona Franca de Manaus:
+    node: br-superintendencia-da-zona-franca-de-manaus
+    pedidos: 47
+    concedido: 21
+    negado: 12
+    parcial: 11
+    inexistente: 2
+    sem_competencia: 1
+    fora_da_lai: 0
+    duplicada: 0
+    outra: 0
+    prorrogados: 8
+    recursos: 4
+    decididos: 44
+    pct_negado_ou_parcial: 52.3
+    pct_prorrogado: 17.0
+    motivos_top:
+    - motivo: "\0"
+      n: 47
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 36
+    - assunto: Atendimento ao público
+      n: 8
+    - assunto: Benefícios e serviços
+      n: 2
+    - assunto: Cadastros e Documentação
+      n: 1
   FUNARTE – Fundação Nacional de Artes:
     node: br-funarte
     pedidos: 45
@@ -7276,34 +7308,6 @@ orgaos:
       n: 3
     - assunto: Compras públicas
       n: 2
-  SUFRAMA – Superintendência da Zona Franca de Manaus:
-    node: br-superintendencia-da-zona-franca-de-manaus
-    pedidos: 45
-    concedido: 21
-    negado: 12
-    parcial: 10
-    inexistente: 1
-    sem_competencia: 1
-    fora_da_lai: 0
-    duplicada: 0
-    outra: 0
-    prorrogados: 7
-    recursos: 4
-    decididos: 43
-    pct_negado_ou_parcial: 51.2
-    pct_prorrogado: 15.6
-    motivos_top:
-    - motivo: "\0"
-      n: 45
-    assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 34
-    - assunto: Atendimento ao público
-      n: 8
-    - assunto: Benefícios e serviços
-      n: 2
-    - assunto: Cadastros e Documentação
-      n: 1
   EBSERH - HU-UFSCAR - Hospital Universitário da Universidade Federal de São Carlos:
     node: br-ebserh
     pedidos: 44
@@ -7362,6 +7366,34 @@ orgaos:
       n: 4
     - assunto: Estudos e Pesquisas
       n: 3
+  EBSERH - HULW-UFPB - Hospital Universitário Lauro Wanderley:
+    node: br-ebserh
+    pedidos: 42
+    concedido: 39
+    negado: 1
+    parcial: 0
+    inexistente: 0
+    sem_competencia: 0
+    fora_da_lai: 0
+    duplicada: 2
+    outra: 0
+    prorrogados: 8
+    recursos: 0
+    decididos: 40
+    pct_negado_ou_parcial: 2.5
+    pct_prorrogado: 19.0
+    motivos_top:
+    - motivo: "\0"
+      n: 42
+    assuntos_top:
+    - assunto: Concursos e processos seletivos
+      n: 21
+    - assunto: Proteção e Benefícios ao Trabalhador
+      n: 8
+    - assunto: Controle Social
+      n: 6
+    - assunto: Transparência e acesso à informação
+      n: 3
   NAV Brasil Serviços de Navegação Aérea S.A:
     node: br-nav-brasil-servicos-de-navegacao-aerea-s-a
     pedidos: 42
@@ -7418,34 +7450,6 @@ orgaos:
       n: 3
     - assunto: Transparência e acesso à informação
       n: 2
-  EBSERH - HULW-UFPB - Hospital Universitário Lauro Wanderley:
-    node: br-ebserh
-    pedidos: 41
-    concedido: 38
-    negado: 1
-    parcial: 0
-    inexistente: 0
-    sem_competencia: 0
-    fora_da_lai: 0
-    duplicada: 2
-    outra: 0
-    prorrogados: 8
-    recursos: 0
-    decididos: 39
-    pct_negado_ou_parcial: 2.6
-    pct_prorrogado: 19.5
-    motivos_top:
-    - motivo: "\0"
-      n: 41
-    assuntos_top:
-    - assunto: Concursos e processos seletivos
-      n: 20
-    - assunto: Proteção e Benefícios ao Trabalhador
-      n: 8
-    - assunto: Controle Social
-      n: 6
-    - assunto: Transparência e acesso à informação
-      n: 3
   EBSERH - MEJC-UFRN - Maternidade Escola Januário Cicco:
     node: br-ebserh
     pedidos: 41
@@ -7767,7 +7771,7 @@ orgaos:
       n: 36
     assuntos_top:
     - assunto: Concursos e processos seletivos
-      n: 25
+      n: 26
     - assunto: Compras públicas
       n: 3
     - assunto: Dados Pessoais - LGPD
@@ -7888,6 +7892,34 @@ orgaos:
       n: 5
     - assunto: Concursos e processos seletivos
       n: 2
+  AEB – Agência Espacial Brasileira:
+    node: br-agencia-espacial-brasileira
+    pedidos: 31
+    concedido: 25
+    negado: 1
+    parcial: 1
+    inexistente: 0
+    sem_competencia: 3
+    fora_da_lai: 0
+    duplicada: 1
+    outra: 0
+    prorrogados: 4
+    recursos: 6
+    decididos: 27
+    pct_negado_ou_parcial: 7.4
+    pct_prorrogado: 12.9
+    motivos_top:
+    - motivo: "\0"
+      n: 31
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 25
+    - assunto: Ciência, tecnologia e inovação
+      n: 3
+    - assunto: Concursos e processos seletivos
+      n: 2
+    - assunto: Gestão de Pessoas
+      n: 1
   EBSERH - HU-UFS - Hospital Universitário da Universidade Federal de Sergipe:
     node: br-ebserh
     pedidos: 31
@@ -7970,33 +8002,33 @@ orgaos:
       n: 4
     - assunto: Proteção e Benefícios ao Trabalhador
       n: 2
-  AEB – Agência Espacial Brasileira:
-    node: br-agencia-espacial-brasileira
+  EBSERH - HDT/UFT - Hospital de Doenças Tropicais:
+    node: br-ebserh
     pedidos: 30
     concedido: 24
-    negado: 1
+    negado: 0
     parcial: 1
     inexistente: 0
     sem_competencia: 3
-    fora_da_lai: 0
+    fora_da_lai: 1
     duplicada: 1
     outra: 0
-    prorrogados: 4
-    recursos: 6
-    decididos: 26
-    pct_negado_ou_parcial: 7.7
-    pct_prorrogado: 13.3
+    prorrogados: 2
+    recursos: 7
+    decididos: 25
+    pct_negado_ou_parcial: 4.0
+    pct_prorrogado: 6.7
     motivos_top:
     - motivo: "\0"
       n: 30
     assuntos_top:
-    - assunto: Transparência e acesso à informação
-      n: 24
-    - assunto: Ciência, tecnologia e inovação
-      n: 3
     - assunto: Concursos e processos seletivos
+      n: 17
+    - assunto: Transparência e acesso à informação
+      n: 7
+    - assunto: Normas e Fiscalização
       n: 2
-    - assunto: Gestão de Pessoas
+    - assunto: Programas e Benefícios Sociais
       n: 1
   EBSERH - HU-UFSC - Hospital Universitário Professor Polydoro Ernani de São Thiago:
     node: br-ebserh
@@ -8026,34 +8058,6 @@ orgaos:
       n: 3
     - assunto: Assistência Hospitalar e Ambulatorial
       n: 2
-  EBSERH - HDT/UFT - Hospital de Doenças Tropicais:
-    node: br-ebserh
-    pedidos: 29
-    concedido: 23
-    negado: 0
-    parcial: 1
-    inexistente: 0
-    sem_competencia: 3
-    fora_da_lai: 1
-    duplicada: 1
-    outra: 0
-    prorrogados: 1
-    recursos: 7
-    decididos: 24
-    pct_negado_ou_parcial: 4.2
-    pct_prorrogado: 3.4
-    motivos_top:
-    - motivo: "\0"
-      n: 29
-    assuntos_top:
-    - assunto: Concursos e processos seletivos
-      n: 17
-    - assunto: Transparência e acesso à informação
-      n: 6
-    - assunto: Normas e Fiscalização
-      n: 2
-    - assunto: Programas e Benefícios Sociais
-      n: 1
   IFG – Instituto Federal de Educação, Ciência e Tecnologia de Goiás:
     node: br-instituto-federal-de-educacao-ciencia-e-tecnologia-de-goias
     pedidos: 29
@@ -8323,7 +8327,7 @@ orgaos:
     duplicada: 0
     outra: 0
     prorrogados: 2
-    recursos: 2
+    recursos: 3
     decididos: 24
     pct_negado_ou_parcial: 8.3
     pct_prorrogado: 8.3
@@ -8591,6 +8595,62 @@ orgaos:
       n: 2
     - assunto: Fundos
       n: 2
+  INSA – Instituto Nacional do Semi-Árido:
+    node: null
+    pedidos: 16
+    concedido: 16
+    negado: 0
+    parcial: 0
+    inexistente: 0
+    sem_competencia: 0
+    fora_da_lai: 0
+    duplicada: 0
+    outra: 0
+    prorrogados: 6
+    recursos: 0
+    decididos: 16
+    pct_negado_ou_parcial: null
+    pct_prorrogado: null
+    motivos_top:
+    - motivo: "\0"
+      n: 16
+    assuntos_top:
+    - assunto: Transparência e acesso à informação
+      n: 6
+    - assunto: Gestão de Pessoas
+      n: 5
+    - assunto: Concursos e processos seletivos
+      n: 4
+    - assunto: Atendimento ao público
+      n: 1
+  INPA – Instituto Nacional de Pesquisas da Amazônia:
+    node: null
+    pedidos: 15
+    concedido: 11
+    negado: 0
+    parcial: 0
+    inexistente: 0
+    sem_competencia: 2
+    fora_da_lai: 1
+    duplicada: 1
+    outra: 0
+    prorrogados: 0
+    recursos: 0
+    decididos: 11
+    pct_negado_ou_parcial: null
+    pct_prorrogado: null
+    motivos_top:
+    - motivo: "\0"
+      n: 15
+    assuntos_top:
+    - assunto: Gestão de Pessoas
+      n: 4
+    - assunto: Atendimento ao público
+      n: 3
+    - assunto: Apoio ao empreendedorismo, empresas, ME, EPP e
+      n: 3
+    - assunto: Concursos e processos seletivos
+      n: 2
   FCRB – Fundação Casa de Rui Barbosa:
     node: br-fundacao-casa-de-rui-barbosa
     pedidos: 14
@@ -8619,34 +8679,6 @@ orgaos:
       n: 2
     - assunto: Transparência e acesso à informação
       n: 2
-  INSA – Instituto Nacional do Semi-Árido:
-    node: null
-    pedidos: 14
-    concedido: 14
-    negado: 0
-    parcial: 0
-    inexistente: 0
-    sem_competencia: 0
-    fora_da_lai: 0
-    duplicada: 0
-    outra: 0
-    prorrogados: 5
-    recursos: 0
-    decididos: 14
-    pct_negado_ou_parcial: null
-    pct_prorrogado: null
-    motivos_top:
-    - motivo: "\0"
-      n: 14
-    assuntos_top:
-    - assunto: Gestão de Pessoas
-      n: 5
-    - assunto: Concursos e processos seletivos
-      n: 4
-    - assunto: Transparência e acesso à informação
-      n: 4
-    - assunto: Atendimento ao público
-      n: 1
   FUNASA – Fundação Nacional de Saúde:
     node: br-funasa
     pedidos: 14
@@ -8677,34 +8709,6 @@ orgaos:
       n: 1
     - assunto: Inclusão Digital
       n: 1
-  INPA – Instituto Nacional de Pesquisas da Amazônia:
-    node: null
-    pedidos: 14
-    concedido: 10
-    negado: 0
-    parcial: 0
-    inexistente: 0
-    sem_competencia: 2
-    fora_da_lai: 1
-    duplicada: 1
-    outra: 0
-    prorrogados: 0
-    recursos: 0
-    decididos: 10
-    pct_negado_ou_parcial: null
-    pct_prorrogado: null
-    motivos_top:
-    - motivo: "\0"
-      n: 14
-    assuntos_top:
-    - assunto: Gestão de Pessoas
-      n: 3
-    - assunto: Atendimento ao público
-      n: 3
-    - assunto: Apoio ao empreendedorismo, empresas, ME, EPP e
-      n: 3
-    - assunto: Concursos e processos seletivos
-      n: 2
   INPE-MCT – Instituto Nacional de Pesquisas Espaciais:
     node: br-inpe
     pedidos: 13
@@ -9451,15 +9455,15 @@ nao_casados:
 - orgao: CEX – Comando do Exército
   pedidos: 1375
 - orgao: CMAR – Comando da Marinha
-  pedidos: 746
+  pedidos: 747
 - orgao: COMAER – Comando da Aeronáutica
-  pedidos: 402
+  pedidos: 407
 - orgao: TRANSPETRO - Petrobras Transporte S.A
-  pedidos: 270
+  pedidos: 271
 - orgao: SGM - Serviço Geológico do Brasil
   pedidos: 167
 - orgao: CEFET-MG – Centro Federal de Educação Tecnológica de Minas Gerais
-  pedidos: 119
+  pedidos: 120
 - orgao: IF FLUMINENSE – Instituto Federal de Educação, Ciência e Tecnologia Fluminense
   pedidos: 99
 - orgao: IF GOIANO – Instituto Federal de Educação, Ciência e Tecnologia Goiano
@@ -9467,7 +9471,7 @@ nao_casados:
 - orgao: COAF - Conselho de Controle de Atividades Financeiras
   pedidos: 83
 - orgao: SFB – Serviço Florestal Brasileiro
-  pedidos: 65
+  pedidos: 66
 - orgao: EBSERH/HUPES-UFBA – EBSERH - Filial Hospital Universitário Edgard Santos
   pedidos: 63
 - orgao: CEFET-RJ – Centro Federal de Educação Tecnológica Celso Suckow da Fonseca
@@ -9485,9 +9489,9 @@ nao_casados:
 - orgao: Pré-Sal Petróleo S.A - Empresa Brasileira de Administração de Petróleo e Gás Natural S.A.
   pedidos: 24
 - orgao: INSA – Instituto Nacional do Semi-Árido
-  pedidos: 14
+  pedidos: 16
 - orgao: INPA – Instituto Nacional de Pesquisas da Amazônia
-  pedidos: 14
+  pedidos: 15
 - orgao: CTI – Centro de Tecnologia da Informação Renato Archer
   pedidos: 11
 - orgao: CETENE – Centro de Tecnologias Estratégicas do Nordeste
