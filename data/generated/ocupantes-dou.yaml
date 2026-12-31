@@ -1,12 +1,12 @@
 # GERADO por etl/ocupantes_dou.py. Não edite à mão.
-generated_at: '2026-12-24T16:50:41'
+generated_at: '2026-12-31T17:22:42'
 fonte: Diário Oficial da União — busca pública www.in.gov.br/consulta (todas as seções), consulta pelo nome do cargo
 nota: 'Ocupante achado buscando o CARGO no DOU (o inverso de etl/posses.py, que busca o nome). started_at = dia da PUBLICAÇÃO do ato de nomeação/designação/recondução, não o da posse. Só entra quando o
   cargo citado no ato casa com o cargo do grafo em todos os termos significativos; confiança alta = cargo e órgão casam, média = só o cargo casa (órgão vindo da sigla ou da hierarquia do ato) ou a nomeação
   é interina. Ato de exoneração/dispensa posterior descarta a pessoa. Em reitoria e estatal, ato anterior a quatro anos e meio cai para média: é o mais recente do DOU, mas o mandato já venceu.'
 janela:
   de: '2018-01-01'
-  ate: '2026-12-24'
+  ate: '2026-12-31'
 positions:
   br-autoridade-nacional-de-seguranca-nuclear-diretor-presidente:
   - id: br-p-alessandro-facure-neves-de-salles-soares
@@ -1674,6 +1674,21 @@ positions:
     ato: DECRETOS DE 4 DE DEZEMBRO DE 2024 (DO2, 2024-12-05)
     cargo_no_ato: Reitor da referida Universidade
     note: 'NOMEAR publicado no DOU em 05/12/2024; cargo no ato: "Reitor da referida Universidade". Data = publicação do ato, não a posse.'
+  br-fundacao-universidade-de-brasilia-reitor:
+  - id: br-p-rozana-reigota-naves
+    name: Rozana Reigota Naves
+    started_at: '2024-11-22'
+    entry_mode: nomeado
+    acting: false
+    source: dou
+    source_url: https://www.in.gov.br/web/dou/-/decreto-de-22-de-novembro-de-2024-597339422
+    checked_at: '2026-12-31'
+    verified: false
+    confianca: alta
+    criterio: papel casa e o órgão vem da qualificação no ato (Universidade de Brasília)
+    ato: DECRETO DE 22 DE NOVEMBRO DE 2024 (DO2_EXTRA_A, 2024-11-22)
+    cargo_no_ato: Reitora da referida Universidade
+    note: 'NOMEAR publicado no DOU em 22/11/2024; cargo no ato: "Reitora da referida Universidade". Data = publicação do ato, não a posse.'
 nao_encontrados:
 - br-amazonia-azul-tecnologias-de-defesa-s-a-presidente
 - br-autoridade-portuaria-de-santos-s-a-presidente
@@ -1878,7 +1893,7 @@ nao_encontrados_detalhe:
   cargo: Reitor do Instituto Federal de Educação, Ciência e Tecnologia do Sertão Paraibano
   tipo: reitoria
   consultas: 4
-  atos_lidos: 189
+  atos_lidos: 0
   motivo: cargo do ato é vice/adjunto/substituto
 - cargo_id: br-universidade-federal-da-fronteira-norte-reitor
   cargo: Reitor da Universidade Federal da Fronteira Norte
@@ -1929,19 +1944,17 @@ nao_encontrados_detalhe:
   atos_lidos: 1
   motivo: cargo do ato (Assessora Especial da Secretaria-Executiva da Secretaria de Relações I) não casa em todos os termos
 resumo:
-  cargos_alvo: 39
+  cargos_alvo: 37
   cargos_alvo_por_tipo:
-    autarquia: 3
+    autarquia: 2
     estatal: 23
-    fundacao: 3
+    fundacao: 2
     reitoria: 6
     secretaria: 4
-  cargos_processados: 39
-  resolvidos: 111
+  cargos_processados: 37
+  resolvidos: 112
   por_confianca:
-    alta: 3
+    alta: 1
   por_tipo:
-    autarquia: 1
-    fundacao: 1
     reitoria: 1
   sem_ato: 36
