@@ -1,22 +1,22 @@
 # GERADO por etl/historico.py. Não edite à mão.
-generated_at: '2026-12-31T17:33:17Z'
+generated_at: '2027-01-01T17:21:13Z'
 fonte: wikidata.org — P39 (cargo ocupado) com qualificadores P580/P582/P585/P1365/P1366/P2868 via busca haswbstatement; ou
   P488/P169/P1037 no item do órgão (rota org_item); desde 1985
 resumo:
-  cargos_com_historico: 60
+  cargos_com_historico: 66
   cargos_por_rota:
     busca: 8
-    mapa: 37
+    mapa: 43
     org_item: 7
     override: 8
   cargos_sem_qid: 80
-  cargos_vazios_no_wikidata: 11
+  cargos_vazios_no_wikidata: 5
   qids_invalidos: {}
-  mandatos: 537
-  mandatos_com_inicio_e_fim: 464
-  mandatos_sem_data: 207
-  mediana_geral_dias: 553
-  atualizados: 17
+  mandatos: 573
+  mandatos_com_inicio_e_fim: 493
+  mandatos_sem_data: 214
+  mediana_geral_dias: 549
+  atualizados: 21
   sem_qid:
     - br-ana-diretor
     - br-ana-dirigente
@@ -99,18 +99,172 @@ resumo:
     - br-telebras-dirigente
     - br-tribunal-superior-do-trabalho-presidente
   vazios:
-    - br-advogado-geral-da-uniao
-    - br-ibama-dirigente
     - br-ipea-dirigente
-    - br-ministro-de-estado-da-gestao
-    - br-ministro-de-estado-do-desenvolvimento-social
-    - br-ministro-de-estado-do-planejamento-e-orcamento
-    - br-presidente-da-camara-dos-deputados
     - br-agencia-espacial-brasileira-dirigente
     - br-anp-dirigente
     - br-procurador-geral-da-uniao
     - br-secretario-especial-da-receita-federal
 cargos:
+  br-advogado-geral-da-uniao:
+    qid: Q12276986
+    rota: mapa
+    nome: Advogado-Geral da União
+    ocupantes: 11
+    mandatos_n: 13
+    mediana_dias: 528
+    mandatos:
+      - qid: Q5441710
+        nome: Geraldo Magela da Cruz Quintão
+        inicio: '1993-07-06'
+        fim: '1994-12-31'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1935-07-01'
+        morte: '2024-12-27'
+        dias: 543
+        papel: null
+      - qid: Q5441710
+        nome: Geraldo Magela da Cruz Quintão
+        inicio: 1995-01
+        fim: '2000-01-24'
+        interino: false
+        substituiu: null
+        substituido_por: Q2362405
+        nascimento: '1935-07-01'
+        morte: '2024-12-27'
+        dias: 1849
+        papel: null
+      - qid: Q2362405
+        nome: Gilmar Mendes
+        inicio: 2000-01
+        fim: 2002-06
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1955-12-30'
+        morte: null
+        dias: 882
+        papel: null
+      - qid: Q10266077
+        nome: Dias Toffoli
+        inicio: 2007-03
+        fim: 2009-10
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1967-11-15'
+        morte: null
+        dias: 945
+        papel: null
+      - qid: Q3624445
+        nome: Luís Inácio Adams
+        inicio: '2009-10-23'
+        fim: '2016-03-03'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1965-03-02'
+        morte: null
+        dias: 2323
+        papel: null
+      - qid: Q10309291
+        nome: José Eduardo Cardozo
+        inicio: 2016-03
+        fim: 2016-05
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1959-04-18'
+        morte: null
+        dias: 61
+        papel: null
+      - qid: Q24076835
+        nome: Fábio Medina Osório
+        inicio: 2016-05
+        fim: 2016-09
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1967-07-31'
+        morte: null
+        dias: 123
+        papel: null
+      - qid: Q26884925
+        nome: Grace Mendonça
+        inicio: '2016-09-09'
+        fim: '2019-01-01'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1968-10-17'
+        morte: null
+        dias: 844
+        papel: null
+      - qid: Q60396070
+        nome: André Mendonça
+        inicio: '2019-01-01'
+        fim: '2020-04-28'
+        interino: false
+        substituiu: Q26884925
+        substituido_por: Q28920415
+        nascimento: '1972-12-27'
+        morte: null
+        dias: 483
+        papel: null
+      - qid: Q28920415
+        nome: José Levi Mello do Amaral Júnior
+        inicio: '2020-04-29'
+        fim: '2021-03-29'
+        interino: false
+        substituiu: Q60396070
+        substituido_por: Q60396070
+        nascimento: '1976-06-22'
+        morte: null
+        dias: 334
+        papel: null
+      - qid: Q60396070
+        nome: André Mendonça
+        inicio: '2021-03-29'
+        fim: '2021-08-06'
+        interino: false
+        substituiu: Q28920415
+        substituido_por: Q107972708
+        nascimento: '1972-12-27'
+        morte: null
+        dias: 130
+        papel: null
+      - qid: Q107972708
+        nome: Bruno Bianco
+        inicio: '2021-08-06'
+        fim: '2023-01-01'
+        interino: false
+        substituiu: Q60396070
+        substituido_por: Q115950187
+        nascimento: '1982'
+        morte: null
+        dias: 513
+        papel: null
+      - qid: Q115950187
+        nome: Jorge Messias
+        inicio: '2023-01-01'
+        fim: null
+        interino: false
+        substituiu: Q107972708
+        substituido_por: null
+        nascimento: '1980-02-25'
+        morte: null
+        dias: null
+        papel: null
+    por_presidente: {}
+    ocupante_atual: Jorge Rodrigo Araújo Messias
+    wikidata_mais_recente: Jorge Messias
+    wikidata_atualizado: true
+    ocupante_atual_no_wikidata: true
+    sem_data_n: 1
+    sem_data:
+      - qid: Q77626492
+        nome: Aurélio Virgílio Veiga Rios
   br-banco-do-brasil-dirigente:
     qid: Q98971588
     rota: mapa
@@ -1154,6 +1308,147 @@ cargos:
       Jair Bolsonaro: 1
     ocupante_atual: Lucia Alberta Andrade Baré
     wikidata_mais_recente: Joênia Wapichana
+    wikidata_atualizado: false
+    ocupante_atual_no_wikidata: false
+    sem_data_n: 0
+    sem_data: []
+  br-ibama-dirigente:
+    qid: Q104064343
+    rota: mapa
+    nome: Presidente do Ibama
+    ocupantes: 10
+    mandatos_n: 10
+    mediana_dias: 366
+    mandatos:
+      - qid: Q104099660
+        nome: Fernando César Mesquita
+        inicio: '1989-01-25'
+        fim: '1990-03-15'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1938-12-11'
+        morte: null
+        dias: 414
+        presidente: José Sarney
+        papel: null
+      - qid: Q10309083
+        nome: José Carlos Carvalho
+        inicio: '1990-09-04'
+        fim: '1990-11-05'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1952-09-05'
+        morte: null
+        dias: 62
+        presidente: Fernando Collor
+        papel: null
+      - qid: Q21531352
+        nome: Maria Tereza Jorge Pádua
+        inicio: '1992-03-23'
+        fim: '1992-07-17'
+        interino: false
+        substituiu: null
+        substituido_por: Q10283087
+        nascimento: '1943-05-08'
+        morte: null
+        dias: 116
+        presidente: Fernando Collor
+        papel: null
+      - qid: Q10283087
+        nome: Flávio Miragaia Perri
+        inicio: '1992-07-17'
+        fim: '1992-10-07'
+        interino: false
+        substituiu: Q21531352
+        substituido_por: null
+        nascimento: '1940-12-01'
+        morte: null
+        dias: 82
+        presidente: Fernando Collor
+        papel: null
+      - qid: Q10357609
+        nome: Raul Jungmann
+        inicio: '1995-02-21'
+        fim: '1996-04-29'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1952-04-03'
+        morte: '2026-01-18'
+        dias: 433
+        presidente: Fernando Henrique Cardoso
+        papel: null
+      - qid: Q104102369
+        nome: Bazileu Alves Margarido Neto
+        inicio: '2007-02-05'
+        fim: '2008-02-06'
+        interino: false
+        substituiu: null
+        substituido_por: Q10363391
+        nascimento: '1961-02-04'
+        morte: null
+        dias: 366
+        presidente: Lula
+        papel: null
+      - qid: Q10363391
+        nome: Roberto Messias Franco
+        inicio: '2008-02-06'
+        fim: '2010-05-04'
+        interino: false
+        substituiu: Q104102369
+        substituido_por: null
+        nascimento: '1946-12-30'
+        morte: null
+        dias: 818
+        presidente: Lula
+        papel: null
+      - qid: Q21490937
+        nome: Marilene Ramos
+        inicio: '2015-05-05'
+        fim: '2016-02-06'
+        interino: false
+        substituiu: null
+        substituido_por: Q104078453
+        nascimento: '1960-06-23'
+        morte: null
+        dias: 277
+        presidente: Dilma Rousseff
+        papel: null
+      - qid: Q104078453
+        nome: Suely Araújo
+        inicio: '2016-02-06'
+        fim: '2019-01-07'
+        interino: false
+        substituiu: Q21490937
+        substituido_por: Q104106746
+        nascimento: null
+        morte: null
+        dias: 1066
+        presidente: Dilma Rousseff
+        papel: null
+      - qid: Q104106746
+        nome: Eduardo Fortunato Bim
+        inicio: '2019-01-08'
+        fim: null
+        interino: false
+        substituiu: Q104078453
+        substituido_por: null
+        nascimento: '1979'
+        morte: null
+        dias: null
+        presidente: Jair Bolsonaro
+        papel: null
+    por_presidente:
+      José Sarney: 1
+      Fernando Collor: 3
+      Fernando Henrique Cardoso: 1
+      Lula: 2
+      Dilma Rousseff: 2
+      Jair Bolsonaro: 1
+    ocupante_atual: Jair Schmitt
+    wikidata_mais_recente: Eduardo Fortunato Bim
     wikidata_atualizado: false
     ocupante_atual_no_wikidata: false
     sem_data_n: 0
@@ -2702,7 +2997,7 @@ cargos:
     wikidata_mais_recente: Fernando Haddad
     wikidata_atualizado: false
     ocupante_atual_no_wikidata: false
-    sem_data_n: 42
+    sem_data_n: 43
     sem_data:
       - qid: Q314698
         nome: Rodrigues Alves
@@ -2736,6 +3031,8 @@ cargos:
         nome: Sebastião Paes de Almeida
       - qid: Q8559941
         nome: Dilson Funaro
+      - qid: Q8263809
+        nome: Carlos Carneiro de Campos
       - qid: Q10312133
         nome: João Ribeiro de Oliveira e Sousa
       - qid: Q8963541
@@ -2750,14 +3047,14 @@ cargos:
         nome: Maílson da Nóbrega
       - qid: Q3069477
         nome: Fernando José de Portugal e Castro
-      - qid: Q10341519
-        nome: Orlando Bandeira Vilela
       - qid: Q10324189
         nome: Manuel Guilherme da Silveira Filho
       - qid: Q9594135
         nome: Alberto Andrade de Queirós
       - qid: Q10340898
         nome: Onaldo Brancante Machado
+      - qid: Q10341519
+        nome: Orlando Bandeira Vilela
       - qid: Q10346895
         nome: Paulo de Lira Tavares
       - qid: Q10270754
@@ -2766,16 +3063,16 @@ cargos:
         nome: Paulo Haddad
       - qid: Q10312521
         nome: João de Oliveira Castro Vianna Júnior
-      - qid: Q5102160
-        nome: Tomás António de Vila Nova Portugal
       - qid: Q10294738
         nome: Henrique Domingos Ribeiro Barbosa
+      - qid: Q5102160
+        nome: Tomás António de Vila Nova Portugal
       - qid: Q10293647
         nome: Hamilton Prisco Paraíso
-      - qid: Q10364256
-        nome: Romero Estelita Cavalcanti Pessoa
       - qid: Q10336630
         nome: Ney Neves Galvão
+      - qid: Q10364256
+        nome: Romero Estelita Cavalcanti Pessoa
       - qid: Q10281505
         nome: Fernando Ribeiro do Val
       - qid: Q16491311
@@ -2788,6 +3085,34 @@ cargos:
         nome: Waldyr Ramos Borges
       - qid: Q10311974
         nome: João Paulo Bezerra de Seixas
+  br-ministro-de-estado-da-gestao:
+    qid: Q116778083
+    rota: mapa
+    nome: Ministro de Estado da Gestão e da Inovação em Serviços Públicos
+    ocupantes: 1
+    mandatos_n: 1
+    mediana_dias: null
+    mandatos:
+      - qid: Q96140229
+        nome: Esther Dweck
+        inicio: '2023-01-01'
+        fim: null
+        interino: false
+        substituiu: Q56347746
+        substituido_por: null
+        nascimento: '1977-05-23'
+        morte: null
+        dias: null
+        presidente: Lula
+        papel: null
+    por_presidente:
+      Lula: 1
+    ocupante_atual: Esther Dweck
+    wikidata_mais_recente: Esther Dweck
+    wikidata_atualizado: true
+    ocupante_atual_no_wikidata: true
+    sem_data_n: 0
+    sem_data: []
   br-ministro-de-estado-da-igualdade-racial:
     qid: Q115950130
     rota: mapa
@@ -3436,16 +3761,16 @@ cargos:
         nome: Márcio Thomaz Bastos
       - qid: Q9654119
         nome: Benedito Costa Neto
-      - qid: Q16488302
-        nome: Alfredo Buzaid
       - qid: Q10363102
         nome: Rivadávia da Cunha Correia
+      - qid: Q16488302
+        nome: Alfredo Buzaid
       - qid: Q10320820
         nome: Luiz Paulo Barreto
-      - qid: Q10287035
-        nome: Félix Gaspar de Barros e Almeida
       - qid: Q10310797
         nome: José de Jesus Filho
+      - qid: Q10287035
+        nome: Félix Gaspar de Barros e Almeida
       - qid: Q10342193
         nome: Oscar Pedroso Horta
       - qid: Q9587238
@@ -3460,12 +3785,12 @@ cargos:
         nome: Alfredo Pinto Vieira de Melo
       - qid: Q10287869
         nome: Gabriel Loureiro Bernardes
+      - qid: Q16488184
+        nome: Alexandre Dupeyrat
       - qid: Q10330142
         nome: Milton Seligman
       - qid: Q10309086
         nome: José Carlos Dias
-      - qid: Q16488184
-        nome: Alexandre Dupeyrat
       - qid: Q23893528
         nome: Wellington César Lima e Silva
       - qid: Q23893552
@@ -4317,7 +4642,7 @@ cargos:
     wikidata_mais_recente: Mauro Vieira
     wikidata_atualizado: true
     ocupante_atual_no_wikidata: true
-    sem_data_n: 9
+    sem_data_n: 10
     sem_data:
       - qid: Q1791311
         nome: Magalhães Pinto
@@ -4337,6 +4662,8 @@ cargos:
         nome: Aloysio Nunes
       - qid: Q9696888
         nome: Carlos Augusto de Carvalho
+      - qid: Q8263809
+        nome: Carlos Carneiro de Campos
   br-ministro-de-estado-de-minas-e-energia:
     qid: Q59346269
     rota: mapa
@@ -4729,6 +5056,47 @@ cargos:
     wikidata_mais_recente: Geraldo Alckmin
     wikidata_atualizado: false
     ocupante_atual_no_wikidata: false
+    sem_data_n: 0
+    sem_data: []
+  br-ministro-de-estado-do-desenvolvimento-social:
+    qid: Q59346270
+    rota: mapa
+    nome: Ministro de Estado do Desenvolvimento e Assistência Social, Família e Combate à Fome
+    ocupantes: 2
+    mandatos_n: 2
+    mediana_dias: 269
+    mandatos:
+      - qid: Q56347086
+        nome: Alberto Beltrame
+        inicio: '2018-04-06'
+        fim: '2018-12-31'
+        interino: false
+        substituiu: Q10342262
+        substituido_por: Q10342262
+        nascimento: '1959'
+        morte: null
+        dias: 269
+        presidente: Michel Temer
+        papel: null
+      - qid: Q7981381
+        nome: Wellington Dias
+        inicio: '2023-01-01'
+        fim: null
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1962-03-05'
+        morte: null
+        dias: null
+        presidente: Lula
+        papel: null
+    por_presidente:
+      Michel Temer: 1
+      Lula: 1
+    ocupante_atual: José Wellington Barroso de Araujo Dias
+    wikidata_mais_recente: Wellington Dias
+    wikidata_atualizado: true
+    ocupante_atual_no_wikidata: true
     sem_data_n: 0
     sem_data: []
   br-ministro-de-estado-do-esporte:
@@ -5144,6 +5512,98 @@ cargos:
     ocupante_atual_no_wikidata: false
     sem_data_n: 0
     sem_data: []
+  br-ministro-de-estado-do-planejamento-e-orcamento:
+    qid: Q59346273
+    rota: mapa
+    nome: Ministro de Estado do Planejamento e Orçamento
+    ocupantes: 6
+    mandatos_n: 6
+    mediana_dias: 716
+    mandatos:
+      - qid: Q1789296
+        nome: Delfim Netto
+        inicio: '1979-08-15'
+        fim: '1985-03-15'
+        interino: false
+        substituiu: Q1791088
+        substituido_por: Q10312198
+        nascimento: '1928-05-01'
+        morte: '2024-08-12'
+        dias: 2039
+        presidente: null
+        papel: null
+      - qid: Q10312198
+        nome: João Sayad
+        inicio: '1985-03-15'
+        fim: 1987-03
+        interino: false
+        substituiu: Q1789296
+        substituido_por: Q16490671
+        nascimento: '1945-12-01'
+        morte: '2021-09-05'
+        dias: 716
+        presidente: José Sarney
+        papel: null
+      - qid: Q16490671
+        nome: Aníbal Teixeira de Souza
+        inicio: '1987-04-01'
+        fim: '1988-01-22'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1933-03-07'
+        morte: '2015-08-23'
+        dias: 296
+        presidente: José Sarney
+        papel: null
+      - qid: Q1359689
+        nome: Guido Mantega
+        inicio: '2003-01-01'
+        fim: '2004-11-18'
+        interino: false
+        substituiu: Q10292781
+        substituido_por: Q10336089
+        nascimento: '1949-04-07'
+        morte: null
+        dias: 687
+        presidente: Lula
+        papel: null
+      - qid: Q10330636
+        nome: Miriam Belchior
+        inicio: '2011-01-01'
+        fim: '2015-01-01'
+        interino: false
+        substituiu: Q7155173
+        substituido_por: Q18563647
+        nascimento: '1958-02-05'
+        morte: null
+        dias: 1461
+        presidente: Dilma Rousseff
+        papel: null
+      - qid: Q10371678
+        nome: Simone Tebet
+        inicio: '2023-01-01'
+        fim: null
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1970-02-22'
+        morte: null
+        dias: null
+        presidente: Lula
+        papel: null
+    por_presidente:
+      José Sarney: 2
+      Lula: 2
+      Dilma Rousseff: 1
+    ocupante_atual: Bruno Moretti
+    wikidata_mais_recente: Simone Tebet
+    wikidata_atualizado: false
+    ocupante_atual_no_wikidata: false
+    sem_data_n: 1
+    sem_data:
+      - qid: Q7155173
+        nome: Paulo Bernardo
   br-ministro-de-estado-do-trabalho-e-emprego:
     qid: Q52334511
     rota: mapa
@@ -5534,11 +5994,11 @@ cargos:
         nome: Kobkarn Wattanavrangkul
       - qid: Q3101783
         nome: George Naccache
+      - qid: Q16127247
+        nome: null
       - qid: Q131458650
         nome: Soufiane Aghaichata Guichene
       - qid: Q126725672
-        nome: null
-      - qid: Q16127247
         nome: null
       - qid: Q121740703
         nome: Lola Ade-John
@@ -5880,6 +6340,69 @@ cargos:
         nome: José Eduardo Dutra
       - qid: Q21290049
         nome: Arthur Duarte Candal da Fonseca
+  br-presidente-da-camara-dos-deputados:
+    qid: Q20060698
+    rota: mapa
+    nome: Presidente da Câmara dos Deputados
+    ocupantes: 4
+    mandatos_n: 4
+    mediana_dias: 1198
+    mandatos:
+      - qid: Q12734620
+        nome: Luís Eduardo Magalhães
+        inicio: '1995-02-02'
+        fim: '1997-02-05'
+        interino: false
+        substituiu: null
+        substituido_por: null
+        nascimento: '1955-03-16'
+        morte: '1998-04-21'
+        dias: 734
+        papel: null
+      - qid: Q10293167
+        nome: Rodrigo Maia
+        inicio: '2016-07-14'
+        fim: '2021-02-01'
+        interino: false
+        substituiu: Q10392958
+        substituido_por: Q23904977
+        nascimento: '1970-06-12'
+        morte: null
+        dias: 1663
+        papel: null
+      - qid: Q23904977
+        nome: Arthur Lira
+        inicio: '2021-02-01'
+        fim: null
+        interino: false
+        substituiu: Q10293167
+        substituido_por: null
+        nascimento: '1969-06-25'
+        morte: null
+        dias: null
+        papel: null
+      - qid: Q10298778
+        nome: Hugo Motta
+        inicio: '2025-02-01'
+        fim: null
+        interino: false
+        substituiu: Q23904977
+        substituido_por: null
+        nascimento: '1989-09-11'
+        morte: null
+        dias: null
+        papel: null
+    por_presidente: {}
+    ocupante_atual: Hugo Motta
+    wikidata_mais_recente: Hugo Motta
+    wikidata_atualizado: true
+    ocupante_atual_no_wikidata: true
+    sem_data_n: 2
+    sem_data:
+      - qid: Q518766
+        nome: Aldo Rebelo
+      - qid: Q10270994
+        nome: Efraim Morais
   br-presidente-da-republica:
     qid: Q5176750
     rota: override
@@ -6908,7 +7431,7 @@ cargos:
     wikidata_mais_recente: Cristiano Zanin
     wikidata_atualizado: false
     ocupante_atual_no_wikidata: false
-    sem_data_n: 15
+    sem_data_n: 16
     sem_data:
       - qid: Q10390370
         nome: Victor Nunes Leal
@@ -6934,6 +7457,8 @@ cargos:
         nome: Joaquim Barbosa
       - qid: Q7322696
         nome: Ricardo Lewandowski
+      - qid: Q9621976
+        nome: Antônio Joaquim de Macedo Soares
       - qid: Q5041694
         nome: Menezes Direito
       - qid: Q3625473
@@ -6982,10 +7507,10 @@ cargos:
         nome: Joaquim Barbosa
       - qid: Q7322696
         nome: Ricardo Lewandowski
-      - qid: Q3509658
-        nome: Carlos Ayres Britto
       - qid: Q3625473
         nome: Antonio Cezar Peluso
+      - qid: Q3509658
+        nome: Carlos Ayres Britto
   br-tribunal-superior-do-trabalho-ministro:
     qid: Q103815244
     rota: mapa
@@ -7400,10 +7925,10 @@ cargos:
         nome: Teodor Boyan
       - qid: Q138820720
         nome: null
-      - qid: Q117830140
-        nome: Boscheron Des Portes
       - qid: Q136214714
         nome: Kaupo Kruusvee
+      - qid: Q117830140
+        nome: Boscheron Des Portes
       - qid: Q132833468
         nome: Liivi Loide
       - qid: Q125802951
